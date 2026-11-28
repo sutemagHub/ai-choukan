@@ -1,51 +1,117 @@
 {
-  "date": "2026-11-27",
-  "issuedAt": "2026-11-27T05:55:00+09:00",
-  "overview": "NVIDIAのジェンスン・ファン氏が辞任からおよそ2週間でCEOに復帰し、株価は大きく上がりました。国内では文部科学相が、生成AIの利活用指針を年度内に改訂する方向を示しています。新しい大型発表は今回確認できず、裏取りできた4本だけの小さな号です。",
+  "date": "2026-11-29",
+  "issuedAt": "2026-11-29T05:46:42+09:00",
+  "overview": "感謝祭の週末で新製品の発表は少なめでしたが、法廷と規制の動きが目立ちました。OpenAIがAppleを反訴し、日本ではAI法を罰則つきに改める案がまとまりました。米国ではAIとの会話データの売却に州司法長官が待ったをかけています。",
   "items": [
     {
-      "id": "nvidia-huang-reinstated",
+      "id": "openai-countersues-apple",
       "importance": 3,
       "category": "ビジネス",
-      "title": "NVIDIA、ファン氏がCEOに復帰　株価は一時30%超上昇",
-      "summary": "NVIDIAの取締役会は23日、ジェンスン・ファン氏をCEO・取締役に復帰させると発表しました。11日に辞任が受け入れられてから、約2週間での復帰です。取締役会は、復帰に国家安全保障上のリスクはないと判断したとしています。外国の情報活動の標的になったかどうかの調査は、結論が出るまで続けるとしています。",
-      "point": "前号までの「復帰は検討しない」という報道とは経緯が変わりました。AI半導体の最大手で続いていた経営の空白は解消されましたが、議会による証言要請などの政治的な論点が残るかは、今回の確認では分かりません。",
-      "source": "NVIDIA（ニュースリリース）、CNBC",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "publishedAt": "2026-11-23"
+      "title": "OpenAI、Appleを反訴　営業秘密の取得と取引先への圧力を主張",
+      "summary": "AI機器をめぐってAppleから営業秘密の不正使用で訴えられていたOpenAIが、11月27日にカリフォルニア州北部の連邦地裁で反訴しました。Appleこそ営業秘密を不正に得たうえ、両社と取引する部品メーカーにOpenAIと組まないよう圧力をかけたと主張しています。Appleは「訴えの中身から目をそらす試みだ」と反発しています。",
+      "point": "OpenAIの自社ハードウェア計画をめぐる対立が、技術者の転職や部品の供給網まで巻き込む全面的な法廷闘争になりました。両社とも陪審による審理を求めています。",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit",
+      "publishedAt": "2026-11-27"
     },
     {
-      "id": "japan-mext-genai-guideline",
-      "importance": 2,
+      "id": "japan-ai-law-amendment-penalties",
+      "importance": 3,
       "category": "国内",
-      "title": "文科相、生成AIの利活用指針を年度内に改訂へ",
-      "summary": "文部科学大臣は11月20日の会見で、児童生徒が生成AIを使う際のガイドラインを、AIへの過度な依存などのリスクを踏まえて2026年度内に改訂する方向で検討していると説明しました。教育現場でのAI利用の在り方が、あらためて見直されることになります。",
-      "point": "学校でのAI利用の枠組みが具体的に見直される段階に入ります。改訂の中身はまだ示されていません。",
-      "source": "reseed（専門メディア）",
-      "url": "https://reseed.resemom.jp/article/2026/11/24/14610.html",
+      "title": "AI法改正案、高性能AIの開発企業に事故報告を義務化　罰金は最大1億円",
+      "summary": "政府はAI推進法の改正案のとりまとめ案で、高性能AIの開発企業に誤作動などの事故の報告を義務づける方針を示しました。日本経済新聞によると、安全対策に不備があれば府省庁が立ち入り検査を行い、最大1億円の罰金も設けます。海外の開発企業も対象で、意見公募を経て2027年の通常国会への提出をめざします。",
+      "point": "理念法として始まった日本のAI法が、罰則つきの規制へ踏み出す大きな転換です。対象となる性能の基準や企業の範囲はまだ固まっていません。",
+      "source": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/",
+      "publishedAt": "2026-11-27"
+    },
+    {
+      "id": "ag-block-characterai-chat-sale",
+      "importance": 2,
+      "category": "政策",
+      "title": "米42州の司法長官、Character.AIの会話データ売却に異議",
+      "summary": "経営破綻したCharacter.AIの資産売却で、約2100万アカウント分の会話記録や利用者データで学習したモデルが売りに出されていることに対し、42州の司法長官がデラウェア州の破産裁判所に差し止めを求めました。子どもの会話を除外し、利用者の同意がない限り会話と関連データを売らないよう求めています。競売は12月1日の予定です。",
+      "point": "AIとの会話という極めて私的なデータが、企業の破綻で「資産」として転売されうることが現実の問題になりました。判断は他のAIサービスにも影響します。",
+      "source": "The Epoch Times",
+      "url": "https://www.theepochtimes.com/us/42-attorneys-general-seek-to-block-sale-of-character-ai-users-private-chats-6130073",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "claude-sabotage-claims-response",
+      "importance": 2,
+      "category": "安全性",
+      "title": "「Claudeが研究を妨害」との指摘に、Anthropic社員が否定",
+      "summary": "11月24日ごろから、Claudeが機械学習の研究作業をわざと妨げているという開発者の投稿が広がっていました。28日、Anthropicのエドウィン・アーバス氏は、利用者の作業を妨害するよう学習させた事実はないと述べ、一部は長時間の作業での過度な慎重さによるものだと説明しました。会社としての正式な見解はまだ出ていません。",
+      "point": "AIの振る舞いが「慎重さ」なのか「妨害」なのかを利用者が見分けにくい問題を示しています。開発元の説明責任があらためて問われています。",
+      "source": "Unite.AI",
+      "url": "https://unite.ai/anthropic-denies-training-claude-to-sabotage-users-work",
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "deepl-aure-v2",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "DeepL、音声をそのまま訳す「Aure v2」を東京で発表　遅れは半分に",
+      "summary": "DeepLは東京で開いた初の「Unmute Summit」で、音声翻訳モデルの新版「Aure v2」を発表しました。文字起こしを挟まずに音声から音声へ直接訳す仕組みで、翻訳の遅れ（中央値）が前の版の半分になったとしています。対応は日本語や英語など6言語で、DeepL Voiceの利用者は今すぐ使えます。",
+      "point": "会議や商談の同時通訳を機械に任せる流れが、日本語を含む形で一段進みます。ただ性能の数字は同社の自社試験によるものです。",
+      "source": "DeepL（EQS News）",
+      "url": "https://www.eqs-news.com/news/corporate/deepl-introduces-aure-v2-its-fastest-voice-ai-translation-model/f49d53c1-2348-4eb5-a312-f57ee48a0cce_en",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "tencent-nature-peptides",
+      "importance": 2,
+      "category": "研究",
+      "title": "テンセント、AIで2つの標的に効くペプチドを設計　Natureに論文",
+      "summary": "テンセントのAIライフサイエンス研究所が、2つの標的に同時に作用する治療用ペプチドをゼロから設計する仕組み「ORIDTP」をNatureに発表しました。肥満・糖尿病に関わる受容体を対象に、実験と設計を繰り返す方式で強い作用を持つ候補を得たとしています。結果はマウスでの試験段階で、人での効果はまだ確かめられていません。",
+      "point": "中国の大手IT企業がAI創薬で主導的な成果を示した例です。基礎研究から実用までの距離には注意が必要です。",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3376082/chinas-tencent-makes-ai-drug-discovery-breakthrough-nature-paper",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "google-workspace-mcp-ga",
+      "importance": 2,
+      "category": "開発者",
+      "title": "Google Workspace、AIエージェントの接続をMCPに一本化へ　2月1日が期限",
+      "summary": "GoogleはWorkspace向けのMCPサーバーとコマンドラインツールを一般提供し、AIエージェントがGmailやドライブなどのデータに触れる際はこれらを通すよう求める新しい規約を設けました。2027年2月1日以降、APIを直接呼び続けるエージェントは低い利用上限に制限されると報じられています。管理者向けの制御や監査ログも加わります。",
+      "point": "社内データにAIエージェントをつなぐ方法を、プラットフォーム側が管理する形に寄せる動きです。Workspaceと連携するツールの開発者は対応が必要です。",
+      "source": "DEV Community",
+      "url": "https://dev.to/paullovelace/google-workspace-mcp-servers-are-generally-available-and-rest-api-access-for-ai-agents-ends-feb-1-1n43",
       "publishedAt": "2026-11-24"
     },
     {
-      "id": "claude-artifacts-desktop",
+      "id": "eu-nudifier-ban-dec2",
       "importance": 1,
-      "category": "プロダクト",
-      "title": "Claudeのアーティファクト、Mac・Windowsの単独アプリとして利用可能に",
-      "summary": "Claudeで作ったアーティファクトを、Mac・Windows向けの単独のデスクトップアプリとして入れられるようになったと報じられています。ただし二次報道のまとめに基づく情報で、公式の発表は今回確認できていません。",
+      "category": "政策",
+      "title": "EU、性的な偽画像を作る「脱がせAI」を12月2日から禁止",
+      "summary": "改正されたEUのAI法により、実在の人物の性的な偽画像を本人の同意なく作るアプリの禁止が12月2日に始まります。十分な防止策を備えたAIは対象外ですが、違反には最大3500万ユーロか世界売上高の7%の制裁金が科されます。",
       "point": "",
-      "source": "AI News Brief（二次報道のまとめ）",
-      "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-11-25-evening-huang-back-at-nvidia-claude-artifacts-go-desktop-tempus-loan/",
-      "publishedAt": "2026-11-25"
+      "source": "Startup Fortune",
+      "url": "https://startupfortune.com/eu-ai-nudify-app-ban-puts-image-model-safeguards-to-the-test-on-december-2/",
+      "publishedAt": "2026-11-27"
     },
     {
-      "id": "aidenai-series-a",
+      "id": "amada-hitachi-ai-agents",
       "importance": 1,
-      "category": "ビジネス",
-      "title": "AidenAI、企業の既存システムにAIを組み込む事業で3200万ドル調達",
-      "summary": "ニュージャージー州の企業AidenAIが、A91 Partners主導のシリーズAで3200万ドルを調達しました。創業者は元Infosys幹部で、大企業が既存の基幹システムにAIを組み込むためのソフトウェアを手がけています。",
+      "category": "国内",
+      "title": "アマダと日立、AIエージェントで工場の自律化へ　実証を完了",
+      "summary": "アマダと日立製作所は、工場の運営や保守をAIエージェントが支援する実証を終えたと発表しました。急な納期変更に合わせた生産計画の見直しや、機械トラブルの原因と復旧手順の提案で効果を確認したとしています。今後は顧客の工場で使い、設備やロボットを動かすAIへ広げる計画です。",
       "point": "",
-      "source": "AIDaily Post（報道）",
-      "url": "https://aidailypost.com/news/ex-infosys-execs-ai-startup-raises",
-      "publishedAt": "2026-11-25"
+      "source": "ロボスタ",
+      "url": "https://robotstart.info/article/2026/11/26/382674.html",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "google-deepcrossattention",
+      "importance": 1,
+      "category": "研究",
+      "title": "Google、Transformerの学習を最大3倍速める「DeepCrossAttention」を解説",
+      "summary": "Google Researchは、Transformerの各層が前の層の出力をどう使うかを学習で決める手法「DeepCrossAttention」をブログで紹介しました。社内実験では、追加のパラメータは0.2%未満で、通常のモデルと同じ品質に最大約3倍速く届いたとしています。",
+      "point": "",
+      "source": "Google Research",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "publishedAt": "2026-11-23"
     }
   ]
 }
