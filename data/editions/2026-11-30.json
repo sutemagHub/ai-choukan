@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-30",
+  "issuedAt": "2026-11-30T05:46:59+09:00",
+  "overview": "週末で大きな発表は少なめでした。米国の計算資源規制と蒸留対策が中国勢の次期モデルを遅らせているとの報道や、マスク氏が語ったGoogleによるSpaceXの計算資源の追加借り入れなど、計算資源をめぐる動きが中心です。英中銀はAI関連の資金調達が金融の安定を脅かしうると警告し、国内ではSakana AIが30Bの推論モデルを発表しました。",
+  "items": [
+    {
+      "id": "china-ai-chip-curbs-glm",
+      "importance": 3,
+      "category": "政策",
+      "title": "米の計算資源規制と蒸留対策、中国AIの次期モデルに遅れとロイター",
+      "summary": "ロイターは関係者の話として、Z.AI（智譜）が11月に予定していた次期旗艦モデル「GLM-5.5」の公開がずれ込み、2027年1〜3月期以降になる可能性があると報じた。11月19日に施行された米商務省の規則で、中国企業が海外のデータセンターで大量の計算資源を使うには許可が必要になった。Moonshot AIも主要モデルの更新間隔が延びると見ているという。",
+      "point": "安価な計算資源の借用と他社モデルからの蒸留という中国勢の追い上げの手段が、同時に狭まりつつあることを示している。なお智譜の幹部は遅れを否定するような投稿をしており、情報源は匿名である点に注意。",
+      "source": "Reuters（Investing.com掲載）",
+      "url": "https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "google-spacex-more-compute",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "マスク氏「GoogleがSpaceXの計算資源をさらに借りたい意向」",
+      "summary": "マスク氏は28日、X上でGoogleがSpaceXから追加の計算資源を借りることに関心を示していると投稿した。規模や時期、価格には触れていない。GoogleはすでにSpaceXと、2026年10月から2029年6月まで月9億2000万ドルを払って約11万基のNVIDIA製GPUなどを使う契約を結んでいる。",
+      "point": "自前のTPUを持つGoogleでさえ外部のGPUを買い増そうとしているとすれば、計算資源の不足が続いていることを示す。ただし両社は正式な合意を明らかにしていない。",
+      "source": "Reuters（Investing.com掲載）",
+      "url": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241",
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "boe-ai-financing-risk",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "英中銀、AI関連の資金調達は「複雑で循環的」と警告　影響は4兆ドル超",
+      "summary": "イングランド銀行の金融政策委員会は金融安定報告で、大手クラウド企業がAIに関わる潜在的なエクスポージャーを4兆ドル強と見積もった。資金の流れは複雑で循環的、不透明になっていると指摘し、AI市場の一部で起きた混乱が国債や株式の市場に広がるおそれがあるとした。大手クラウド企業の社債発行は今年3050億ドルを超える見通し。",
+      "point": "中央銀行がAI投資を金融システムのリスクとして正面から扱い始めた。同じ企業が出資者・顧客・供給者を兼ねる構造への警戒が強まっている。",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/amp/technology/artificial-intelligence/ai-firms-4-trillion-exposure-amplifies-global-market-risks-boe-126112601042_1.html",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "sakana-namazu-small",
+      "importance": 2,
+      "category": "国内",
+      "title": "Sakana AI、30Bの推論モデル「Namazu Small」を発表",
+      "summary": "Sakana AIは、NVIDIAのNemotron 3 Nanoを土台に自社で追加学習した、総パラメータ300億（稼働30億）の推論モデル「Namazu Small」を発表した。同社の測定では、25のベンチマーク平均でNVIDIAの1200億パラメータ級モデルNemotron 3 Superを上回り、特にウェブ検索や長文処理で差が大きい。一方、知識を問う問題は苦手としている。",
+      "point": "小型でも検索や長文処理に強いモデルを国内企業が出した。企業のオンプレミス向けに12月に提供を始める計画と報じられているが、API・価格・ライセンスはまだ公表されていない。",
+      "source": "AlphaSignal",
+      "url": "https://alphasignal.ai/news/sakana-ai-s-30b-namazu-small-beats-nvidia-s-120b-model-on-25-benchmarks",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "canada-compute-fund-1b",
+      "importance": 1,
+      "category": "政策",
+      "title": "カナダ、AI計算資源の補助基金を10億カナダドルに拡大",
+      "summary": "カナダ政府はAI Compute Access Fundに7億カナダドルを追加し、総額を10億カナダドルとした。国内資本で国内でデータを処理する事業者を使う場合は対象費用の最大80%、それ以外は最大50%を補助する。最初の公募は健康・生命科学の分野で、2027年1月4日まで受け付ける。",
+      "point": "",
+      "source": "Digital Watch Observatory",
+      "url": "https://dig.watch/updates/canada-ai-compute-access-fund-expansion",
+      "publishedAt": "2026-11-26"
+    },
+    {
+      "id": "samsung-humanoid-ces",
+      "importance": 1,
+      "category": "プロダクト",
+      "title": "サムスン、初の人型ロボットを1月のCES 2027で披露へ",
+      "summary": "サムスン電子は、自社開発の人型ロボットを2027年1月にラスベガスで開かれるCESで初公開する計画と報じられた。11月26日には取締役会向けに約90分の実演を行い、全身の制御や手での物の扱いを見せたという。名称や仕様、発売時期は明らかにしていない。",
+      "point": "",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "tvasahi-ai-cm-his",
+      "importance": 1,
+      "category": "国内",
+      "title": "テレビ朝日、生成AIを使ったテレビCMの第2弾を制作",
+      "summary": "テレビ朝日は社内の「AIクリエイティブスタジオ」が手がけた、生成AIを使うテレビCMの第2弾を発表した。HISの「2026 Bリーグ 地域熱狂」篇で、実写とAIの映像を組み合わせている。バスケットボールW杯予選の中継で11月27日から放送している。",
+      "point": "",
+      "source": "BRANC",
+      "url": "https://branc.jp/article/2026/11/29/3332.html",
+      "publishedAt": "2026-11-29"
+    }
+  ]
+}
