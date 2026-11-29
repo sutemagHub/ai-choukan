@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-29",
+  "issuedAt": "2026-11-29T11:16:58+09:00",
+  "overview": "マスク氏がXで、グーグルがスペースXの計算資源をさらに借りたい意向だと明かし、AIインフラ事業の拡大に注目が集まっています。米紙は、イランがStarlinkを対米軍事作戦に利用していたと報道。スペースXは宇宙軍のデータ網衛星と国際宇宙ステーション補給船の打ち上げを相次いで控え、テスラでは12月3日の株主総会を前にノルウェー政府系ファンドが報酬案への反対を表明しました。",
+  "items": [
+    {
+      "id": "google-more-compute",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "グーグルが計算資源の追加借り受けに関心とマスク氏",
+      "summary": "マスク氏は28日、グーグルがスペースXからさらに計算能力を借りることに関心を示しているとXに投稿した。詳細は明かしていない。グーグルは既存契約で2026年10月から2029年6月まで月9億2000万ドルを支払い、エヌビディア製GPU約11万基などを利用する。",
+      "point": "計算資源の貸し出しはスペースXの新たな収益の柱で、追加契約が実現すれば、テキサスとアリゾナで計画する総額740億ドル超の新拠点への投資の裏付けになります。",
+      "source": "ロイター（The Star経由）",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "iran-starlink-wapo",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "イランがStarlinkを対米作戦に利用と米紙報道",
+      "summary": "ワシントン・ポストは、2月末に始まった紛争の初期にイラン軍がStarlinkを使って米軍への作戦を支援していたと報じた。社内の議論を知る関係者によると、マスク氏はこれを知って激怒したという。国防長官には、指揮統制や無人機運用での利用について機密報告が行われたとされる。",
+      "point": "Starlinkの利用規約は攻撃的な兵器への利用を禁じており、敵対勢力による利用をどう防ぐかが、軍とも取引する同社の管理体制の課題として浮かびます。",
+      "source": "ニューズウィーク（ワシントン・ポストの報道を引用）",
+      "url": "https://newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137",
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "ussf-380-launch",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "宇宙軍データ網衛星「USSF-380」きょう打ち上げへ",
+      "summary": "スペースXは米宇宙軍のミッションUSSF-380を、カリフォルニア州バンデンバーグ基地からFalcon 9で打ち上げる予定。発射時間帯は日本時間29日13時39分から4時間。宇宙データネットワークの基幹衛星を運ぶもので、1段目B1082は27回目の飛行となり、洋上の回収船に着陸する計画。",
+      "point": "スペースXはこの衛星群の打ち上げで22億9000万ドルの契約を得ており、2027年末の全地球運用開始に向けた軍事通信網整備の一環です。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "cygnus-crs25-pad",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "補給船シグナスとFalcon 9が発射台に到着",
+      "summary": "NASAによると、ノースロップ・グラマンの補給船シグナスXLを載せたFalcon 9がフロリダの発射台に到着した。打ち上げは日本時間30日0時47分の予定で、天候が許容範囲となる確率は75％。物資約5トンを国際宇宙ステーションへ運ぶ。",
+      "point": "",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "norway-fund-tesla-pay",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "ノルウェー政府系ファンド、マスク氏の報酬案に再び反対",
+      "summary": "運用資産2兆2000億ドルのノルウェー政府年金基金を運用するNBIMは、12月3日のテスラ年次株主総会で、マスク氏の2025年報酬案に反対票を投じると表明した。投票に拘束力はない。一方、マスク氏の取締役再任には賛成する。",
+      "point": "最大で1兆ドル相当の株式をもたらしうる過去最大級の報酬案に、大口の機関投資家が改めて透明性を求めた形で、総会での賛否の行方が注目されます。",
+      "source": "インベスティング・ドットコム",
+      "url": "https://www.investing.com/news/company-news/norways-wealth-fund-to-vote-against-musks-tesla-pay-package-again-5054280",
+      "publishedAt": "2026-11-28"
+    }
+  ]
+}

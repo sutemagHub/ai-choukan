@@ -1,62 +1,62 @@
 {
-  "date": "2026-11-28",
-  "issuedAt": "2026-11-28T11:16:46+09:00",
-  "overview": "スペースXでは、Starlinkの事業運営を担ってきた幹部が退社することが分かり、モバイル通信への拡大を進める中での組織変更として注目されます。マスク氏は全米の子どもへのスペースX株の贈与を毎年続けると表明し、祝日明けの株価は上昇しました。",
+  "date": "2026-11-29",
+  "issuedAt": "2026-11-29T11:16:58+09:00",
+  "overview": "マスク氏がXで、グーグルがスペースXの計算資源をさらに借りたい意向だと明かし、AIインフラ事業の拡大に注目が集まっています。米紙は、イランがStarlinkを対米軍事作戦に利用していたと報道。スペースXは宇宙軍のデータ網衛星と国際宇宙ステーション補給船の打ち上げを相次いで控え、テスラでは12月3日の株主総会を前にノルウェー政府系ファンドが報酬案への反対を表明しました。",
   "items": [
     {
-      "id": "starlink-gibbs-departs",
+      "id": "google-more-compute",
       "importance": 3,
       "category": "スペースX",
-      "title": "Starlink事業の運営責任者ギブス氏が退社",
-      "summary": "Starlinkの携帯向け展開や供給網、販売、顧客対応を統括してきた副社長チャド・ギブス氏が、約10年在籍したスペースXを去る。Starlink責任者のマイケル・ニコルズ氏が社内メールで伝えた。後任は明らかにされていない。",
-      "point": "Starlinkは昨年の売上の6割超を占める柱で、携帯通信事業への参入を進める重要な時期の幹部交代となる。",
-      "source": "Business Insider（BigGo Finance経由）",
-      "url": "https://finance.biggo.jp/news/dd9ceeb9-a523-4b8e-9e1f-b64365952f40",
-      "publishedAt": "2026-11-27"
+      "title": "グーグルが計算資源の追加借り受けに関心とマスク氏",
+      "summary": "マスク氏は28日、グーグルがスペースXからさらに計算能力を借りることに関心を示しているとXに投稿した。詳細は明かしていない。グーグルは既存契約で2026年10月から2029年6月まで月9億2000万ドルを支払い、エヌビディア製GPU約11万基などを利用する。",
+      "point": "計算資源の貸し出しはスペースXの新たな収益の柱で、追加契約が実現すれば、テキサスとアリゾナで計画する総額740億ドル超の新拠点への投資の裏付けになります。",
+      "source": "ロイター（The Star経由）",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
+      "publishedAt": "2026-11-28"
     },
     {
-      "id": "ng-25-cygnus-launch",
+      "id": "iran-starlink-wapo",
       "importance": 2,
       "category": "スペースX",
-      "title": "ISS補給船シグナス、29日にFalcon 9で打ち上げへ",
-      "summary": "ノースロップ・グラマンの補給船「シグナスXL」（NG-25）が、米東部時間29日午前10時47分（日本時間30日0時47分）にケープカナベラルからFalcon 9で打ち上げられる予定。約5トンの物資を国際宇宙ステーションに運ぶ。NASAは準備続行を決め、天候が良好な確率は60％としている。",
-      "point": "他社の補給船もFalcon 9で運んでおり、ISSへの物資輸送でスペースXのロケットの役割が大きくなっている。",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/",
-      "publishedAt": "2026-11-27"
+      "title": "イランがStarlinkを対米作戦に利用と米紙報道",
+      "summary": "ワシントン・ポストは、2月末に始まった紛争の初期にイラン軍がStarlinkを使って米軍への作戦を支援していたと報じた。社内の議論を知る関係者によると、マスク氏はこれを知って激怒したという。国防長官には、指揮統制や無人機運用での利用について機密報告が行われたとされる。",
+      "point": "Starlinkの利用規約は攻撃的な兵器への利用を禁じており、敵対勢力による利用をどう防ぐかが、軍とも取引する同社の管理体制の課題として浮かびます。",
+      "source": "ニューズウィーク（ワシントン・ポストの報道を引用）",
+      "url": "https://newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137",
+      "publishedAt": "2026-11-28"
     },
     {
-      "id": "starmind-astronomers-concern",
+      "id": "ussf-380-launch",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "宇宙軍データ網衛星「USSF-380」きょう打ち上げへ",
+      "summary": "スペースXは米宇宙軍のミッションUSSF-380を、カリフォルニア州バンデンバーグ基地からFalcon 9で打ち上げる予定。発射時間帯は日本時間29日13時39分から4時間。宇宙データネットワークの基幹衛星を運ぶもので、1段目B1082は27回目の飛行となり、洋上の回収船に着陸する計画。",
+      "point": "スペースXはこの衛星群の打ち上げで22億9000万ドルの契約を得ており、2027年末の全地球運用開始に向けた軍事通信網整備の一環です。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "cygnus-crs25-pad",
       "importance": 1,
       "category": "スペースX",
-      "title": "宇宙データセンター100万基の承認、天文学会が懸念",
-      "summary": "米連邦通信委員会（FCC）が承認した軌道上データセンター衛星「Starmind」計画について、米国天文学会が失望を表明し、免許に正式な調整の義務がない点を問題視した。FCCの条件では2033年11月までに配備を始め、2040年までに全基をそろえる。",
+      "title": "補給船シグナスとFalcon 9が発射台に到着",
+      "summary": "NASAによると、ノースロップ・グラマンの補給船シグナスXLを載せたFalcon 9がフロリダの発射台に到着した。打ち上げは日本時間30日0時47分の予定で、天候が許容範囲となる確率は75％。物資約5トンを国際宇宙ステーションへ運ぶ。",
       "point": "",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/27/why-does-elon-musk-want-to-put-a-million-satellite-data-centres-in-space",
-      "publishedAt": "2026-11-27"
+      "source": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+      "publishedAt": "2026-11-28"
     },
     {
-      "id": "musk-annual-share-gift",
+      "id": "norway-fund-tesla-pay",
       "importance": 3,
       "category": "イーロン・マスク",
-      "title": "子どもへのスペースX株贈与、毎年続けるとマスク氏",
-      "summary": "マスク氏はXで、全米の子どもにスペースX株を毎年さらに1株ずつ贈ると表明した。先に会社と本人から計2株を贈るとしていたもので、毎年の分の対象条件は示していない。祝日明け27日のスペースX株は3％前後上昇したが、6月の初値150ドルをなお1割余り下回る。",
-      "point": "株主の大幅な増加につながる一方、配る株の規模や条件が今後の焦点になる。",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/spacex-stock-rises-after-musk-pledges-annual-share-giveaway-for-kids-140708762.html",
-      "publishedAt": "2026-11-27"
-    },
-    {
-      "id": "grok-bot-higher-plan",
-      "importance": 2,
-      "category": "イーロン・マスク",
-      "title": "Grok Botにより多く使える上位プラン、マスク氏が導入へ",
-      "summary": "月2000〜5000ドルを払ってでも使用量を増やしたいという利用者の投稿に、マスク氏が「実装する」と応じた。価格や時期は示していない。赤字でサービスを提供しては事業を伸ばせないとも述べ、上位プランへの切り替えを簡単にするとした。現在の最上位プランは月200ドル。",
-      "point": "AIエージェントの提供費用が重いなか、高額プランで収益性を高める方向を示した。",
-      "source": "TeslaNorth",
-      "url": "https://teslanorth.com/2026/11/27/grok-bot-higher-usage-plan-elon-musk",
-      "publishedAt": "2026-11-27"
+      "title": "ノルウェー政府系ファンド、マスク氏の報酬案に再び反対",
+      "summary": "運用資産2兆2000億ドルのノルウェー政府年金基金を運用するNBIMは、12月3日のテスラ年次株主総会で、マスク氏の2025年報酬案に反対票を投じると表明した。投票に拘束力はない。一方、マスク氏の取締役再任には賛成する。",
+      "point": "最大で1兆ドル相当の株式をもたらしうる過去最大級の報酬案に、大口の機関投資家が改めて透明性を求めた形で、総会での賛否の行方が注目されます。",
+      "source": "インベスティング・ドットコム",
+      "url": "https://www.investing.com/news/company-news/norways-wealth-fund-to-vote-against-musks-tesla-pay-package-again-5054280",
+      "publishedAt": "2026-11-28"
     }
   ]
 }
