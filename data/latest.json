@@ -1,84 +1,95 @@
 {
-  "date": "2026-11-30",
-  "issuedAt": "2026-11-30T05:46:59+09:00",
-  "overview": "週末で大きな発表は少なめでした。米国の計算資源規制と蒸留対策が中国勢の次期モデルを遅らせているとの報道や、マスク氏が語ったGoogleによるSpaceXの計算資源の追加借り入れなど、計算資源をめぐる動きが中心です。英中銀はAI関連の資金調達が金融の安定を脅かしうると警告し、国内ではSakana AIが30Bの推論モデルを発表しました。",
+  "date": "2026-12-01",
+  "issuedAt": "2026-12-01T05:47:03+09:00",
+  "overview": "Anthropicが次期モデルの事前学習を1月まで延ばし、Amodei CEOは開発ペースを抑える法整備を提案しました。同じ日にOpenAIも超知能に向けた業界共通の安全基準を呼びかけ、最前線の各社が「速度の管理」を語り始めています。一方、AmazonのTrainium外販計画やNVIDIAのファン氏の議会証言など、計算資源をめぐる動きも続きます。",
   "items": [
     {
-      "id": "china-ai-chip-curbs-glm",
+      "id": "anthropic-delays-pretraining",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Anthropic、次期モデルの事前学習を1月に延期",
+      "summary": "Amodei CEOが論考を公開し、次期モデルの事前学習を11月から1月へ少なくとも6週間遅らせたと明らかにした。重みを守るセキュリティと整合性（アラインメント）の質を高めるためで、事故が理由ではないという。100人を超える技術者を安全・セキュリティ部門へ移し、新しいモデルを次の開発に使う前に14日間待つ試みも始める。",
+      "point": "最先端の開発企業が自ら学習を遅らせるのは異例。60〜90日の待機期間などを盛り込んだ法制化の原則も示しており、来年の米議会での議論に影響しそうです。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "openai-superintelligence-standards",
       "importance": 3,
       "category": "政策",
-      "title": "米の計算資源規制と蒸留対策、中国AIの次期モデルに遅れとロイター",
-      "summary": "ロイターは関係者の話として、Z.AI（智譜）が11月に予定していた次期旗艦モデル「GLM-5.5」の公開がずれ込み、2027年1〜3月期以降になる可能性があると報じた。11月19日に施行された米商務省の規則で、中国企業が海外のデータセンターで大量の計算資源を使うには許可が必要になった。Moonshot AIも主要モデルの更新間隔が延びると見ているという。",
-      "point": "安価な計算資源の借用と他社モデルからの蒸留という中国勢の追い上げの手段が、同時に狭まりつつあることを示している。なお智譜の幹部は遅れを否定するような投稿をしており、情報源は匿名である点に注意。",
-      "source": "Reuters（Investing.com掲載）",
-      "url": "https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154",
-      "publishedAt": "2026-11-26"
+      "title": "OpenAI、超知能に向けた業界共通の安全基準を提案",
+      "summary": "アルトマン氏とブロックマン氏が同じ日に文書を公開し、超知能に近づくAIについて各社が共有する安全基準を設けるよう呼びかけた。能力の節目ごとに十分な安全策を示してから先へ進む考え方で、厳しい対策を取る企業が競争で不利にならないようにする狙いがあるという。具体的な数値や、誰が基準を定めて守らせるかは示していない。",
+      "point": "AnthropicとOpenAIがそろって「開発速度の歯止め」を打ち出したことで、業界ルールづくりが政策の焦点になりつつあります。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "publishedAt": "2026-11-30"
     },
     {
-      "id": "google-spacex-more-compute",
+      "id": "amazon-trainium-external-sales",
       "importance": 2,
       "category": "ビジネス",
-      "title": "マスク氏「GoogleがSpaceXの計算資源をさらに借りたい意向」",
-      "summary": "マスク氏は28日、X上でGoogleがSpaceXから追加の計算資源を借りることに関心を示していると投稿した。規模や時期、価格には触れていない。GoogleはすでにSpaceXと、2026年10月から2029年6月まで月9億2000万ドルを払って約11万基のNVIDIA製GPUなどを使う契約を結んでいる。",
-      "point": "自前のTPUを持つGoogleでさえ外部のGPUを買い増そうとしているとすれば、計算資源の不足が続いていることを示す。ただし両社は正式な合意を明らかにしていない。",
-      "source": "Reuters（Investing.com掲載）",
-      "url": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241",
-      "publishedAt": "2026-11-28"
+      "title": "Amazon、AIチップTrainiumを社外のデータセンターへ販売へ",
+      "summary": "Bloombergによると、AmazonはAIチップTrainiumを組み込んだシステムを、AWSの外にある顧客のデータセンター向けに2027年後半から出荷する準備を進めている。すでに他社が建てた施設で互換性の試験をしているという。価格や顧客名は公表されておらず、TSMCの3ナノ工程をどれだけ確保できるかが規模を左右する。",
+      "point": "クラウドの中だけで使ってきた自社チップを外販すれば、NVIDIAの顧客層と正面から競うことになります。",
+      "source": "Bloomberg（Yahoo Finance経由）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-coming-nvidia-customers-own-122208318.html",
+      "publishedAt": "2026-11-30"
     },
     {
-      "id": "boe-ai-financing-risk",
+      "id": "google-search-ai-training-optout",
       "importance": 2,
-      "category": "ビジネス",
-      "title": "英中銀、AI関連の資金調達は「複雑で循環的」と警告　影響は4兆ドル超",
-      "summary": "イングランド銀行の金融政策委員会は金融安定報告で、大手クラウド企業がAIに関わる潜在的なエクスポージャーを4兆ドル強と見積もった。資金の流れは複雑で循環的、不透明になっていると指摘し、AI市場の一部で起きた混乱が国債や株式の市場に広がるおそれがあるとした。大手クラウド企業の社債発行は今年3050億ドルを超える見通し。",
-      "point": "中央銀行がAI投資を金融システムのリスクとして正面から扱い始めた。同じ企業が出資者・顧客・供給者を兼ねる構造への警戒が強まっている。",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/amp/technology/artificial-intelligence/ai-firms-4-trillion-exposure-amplifies-global-market-risks-boe-126112601042_1.html",
-      "publishedAt": "2026-11-26"
-    },
-    {
-      "id": "sakana-namazu-small",
-      "importance": 2,
-      "category": "国内",
-      "title": "Sakana AI、30Bの推論モデル「Namazu Small」を発表",
-      "summary": "Sakana AIは、NVIDIAのNemotron 3 Nanoを土台に自社で追加学習した、総パラメータ300億（稼働30億）の推論モデル「Namazu Small」を発表した。同社の測定では、25のベンチマーク平均でNVIDIAの1200億パラメータ級モデルNemotron 3 Superを上回り、特にウェブ検索や長文処理で差が大きい。一方、知識を問う問題は苦手としている。",
-      "point": "小型でも検索や長文処理に強いモデルを国内企業が出した。企業のオンプレミス向けに12月に提供を始める計画と報じられているが、API・価格・ライセンスはまだ公表されていない。",
-      "source": "AlphaSignal",
-      "url": "https://alphasignal.ai/news/sakana-ai-s-30b-namazu-small-beats-nvidia-s-120b-model-on-25-benchmarks",
-      "publishedAt": "2026-11-26"
-    },
-    {
-      "id": "canada-compute-fund-1b",
-      "importance": 1,
-      "category": "政策",
-      "title": "カナダ、AI計算資源の補助基金を10億カナダドルに拡大",
-      "summary": "カナダ政府はAI Compute Access Fundに7億カナダドルを追加し、総額を10億カナダドルとした。国内資本で国内でデータを処理する事業者を使う場合は対象費用の最大80%、それ以外は最大50%を補助する。最初の公募は健康・生命科学の分野で、2027年1月4日まで受け付ける。",
-      "point": "",
-      "source": "Digital Watch Observatory",
-      "url": "https://dig.watch/updates/canada-ai-compute-access-fund-expansion",
-      "publishedAt": "2026-11-26"
-    },
-    {
-      "id": "samsung-humanoid-ces",
-      "importance": 1,
       "category": "プロダクト",
-      "title": "サムスン、初の人型ロボットを1月のCES 2027で披露へ",
-      "summary": "サムスン電子は、自社開発の人型ロボットを2027年1月にラスベガスで開かれるCESで初公開する計画と報じられた。11月26日には取締役会向けに約90分の実演を行い、全身の制御や手での物の扱いを見せたという。名称や仕様、発売時期は明らかにしていない。",
-      "point": "",
-      "source": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027",
+      "title": "Google検索、履歴を残したままAI学習を拒否できる設定",
+      "summary": "Googleは、検索・マップ・ショッピングの履歴を保存したまま、今後の利用データを生成AIの学習に使わせない設定を追加すると発表した。これまでは履歴そのものをオフにするしかなかった。対象はこれからの利用分だけで、過去のデータは含まれない。設定は順次展開される。",
+      "point": "検索データの学習利用を個別に断れるようになり、利用者のプライバシー管理の選択肢が広がります。",
+      "source": "Google公式ブログ",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "huang-house-testimony",
+      "importance": 2,
+      "category": "政策",
+      "title": "NVIDIAのファン氏、きょう下院で非公開の聴取に",
+      "summary": "CEOに復帰したNVIDIAのジェンスン・ファン氏が、12月1日（米国時間）に下院の複数の委員会で非公開の聴取を受ける。先端チップが規制をくぐって中国に渡ったとされる問題や、中国への情報提供が疑われる人物との関係が焦点。上院での公開の公聴会も予定されているが、日程はまだ決まっていない。",
+      "point": "聴取の内容しだいで、年末に向けた対中チップ規制の法案づくりが加速する可能性があります。",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "deepmind-self-improvement",
+      "importance": 2,
+      "category": "研究",
+      "title": "DeepMindトップ、Geminiの躍進は「自己改良」のおかげと説明",
+      "summary": "8月にGoogle DeepMindのトップに就いたコライ・カヴクチュオール氏がFTの取材に答え、最近の性能向上と開発の速さはAIが自らを改良していく技術の進歩によるものだと述べた。最前線にいることを最優先とし、汎用AI（AGI）が長期の目標だとした。人間による監督は手放さないとも強調したが、具体的な仕組みは明かしていない。",
+      "point": "AIがAIの開発を助ける段階に入ったと大手が認めた形で、Anthropicが設けた「14日の待機」とも重なる論点です。",
+      "source": "Financial Times（TipRanks経由）",
+      "url": "https://www.tipranks.com/news/the-fly/google-deepmind-ceo-says-ai-leap-driven-by-self-improvement-ft-reports-thefly-news",
       "publishedAt": "2026-11-29"
     },
     {
-      "id": "tvasahi-ai-cm-his",
+      "id": "aws-reinvent-2026-opens",
+      "importance": 1,
+      "category": "開発者",
+      "title": "AWS re:Invent開幕、CEO基調講演にアルトマン氏",
+      "summary": "AWSの年次イベントre:Inventがラスベガスで12月4日まで開かれる。12月1日のガーマンCEOの基調講演にはOpenAIのアルトマン氏が登壇する予定で、AIエージェントの本番運用が中心テーマとみられる。",
+      "point": "",
+      "source": "Tech Times",
+      "url": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "ninjacode-engineer-survey",
       "importance": 1,
       "category": "国内",
-      "title": "テレビ朝日、生成AIを使ったテレビCMの第2弾を制作",
-      "summary": "テレビ朝日は社内の「AIクリエイティブスタジオ」が手がけた、生成AIを使うテレビCMの第2弾を発表した。HISの「2026 Bリーグ 地域熱狂」篇で、実写とAIの映像を組み合わせている。バスケットボールW杯予選の中継で11月27日から放送している。",
+      "title": "生成AIでエンジニアの6割が作業時間短縮、2割弱は増加",
+      "summary": "オンラインスクールのNinja Codeが調査結果を公表した。生成AIを使うエンジニアの61.7%が確認や修正を含めても作業時間が減ったと答えた一方、18.1%は逆に増えたと答えた。",
       "point": "",
-      "source": "BRANC",
-      "url": "https://branc.jp/article/2026/11/29/3332.html",
-      "publishedAt": "2026-11-29"
+      "source": "マイナビニュース",
+      "url": "https://news.mynavi.jp/techplus/article/20261130-5445556",
+      "publishedAt": "2026-11-30"
     }
   ]
 }

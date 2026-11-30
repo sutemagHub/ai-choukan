@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-01",
+  "issuedAt": "2026-12-01T05:47:03+09:00",
+  "overview": "Anthropicが次期モデルの事前学習を1月まで延ばし、Amodei CEOは開発ペースを抑える法整備を提案しました。同じ日にOpenAIも超知能に向けた業界共通の安全基準を呼びかけ、最前線の各社が「速度の管理」を語り始めています。一方、AmazonのTrainium外販計画やNVIDIAのファン氏の議会証言など、計算資源をめぐる動きも続きます。",
+  "items": [
+    {
+      "id": "anthropic-delays-pretraining",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Anthropic、次期モデルの事前学習を1月に延期",
+      "summary": "Amodei CEOが論考を公開し、次期モデルの事前学習を11月から1月へ少なくとも6週間遅らせたと明らかにした。重みを守るセキュリティと整合性（アラインメント）の質を高めるためで、事故が理由ではないという。100人を超える技術者を安全・セキュリティ部門へ移し、新しいモデルを次の開発に使う前に14日間待つ試みも始める。",
+      "point": "最先端の開発企業が自ら学習を遅らせるのは異例。60〜90日の待機期間などを盛り込んだ法制化の原則も示しており、来年の米議会での議論に影響しそうです。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "openai-superintelligence-standards",
+      "importance": 3,
+      "category": "政策",
+      "title": "OpenAI、超知能に向けた業界共通の安全基準を提案",
+      "summary": "アルトマン氏とブロックマン氏が同じ日に文書を公開し、超知能に近づくAIについて各社が共有する安全基準を設けるよう呼びかけた。能力の節目ごとに十分な安全策を示してから先へ進む考え方で、厳しい対策を取る企業が競争で不利にならないようにする狙いがあるという。具体的な数値や、誰が基準を定めて守らせるかは示していない。",
+      "point": "AnthropicとOpenAIがそろって「開発速度の歯止め」を打ち出したことで、業界ルールづくりが政策の焦点になりつつあります。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "amazon-trainium-external-sales",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "Amazon、AIチップTrainiumを社外のデータセンターへ販売へ",
+      "summary": "Bloombergによると、AmazonはAIチップTrainiumを組み込んだシステムを、AWSの外にある顧客のデータセンター向けに2027年後半から出荷する準備を進めている。すでに他社が建てた施設で互換性の試験をしているという。価格や顧客名は公表されておらず、TSMCの3ナノ工程をどれだけ確保できるかが規模を左右する。",
+      "point": "クラウドの中だけで使ってきた自社チップを外販すれば、NVIDIAの顧客層と正面から競うことになります。",
+      "source": "Bloomberg（Yahoo Finance経由）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amazon-coming-nvidia-customers-own-122208318.html",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "google-search-ai-training-optout",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "Google検索、履歴を残したままAI学習を拒否できる設定",
+      "summary": "Googleは、検索・マップ・ショッピングの履歴を保存したまま、今後の利用データを生成AIの学習に使わせない設定を追加すると発表した。これまでは履歴そのものをオフにするしかなかった。対象はこれからの利用分だけで、過去のデータは含まれない。設定は順次展開される。",
+      "point": "検索データの学習利用を個別に断れるようになり、利用者のプライバシー管理の選択肢が広がります。",
+      "source": "Google公式ブログ",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "huang-house-testimony",
+      "importance": 2,
+      "category": "政策",
+      "title": "NVIDIAのファン氏、きょう下院で非公開の聴取に",
+      "summary": "CEOに復帰したNVIDIAのジェンスン・ファン氏が、12月1日（米国時間）に下院の複数の委員会で非公開の聴取を受ける。先端チップが規制をくぐって中国に渡ったとされる問題や、中国への情報提供が疑われる人物との関係が焦点。上院での公開の公聴会も予定されているが、日程はまだ決まっていない。",
+      "point": "聴取の内容しだいで、年末に向けた対中チップ規制の法案づくりが加速する可能性があります。",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "deepmind-self-improvement",
+      "importance": 2,
+      "category": "研究",
+      "title": "DeepMindトップ、Geminiの躍進は「自己改良」のおかげと説明",
+      "summary": "8月にGoogle DeepMindのトップに就いたコライ・カヴクチュオール氏がFTの取材に答え、最近の性能向上と開発の速さはAIが自らを改良していく技術の進歩によるものだと述べた。最前線にいることを最優先とし、汎用AI（AGI）が長期の目標だとした。人間による監督は手放さないとも強調したが、具体的な仕組みは明かしていない。",
+      "point": "AIがAIの開発を助ける段階に入ったと大手が認めた形で、Anthropicが設けた「14日の待機」とも重なる論点です。",
+      "source": "Financial Times（TipRanks経由）",
+      "url": "https://www.tipranks.com/news/the-fly/google-deepmind-ceo-says-ai-leap-driven-by-self-improvement-ft-reports-thefly-news",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "aws-reinvent-2026-opens",
+      "importance": 1,
+      "category": "開発者",
+      "title": "AWS re:Invent開幕、CEO基調講演にアルトマン氏",
+      "summary": "AWSの年次イベントre:Inventがラスベガスで12月4日まで開かれる。12月1日のガーマンCEOの基調講演にはOpenAIのアルトマン氏が登壇する予定で、AIエージェントの本番運用が中心テーマとみられる。",
+      "point": "",
+      "source": "Tech Times",
+      "url": "https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "ninjacode-engineer-survey",
+      "importance": 1,
+      "category": "国内",
+      "title": "生成AIでエンジニアの6割が作業時間短縮、2割弱は増加",
+      "summary": "オンラインスクールのNinja Codeが調査結果を公表した。生成AIを使うエンジニアの61.7%が確認や修正を含めても作業時間が減ったと答えた一方、18.1%は逆に増えたと答えた。",
+      "point": "",
+      "source": "マイナビニュース",
+      "url": "https://news.mynavi.jp/techplus/article/20261130-5445556",
+      "publishedAt": "2026-11-30"
+    }
+  ]
+}
