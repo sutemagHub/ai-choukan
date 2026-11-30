@@ -1,62 +1,84 @@
 {
-  "date": "2026-11-29",
-  "issuedAt": "2026-11-29T11:16:58+09:00",
-  "overview": "マスク氏がXで、グーグルがスペースXの計算資源をさらに借りたい意向だと明かし、AIインフラ事業の拡大に注目が集まっています。米紙は、イランがStarlinkを対米軍事作戦に利用していたと報道。スペースXは宇宙軍のデータ網衛星と国際宇宙ステーション補給船の打ち上げを相次いで控え、テスラでは12月3日の株主総会を前にノルウェー政府系ファンドが報酬案への反対を表明しました。",
+  "date": "2026-11-30",
+  "issuedAt": "2026-11-30T11:16:51+09:00",
+  "overview": "スペースXは、イランがStarlinkを対米攻撃に使ったとする米紙報道を「事実無根」と強く否定し、撤回と謝罪を求めた。打ち上げではFalcon 9がISS補給船シグナスを送り出した一方、宇宙軍向けの衛星打ち上げは1日延期された。マスク氏はAI業界で来年、資金不足が深刻になると警告している。",
   "items": [
     {
-      "id": "google-more-compute",
+      "id": "spacex-denies-iran-starlink-report",
       "importance": 3,
       "category": "スペースX",
-      "title": "グーグルが計算資源の追加借り受けに関心とマスク氏",
-      "summary": "マスク氏は28日、グーグルがスペースXからさらに計算能力を借りることに関心を示しているとXに投稿した。詳細は明かしていない。グーグルは既存契約で2026年10月から2029年6月まで月9億2000万ドルを支払い、エヌビディア製GPU約11万基などを利用する。",
-      "point": "計算資源の貸し出しはスペースXの新たな収益の柱で、追加契約が実現すれば、テキサスとアリゾナで計画する総額740億ドル超の新拠点への投資の裏付けになります。",
-      "source": "ロイター（The Star経由）",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex",
-      "publishedAt": "2026-11-28"
+      "title": "イランのStarlink利用報道、スペースXが全面否定",
+      "summary": "ワシントン・ポスト紙が、イランが対米戦争でStarlinkを無人機攻撃の管制に使ったと報じたことに対し、スペースXは29日、Xで「明白な誤り」だと反論し、撤回と謝罪を求めた。社内にも国防総省からも裏付けはないとしている。国防総省の報道官も、報道が根拠とする報告書の存在を把握していないと述べた。",
+      "point": "下院情報委員会の次期委員長が同社に説明を求める考えを示しており、軍事・安全保障面でのStarlinkの扱いをめぐる議論が続く可能性がある。",
+      "source": "TechCrunch／AFP",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "publishedAt": "2026-11-29"
     },
     {
-      "id": "iran-starlink-wapo",
+      "id": "falcon9-cygnus-ng25-launch",
       "importance": 2,
       "category": "スペースX",
-      "title": "イランがStarlinkを対米作戦に利用と米紙報道",
-      "summary": "ワシントン・ポストは、2月末に始まった紛争の初期にイラン軍がStarlinkを使って米軍への作戦を支援していたと報じた。社内の議論を知る関係者によると、マスク氏はこれを知って激怒したという。国防長官には、指揮統制や無人機運用での利用について機密報告が行われたとされる。",
-      "point": "Starlinkの利用規約は攻撃的な兵器への利用を禁じており、敵対勢力による利用をどう防ぐかが、軍とも取引する同社の管理体制の課題として浮かびます。",
-      "source": "ニューズウィーク（ワシントン・ポストの報道を引用）",
-      "url": "https://newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137",
-      "publishedAt": "2026-11-28"
+      "title": "Falcon 9、ISS補給船シグナスの打ち上げに成功",
+      "summary": "Falcon 9が29日、ノースロップ・グラマンの補給船「シグナスXL」（NG-25）をケープカナベラルから打ち上げた。物資約5トンを積み、12月1日にISSのロボットアームで捕獲される予定。第1段は約7分半後に着陸帯へ帰還した。",
+      "point": "シグナスは自社ロケットが使えない間、Falcon 9での打ち上げが続いており、ISS補給でスペースXへの依存が大きいことを示している。",
+      "source": "Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "publishedAt": "2026-11-29"
     },
     {
-      "id": "ussf-380-launch",
-      "importance": 2,
-      "category": "スペースX",
-      "title": "宇宙軍データ網衛星「USSF-380」きょう打ち上げへ",
-      "summary": "スペースXは米宇宙軍のミッションUSSF-380を、カリフォルニア州バンデンバーグ基地からFalcon 9で打ち上げる予定。発射時間帯は日本時間29日13時39分から4時間。宇宙データネットワークの基幹衛星を運ぶもので、1段目B1082は27回目の飛行となり、洋上の回収船に着陸する計画。",
-      "point": "スペースXはこの衛星群の打ち上げで22億9000万ドルの契約を得ており、2027年末の全地球運用開始に向けた軍事通信網整備の一環です。",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-      "publishedAt": "2026-11-28"
-    },
-    {
-      "id": "cygnus-crs25-pad",
+      "id": "ussf-380-scrub",
       "importance": 1,
       "category": "スペースX",
-      "title": "補給船シグナスとFalcon 9が発射台に到着",
-      "summary": "NASAによると、ノースロップ・グラマンの補給船シグナスXLを載せたFalcon 9がフロリダの発射台に到着した。打ち上げは日本時間30日0時47分の予定で、天候が許容範囲となる確率は75％。物資約5トンを国際宇宙ステーションへ運ぶ。",
+      "title": "宇宙軍データ網衛星「USSF-380」、打ち上げを1日延期",
+      "summary": "スペースXは28日夜（米西部時間）に予定していた米宇宙軍の通信網向け衛星「USSF-380」の打ち上げを直前に中止した。理由は明らかにしていない。カリフォルニア州バンデンバーグから、29日夜（日本時間30日昼前）に再び挑む予定とされた。",
       "point": "",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "starlink-cyber-monday-deal",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "Starlink、米国で家庭向けプランを半年半額に",
+      "summary": "Starlinkは米国の一部地域の新規利用者を対象に、家庭向けサービスの最初の6カ月を半額にするサイバーマンデー割引を行っている。最安プランは月27.5ドルからで、受付は30日まで。",
+      "point": "",
+      "source": "TeslaNorth",
+      "url": "https://teslanorth.com/2026/11/29/starlink-cyber-monday-2026-us-residential-deal/",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "musk-warns-ai-cash-shortage",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "AI業界の資金不足「来年は深刻に」とマスク氏",
+      "summary": "マスク氏はXへの投稿で、AI業界の資金不足は来年深刻になると指摘し、膨大な計算資源を動かし冷やし安定させるのは非常に難しいと述べた。データセンターの稼働が遅れると、AI企業は数千億ドル規模の追加資金が必要になるおそれがあるとビジネスインサイダーは伝えている。",
+      "point": "自らもAIに巨額を投じるスペースXのトップの発言で、AI関連株が調整局面にあるなか、投資の持続性への関心を集めている。",
+      "source": "Business Insider Japan",
+      "url": "https://www.businessinsider.jp/article/2611-elon-musk-warning-ai-compute-data-centers-cash-spacex-tesla/",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "musk-spacex-128-quintillion",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "スペースXの価値「いずれ128京ドルに」とマスク氏",
+      "summary": "マスク氏はXで、人類が多惑星に住み、太陽エネルギーの100万分の1を利用できるようになれば、スペースXの企業価値は約128京ドルに達しうると投稿した。時期は示していない。現在の時価総額は約2兆ドル規模とされる。",
+      "point": "具体的な見通しではなく長期の構想を示したもので、株価が振れやすいなか投資家へのメッセージとして受け止められている。",
+      "source": "TheStreet",
+      "url": "https://thestreet.com/investing/stocks/elon-musk-sends-spacex-stock-investors-a-blunt-signal-for-2027",
       "publishedAt": "2026-11-28"
     },
     {
-      "id": "norway-fund-tesla-pay",
-      "importance": 3,
+      "id": "musk-appeals-twitter-verdict",
+      "importance": 1,
       "category": "イーロン・マスク",
-      "title": "ノルウェー政府系ファンド、マスク氏の報酬案に再び反対",
-      "summary": "運用資産2兆2000億ドルのノルウェー政府年金基金を運用するNBIMは、12月3日のテスラ年次株主総会で、マスク氏の2025年報酬案に反対票を投じると表明した。投票に拘束力はない。一方、マスク氏の取締役再任には賛成する。",
-      "point": "最大で1兆ドル相当の株式をもたらしうる過去最大級の報酬案に、大口の機関投資家が改めて透明性を求めた形で、総会での賛否の行方が注目されます。",
-      "source": "インベスティング・ドットコム",
-      "url": "https://www.investing.com/news/company-news/norways-wealth-fund-to-vote-against-musks-tesla-pay-package-again-5054280",
-      "publishedAt": "2026-11-28"
+      "title": "ツイッター株主訴訟の評決、マスク氏が控訴審で取り消し求める",
+      "summary": "2022年のツイッター買収前の投稿で株主をだましたとする陪審評決について、マスク氏側は第9巡回区控訴裁判所に取り消しを求める書面を出した。株主の損失が虚偽の発言によるとは示されていないと主張している。原告側は支払額が利息を除き約26億ドルになると見積もっている。",
+      "point": "",
+      "source": "The Hill（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-appeals-2-6b-twitter-013135424.html",
+      "publishedAt": "2026-11-25"
     }
   ]
 }
