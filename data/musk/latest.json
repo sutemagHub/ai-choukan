@@ -1,84 +1,62 @@
 {
-  "date": "2026-11-30",
-  "issuedAt": "2026-11-30T11:16:51+09:00",
-  "overview": "スペースXは、イランがStarlinkを対米攻撃に使ったとする米紙報道を「事実無根」と強く否定し、撤回と謝罪を求めた。打ち上げではFalcon 9がISS補給船シグナスを送り出した一方、宇宙軍向けの衛星打ち上げは1日延期された。マスク氏はAI業界で来年、資金不足が深刻になると警告している。",
+  "date": "2026-12-01",
+  "issuedAt": "2026-12-01T11:22:18+09:00",
+  "overview": "テスラとスペースXが株式交換による合併を協議していると米紙が報じ、両社の株価がそろって上昇しました。打ち上げでは前日に延期された宇宙軍のデータ網衛星「USSF-380」が無事に軌道へ向かい、イランのStarlink利用をめぐる報道ではトランプ大統領が「可能性はある」と述べるなど議論が続いています。",
   "items": [
     {
-      "id": "spacex-denies-iran-starlink-report",
+      "id": "tesla-spacex-merger-talks",
       "importance": 3,
       "category": "スペースX",
-      "title": "イランのStarlink利用報道、スペースXが全面否定",
-      "summary": "ワシントン・ポスト紙が、イランが対米戦争でStarlinkを無人機攻撃の管制に使ったと報じたことに対し、スペースXは29日、Xで「明白な誤り」だと反論し、撤回と謝罪を求めた。社内にも国防総省からも裏付けはないとしている。国防総省の報道官も、報道が根拠とする報告書の存在を把握していないと述べた。",
-      "point": "下院情報委員会の次期委員長が同社に説明を求める考えを示しており、軍事・安全保障面でのStarlinkの扱いをめぐる議論が続く可能性がある。",
-      "source": "TechCrunch／AFP",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "publishedAt": "2026-11-29"
-    },
-    {
-      "id": "falcon9-cygnus-ng25-launch",
-      "importance": 2,
-      "category": "スペースX",
-      "title": "Falcon 9、ISS補給船シグナスの打ち上げに成功",
-      "summary": "Falcon 9が29日、ノースロップ・グラマンの補給船「シグナスXL」（NG-25）をケープカナベラルから打ち上げた。物資約5トンを積み、12月1日にISSのロボットアームで捕獲される予定。第1段は約7分半後に着陸帯へ帰還した。",
-      "point": "シグナスは自社ロケットが使えない間、Falcon 9での打ち上げが続いており、ISS補給でスペースXへの依存が大きいことを示している。",
-      "source": "Space.com",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
-      "publishedAt": "2026-11-29"
-    },
-    {
-      "id": "ussf-380-scrub",
-      "importance": 1,
-      "category": "スペースX",
-      "title": "宇宙軍データ網衛星「USSF-380」、打ち上げを1日延期",
-      "summary": "スペースXは28日夜（米西部時間）に予定していた米宇宙軍の通信網向け衛星「USSF-380」の打ち上げを直前に中止した。理由は明らかにしていない。カリフォルニア州バンデンバーグから、29日夜（日本時間30日昼前）に再び挑む予定とされた。",
-      "point": "",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
-      "publishedAt": "2026-11-29"
-    },
-    {
-      "id": "starlink-cyber-monday-deal",
-      "importance": 1,
-      "category": "スペースX",
-      "title": "Starlink、米国で家庭向けプランを半年半額に",
-      "summary": "Starlinkは米国の一部地域の新規利用者を対象に、家庭向けサービスの最初の6カ月を半額にするサイバーマンデー割引を行っている。最安プランは月27.5ドルからで、受付は30日まで。",
-      "point": "",
-      "source": "TeslaNorth",
-      "url": "https://teslanorth.com/2026/11/29/starlink-cyber-monday-2026-us-residential-deal/",
-      "publishedAt": "2026-11-29"
-    },
-    {
-      "id": "musk-warns-ai-cash-shortage",
-      "importance": 3,
-      "category": "イーロン・マスク",
-      "title": "AI業界の資金不足「来年は深刻に」とマスク氏",
-      "summary": "マスク氏はXへの投稿で、AI業界の資金不足は来年深刻になると指摘し、膨大な計算資源を動かし冷やし安定させるのは非常に難しいと述べた。データセンターの稼働が遅れると、AI企業は数千億ドル規模の追加資金が必要になるおそれがあるとビジネスインサイダーは伝えている。",
-      "point": "自らもAIに巨額を投じるスペースXのトップの発言で、AI関連株が調整局面にあるなか、投資の持続性への関心を集めている。",
-      "source": "Business Insider Japan",
-      "url": "https://www.businessinsider.jp/article/2611-elon-musk-warning-ai-compute-data-centers-cash-spacex-tesla/",
+      "title": "テスラとスペースX、株式交換での合併を協議と米紙",
+      "summary": "ウォール・ストリート・ジャーナルによると、スペースXとテスラは全額株式による統合を協議しており、年内か年明け早々の合意を目指している。交換比率やテスラ株主への上乗せ幅は未決着。報道を受け、30日の両社株はともに約3%上昇した。両社は10月に独立取締役による特別委員会を設けている。",
+      "point": "両社の時価総額は合わせて3兆ドル規模とされ、実現すれば史上最大の企業合併となる。マスク氏の事業がAIを軸に一体化する節目になり得る。",
+      "source": "Yahoo Finance（International Business Times、WSJ報道を引用）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-shares-rise-merger-212143716.html",
       "publishedAt": "2026-11-30"
     },
     {
-      "id": "musk-spacex-128-quintillion",
+      "id": "ussf-380-launch",
       "importance": 2,
-      "category": "イーロン・マスク",
-      "title": "スペースXの価値「いずれ128京ドルに」とマスク氏",
-      "summary": "マスク氏はXで、人類が多惑星に住み、太陽エネルギーの100万分の1を利用できるようになれば、スペースXの企業価値は約128京ドルに達しうると投稿した。時期は示していない。現在の時価総額は約2兆ドル規模とされる。",
-      "point": "具体的な見通しではなく長期の構想を示したもので、株価が振れやすいなか投資家へのメッセージとして受け止められている。",
-      "source": "TheStreet",
-      "url": "https://thestreet.com/investing/stocks/elon-musk-sends-spacex-stock-investors-a-blunt-signal-for-2027",
-      "publishedAt": "2026-11-28"
+      "category": "スペースX",
+      "title": "宇宙軍データ網衛星「USSF-380」、1日遅れで打ち上げ成功",
+      "summary": "Falcon 9が日本時間30日午後、カリフォルニア州バンデンバーグ基地から米宇宙軍のデータ網向け衛星を打ち上げた。前夜は理由非公表で中止していた。同日朝のISS補給船シグナスに続き13時間足らずで2回目の打ち上げで、ブースターは27回目の飛行を終えて洋上の回収船に着地した。",
+      "point": "11月だけで6回目の国家安全保障ミッションで、軍需での存在感の大きさを示す。年内のFalcon 9打ち上げは125回に達した。",
+      "source": "Spaceflight Now / Space.com",
+      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "publishedAt": "2026-11-30"
     },
     {
-      "id": "musk-appeals-twitter-verdict",
+      "id": "iran-starlink-trump",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "イランのStarlink利用報道、トランプ氏「可能性ある」",
+      "summary": "イランがStarlinkを対米攻撃に使ったとする米紙報道について、トランプ大統領は29日、記者に問われ「可能性はある」と答えた。一方、国防総省の報道官は該当する中央軍の報告の記録はないとしている。スペースXは報道を事実無根として撤回を求め、マスク氏も同紙を批判している。",
+      "point": "前日に伝えた否定声明の続報。大統領の発言で、Starlinkの紛争地での管理のあり方に改めて関心が集まっている。",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "tesla-agm-merger-letter",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "テスラ株主総会を前に、合併の早期実現を求める声",
+      "summary": "テスラは12月3日に年次株主総会を開くが、スペースXとの合併は議題に含まれない。合併の早期実現を求める株主の書簡には6,400人超、計1,750万株超分の署名が集まった。マスク氏は合併を支持しているが、利益相反のため交渉には加わっていない。",
+      "point": "合併にはテスラの発行済み株式の過半数の賛成が必要とされ、マスク氏の持ち分は約2割にとどまる。総会での経営陣の説明が注目される。",
+      "source": "Not a Tesla App",
+      "url": "https://www.notateslaapp.com/news/5109/tesla-and-spacex-close-in-on-34-trillion-merger-report",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "clsa-upgrade-tesla",
       "importance": 1,
       "category": "イーロン・マスク",
-      "title": "ツイッター株主訴訟の評決、マスク氏が控訴審で取り消し求める",
-      "summary": "2022年のツイッター買収前の投稿で株主をだましたとする陪審評決について、マスク氏側は第9巡回区控訴裁判所に取り消しを求める書面を出した。株主の損失が虚偽の発言によるとは示されていないと主張している。原告側は支払額が利息を除き約26億ドルになると見積もっている。",
+      "title": "CLSA、合併観測でテスラ株の評価を引き上げ",
+      "summary": "香港の証券会社CLSAはテスラ株の投資判断を「ホールド」から「アウトパフォーム」に上げ、目標株価を400ドルから520ドルに引き上げた。スペースXとの合併でテスラ株主に35%の上乗せがつく想定で試算している。",
       "point": "",
-      "source": "The Hill（Yahoo Finance）",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-appeals-2-6b-twitter-013135424.html",
-      "publishedAt": "2026-11-25"
+      "source": "Yahoo Finance（International Business Times）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-shares-rise-merger-212143716.html",
+      "publishedAt": "2026-11-30"
     }
   ]
 }
