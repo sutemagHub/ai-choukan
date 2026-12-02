@@ -1,62 +1,73 @@
 {
-  "date": "2026-12-01",
-  "issuedAt": "2026-12-01T11:22:18+09:00",
-  "overview": "テスラとスペースXが株式交換による合併を協議していると米紙が報じ、両社の株価がそろって上昇しました。打ち上げでは前日に延期された宇宙軍のデータ網衛星「USSF-380」が無事に軌道へ向かい、イランのStarlink利用をめぐる報道ではトランプ大統領が「可能性はある」と述べるなど議論が続いています。",
+  "date": "2026-12-02",
+  "issuedAt": "2026-12-02T11:21:55+09:00",
+  "overview": "エヌビディアがスペースXと共同設計した宇宙向けAIシステムを発表し、軌道上データセンター構想が具体化してきました。テスラとの統合協議は監督体制や助言会社が明らかになり、テスラ株は約5か月ぶりの高値に。Starlinkをめぐってはウクライナやイランの件で議会や同盟国の動きが続いています。",
   "items": [
     {
-      "id": "tesla-spacex-merger-talks",
+      "id": "nvidia-kyber-galaxy",
       "importance": 3,
       "category": "スペースX",
-      "title": "テスラとスペースX、株式交換での合併を協議と米紙",
-      "summary": "ウォール・ストリート・ジャーナルによると、スペースXとテスラは全額株式による統合を協議しており、年内か年明け早々の合意を目指している。交換比率やテスラ株主への上乗せ幅は未決着。報道を受け、30日の両社株はともに約3%上昇した。両社は10月に独立取締役による特別委員会を設けている。",
-      "point": "両社の時価総額は合わせて3兆ドル規模とされ、実現すれば史上最大の企業合併となる。マスク氏の事業がAIを軸に一体化する節目になり得る。",
-      "source": "Yahoo Finance（International Business Times、WSJ報道を引用）",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-shares-rise-merger-212143716.html",
-      "publishedAt": "2026-11-30"
+      "title": "エヌビディア、スペースXと共同設計の宇宙AI基盤を発表",
+      "summary": "エヌビディアは12月1日、AI計算機「Vera Rubin NVL72」を宇宙向けに作り直した「Kyber Galaxy」を発表した。スペースXと共同で設計し、GPU72基とCPU36基を地上版の約3分の1の大きさに収める。太陽光で動くスペースXの衛星に組み込んで低軌道に配置し、2027年の打ち上げを予定している。",
+      "point": "マスク氏は再使用型のStarshipで計算衛星「Starmind」を軌道へ運ぶとしており、FCC承認に続いて宇宙データセンター構想の中身が見えてきた。",
+      "source": "NVIDIA（ニュースリリース）",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "publishedAt": "2026-12-01"
     },
     {
-      "id": "ussf-380-launch",
+      "id": "merger-special-committee",
       "importance": 2,
       "category": "スペースX",
-      "title": "宇宙軍データ網衛星「USSF-380」、1日遅れで打ち上げ成功",
-      "summary": "Falcon 9が日本時間30日午後、カリフォルニア州バンデンバーグ基地から米宇宙軍のデータ網向け衛星を打ち上げた。前夜は理由非公表で中止していた。同日朝のISS補給船シグナスに続き13時間足らずで2回目の打ち上げで、ブースターは27回目の飛行を終えて洋上の回収船に着地した。",
-      "point": "11月だけで6回目の国家安全保障ミッションで、軍需での存在感の大きさを示す。年内のFalcon 9打ち上げは125回に達した。",
-      "source": "Spaceflight Now / Space.com",
-      "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
+      "title": "テスラとの統合協議、独立取締役5人が監督と英紙",
+      "summary": "英フィナンシャル・タイムズによると、テスラとスペースXの株式交換による統合協議は、利害関係のない取締役5人（テスラ3人、スペースX2人）が監督している。助言役はスペースXがモルガン・スタンレーとゴールドマン・サックス、テスラがエバコアを起用した。両社は年内の条件合意を目指しているという。",
+      "point": "マスク氏が両社の大株主であるため、少数株主の利益を守る体制が統合の成否を左右する。",
+      "source": "Benzinga（英FT報道を引用）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-3-5-trillion-033018391.html",
       "publishedAt": "2026-11-30"
     },
     {
-      "id": "iran-starlink-trump",
+      "id": "no-starlink-falcon9-november",
       "importance": 2,
       "category": "スペースX",
-      "title": "イランのStarlink利用報道、トランプ氏「可能性ある」",
-      "summary": "イランがStarlinkを対米攻撃に使ったとする米紙報道について、トランプ大統領は29日、記者に問われ「可能性はある」と答えた。一方、国防総省の報道官は該当する中央軍の報告の記録はないとしている。スペースXは報道を事実無根として撤回を求め、マスク氏も同紙を批判している。",
-      "point": "前日に伝えた否定声明の続報。大統領の発言で、Starlinkの紛争地での管理のあり方に改めて関心が集まっている。",
-      "source": "Newsweek",
-      "url": "https://www.newsweek.com/iran-used-elon-musks-starlink-to-attack-us-forces-report-12776137",
-      "publishedAt": "2026-11-29"
+      "title": "11月はFalcon 9のStarlink打ち上げゼロ、4年ぶり",
+      "summary": "スペースXは11月、Falcon 9でStarlink衛星を一度も打ち上げなかった。こうした月は2022年11月以来となる。同月のFalcon 9は米国の安全保障ミッション6回やISS補給船の打ち上げに充てられた。Starlinkの稼働衛星は約1万1200基に達している。",
+      "point": "Starlinkの打ち上げを大型のStarshipへ移していく流れの表れとみられ、Falcon 9の役割が変わりつつある。",
+      "source": "Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
+      "publishedAt": "2026-12-01"
     },
     {
-      "id": "tesla-agm-merger-letter",
+      "id": "nato-starlink-alternatives",
       "importance": 2,
-      "category": "イーロン・マスク",
-      "title": "テスラ株主総会を前に、合併の早期実現を求める声",
-      "summary": "テスラは12月3日に年次株主総会を開くが、スペースXとの合併は議題に含まれない。合併の早期実現を求める株主の書簡には6,400人超、計1,750万株超分の署名が集まった。マスク氏は合併を支持しているが、利益相反のため交渉には加わっていない。",
-      "point": "合併にはテスラの発行済み株式の過半数の賛成が必要とされ、マスク氏の持ち分は約2割にとどまる。総会での経営陣の説明が注目される。",
-      "source": "Not a Tesla App",
-      "url": "https://www.notateslaapp.com/news/5109/tesla-and-spacex-close-in-on-34-trillion-merger-report",
-      "publishedAt": "2026-11-30"
+      "category": "スペースX",
+      "title": "ウクライナのStarlink制限受け、同盟国が代替網を模索",
+      "summary": "米Defense Oneによると、ウクライナでは10月に高速で飛ぶドローンとのStarlink接続が途絶え、11月中旬に速度制限が再び導入された。これを受けNATO加盟10か国と韓国は11月17日に共同の取り組み「STARLIFT」を始め、EUは自前の衛星網IRIS²を348基に拡大した。",
+      "point": "一企業の判断で軍事通信が左右される状況への懸念から、Starlinkに頼らない通信網づくりが各国で進んでいる。",
+      "source": "Defense One",
+      "url": "https://www.defenseone.com/defense-systems/2026/12/ukraine-starlink-allies-workaround/417490/",
+      "publishedAt": "2026-12-01"
     },
     {
-      "id": "clsa-upgrade-tesla",
+      "id": "iran-starlink-congress",
       "importance": 1,
-      "category": "イーロン・マスク",
-      "title": "CLSA、合併観測でテスラ株の評価を引き上げ",
-      "summary": "香港の証券会社CLSAはテスラ株の投資判断を「ホールド」から「アウトパフォーム」に上げ、目標株価を400ドルから520ドルに引き上げた。スペースXとの合併でテスラ株主に35%の上乗せがつく想定で試算している。",
+      "category": "スペースX",
+      "title": "イランのStarlink利用報道、米議会で説明要求広がる",
+      "summary": "イランがStarlinkを米軍への作戦に使ったとする米紙報道をめぐり、下院情報委員会の次期委員長に就くヒムズ議員らがスペースXに説明を求めている。スペースXは報道を「明白な誤り」として訂正を要求している。",
       "point": "",
-      "source": "Yahoo Finance（International Business Times）",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-shares-rise-merger-212143716.html",
-      "publishedAt": "2026-11-30"
+      "source": "Law Commentary",
+      "url": "https://www.lawcommentary.com/articles/elon-musk-spacex-iran-starlink-congress",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "tesla-stock-5month-high",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "統合観測でテスラ株が約5か月ぶり高値、総会は3日",
+      "summary": "テスラ株は1日、前日比2.59%高の424.46ドルで取引を終え、7月1日以来の高値となった。スペースXとの統合協議が進んでいるとの米紙報道が背景にある。マスク氏はテスラ株の約25%保有を望んでおり、現在は約20%。年次株主総会は米東部時間3日に開かれる。",
+      "point": "統合が実現すればマスク氏の持ち分と議決権が大きく変わるため、株主総会での議論や発言が注目される。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html",
+      "publishedAt": "2026-12-01"
     }
   ]
 }
