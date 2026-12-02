@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-03",
+  "issuedAt": "2026-12-03T05:47:53+09:00",
+  "overview": "元Googleのジェフ・ディーン氏らの新会社が12億ドルという異例の規模のシード資金を集め、「AIがAIを改良する」研究への期待の大きさを示しました。OpenAIは常時稼働のエージェント「Dots」を月20ドルのPlusと欧州へ広げ、AWSの年次イベントではエージェントを管理する仕組みの発表が続いています。NVIDIAのファン氏は議会で、自社チップの一部が中国へ流れたことを事実上認めました。",
+  "items": [
+    {
+      "id": "discovery-loop-seed",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "ジェフ・ディーン氏らの新会社、シードで12億ドル調達",
+      "summary": "元Googleチーフサイエンティストのジェフ・ディーン氏が8月に共同創業したDiscovery Loopが、12億ドルのシードラウンドを終えたと発表した。Radical VenturesとKhosla Venturesが主導し、Alphabetも出資して計算資源を提供する。AIエージェントが自社のモデルや基盤を改良する仕組みを研究しており、これまでに5000回以上の自動改良を回したという。",
+      "point": "シード段階としては過去最大級で、「AIによるAIの自己改良」に投資家が巨額を賭け始めたことを示す。Google出身の中核研究者の独立が相次ぐ流れでもある。",
+      "source": "Reuters（Investing.com経由）",
+      "url": "https://www.investing.com/news/stock-market-news/exgoogle-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-in-seed-round-5062276",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "openai-dots-plus-europe",
+      "importance": 3,
+      "category": "プロダクト",
+      "title": "OpenAIの常時稼働エージェント「Dots」、Plusと欧州へ拡大",
+      "summary": "OpenAIは、9月にProと法人向けで始めた常時稼働型エージェント「Dots」を、月20ドルのChatGPT Plus利用者へ世界的に順次広げると発表した。規制面の手続きで遅れていたEU・英国・スイスでも提供を始める。Plusでは18歳以上が対象で、追加料金なしで最初のDotを作れる。",
+      "point": "バックグラウンドで動き続けるエージェントが一般向けの価格帯に降りてきた。欧州での提供開始は、規制下でもエージェント製品を出せることを示す試金石になる。",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "huang-chips-diverted-china",
+      "importance": 2,
+      "category": "政策",
+      "title": "NVIDIAのファン氏、チップの一部が中国へ流れたと認める",
+      "summary": "米下院の非公開聴取で、NVIDIAのジェンスン・ファンCEOが自社チップの一部が中国へ横流しされたことを認めたと、民主党のミークス議員が明らかにした。2025年には宣誓の上で「流出の証拠はない」と述べていた。一方、共和党側の資料は回答をはぐらかしたと伝えており、議事録は公開されていない。",
+      "point": "輸出規制の実効性が問われる中、議会で追加の規制法案が検討されている。NVIDIAに追跡義務などが課される可能性が高まる。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "openai-aws-gpt-6-2-cyber",
+      "importance": 2,
+      "category": "安全性",
+      "title": "OpenAIとAWS、防御向けの「GPT-6.2 Cyber」で協力拡大",
+      "summary": "OpenAIはAWSとの提携拡大の一環として、サイバー防御向けモデル「GPT-6.2 Cyber」を発表した。少ないトークンでセキュリティ作業をこなせるとし、Amazon Bedrockで近く使えるようになる。重要インフラ分野の利用向けに最大2500万ドル分のAWSクレジットを用意し、両社の技術者が共同で顧客の現場に入る。",
+      "point": "攻撃にも使えるサイバー能力を、防御側に限って提供する枠組みが大手クラウドへ広がる。公開日やベンチマークはまだ示されていない。",
+      "source": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "deepmind-cellgemma",
+      "importance": 2,
+      "category": "研究",
+      "title": "Google DeepMind、薬への細胞の反応を予測する公開モデル「CellGemma」",
+      "summary": "Google DeepMindは、薬や遺伝子編集などへの人の細胞の反応を予測するオープンモデル「CellGemma」を公開した。Gemma 4を土台に5億6400万件超の細胞状態で学習し、Apache 2.0で配布する。GPU1枚で仮想スクリーニングができ、共同研究ではCAR-T細胞の働きを助ける化合物の候補を見つけた。",
+      "point": "創薬の実験前に候補を絞り込む道具が、誰でも手元で動かせる形で公開された。生命科学でのオープンモデル活用が進みそうだ。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "aws-agent-identity-continuum",
+      "importance": 2,
+      "category": "開発者",
+      "title": "AWS、AIエージェントに専用IDを付与　他社クラウドの棚卸しも",
+      "summary": "AWSはre:Inventで、AIエージェント一体ごとに検証可能なIDと短期の認証情報を与える「IAM for agents」を発表した。操作はすべてログで追える。あわせて、AWS・Azure・Google Cloudで動くエージェントを未登録のものも含めて一覧にする「Continuum for agents」や、監査向けの証跡収集機能も示した。",
+      "point": "企業がエージェントを試験から本番へ移す際の最大の壁は管理と監査だ。クラウド大手がその土台を整え始めた。",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "eu-ai-act-dec2",
+      "importance": 2,
+      "category": "政策",
+      "title": "EU AI法、生成物への表示義務の猶予が終了",
+      "summary": "EUのAI法で12月2日、既に市場にある生成AIにも、生成物をAI製と機械で判別できるよう印を付ける義務が全面的に適用された。同日、本人の同意のない性的画像や児童の性的画像を作るAIの禁止も発効し、違反には最大3500万ユーロか世界売上高の7%の制裁金が科される。",
+      "point": "生成AIを欧州で提供する企業は、透かしなどの表示対応が待ったなしになった。",
+      "source": "Dataconomy",
+      "url": "https://dataconomy.com/2026/12/02/eu-ban-on-ai-nudification-apps-takes-effect-today",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "aws-context-duckdb",
+      "importance": 1,
+      "category": "開発者",
+      "title": "AWS、データの意味をエージェントに伝える「AWS Context」を正式提供",
+      "summary": "AWSは、企業データの意味や定義をAIエージェントに伝える「AWS Context」を一般提供した。分析サービスを、エージェントがよく使うオープンソースのデータベースエンジンDuckDBを軸に作り直すことも明らかにした。利用者ごとに予算を設定できる「Bedrock Gateway」も限定プレビューに入った。",
+      "point": "",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/01/agents-at-the-center-aws-unveils-technology-structure-for-supporting-its-growing-autonomous-customers/",
+      "publishedAt": "2026-12-01"
+    }
+  ]
+}
