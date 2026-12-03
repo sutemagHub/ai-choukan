@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-04",
+  "issuedAt": "2026-12-04T05:46:07+09:00",
+  "overview": "AIコーディングのCognitionが評価額780億ドルで大型調達し、ChatGPTの有料会員も1億人を超えるなど、生成AIの稼ぐ力を示す話題が並んだ。GoogleはGemini 4 Liveで音声AIを大幅に速め、エージェント機能のTasksも世界で無料化。一方でAIを使った攻撃の実例も報告された。",
+  "items": [
+    {
+      "id": "cognition-78b",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "Devin開発のCognition、評価額780億ドルで30億ドル超を調達",
+      "summary": "AIコーディングエージェント「Devin」を手がける米Cognitionが、30億ドルを超える資金調達を発表した。評価額は780億ドルで、9月の480億ドルから大きく上昇。Founders FundやGeneral Catalystなどが主導し、年換算の売上は9億ドルから14億ドル超に伸びたという。",
+      "point": "コーディングエージェントが実際の売上を生む事業に育ち、投資家がその成長に高い値段を付けていることを示す。",
+      "source": "Cognition（公式ブログ）",
+      "url": "https://cognition.com/blog/cognition-at-78b",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "gemini-4-live",
+      "importance": 3,
+      "category": "モデル",
+      "title": "Google、音声AI「Gemini 4 Live」と同時通訳版を公開",
+      "summary": "Googleがリアルタイム音声モデル「Gemini 4 Live」と、70以上の言語に対応する「Gemini 4 Live Translate」を発表した。最初の音声が返るまでの時間は前世代の3分の1以下の約0.39秒に。考える深さの調整や2,000種以上の声も選べ、開発者はLive APIやAI Studioでプレビュー利用できる。",
+      "point": "音声での対話や通訳が人同士の会話に近い速さになり、音声エージェントやコールセンター用途の実用性が一段上がる。",
+      "source": "Google（公式ブログ）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "chatgpt-100m-paid",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "ChatGPTの有料会員が1億人を突破　2月から倍増",
+      "summary": "OpenAIは、ChatGPTの有料会員が1億人を超え、週間利用者が12億人に達したと明らかにした。2月時点の有料会員は5000万人超で、約9か月でほぼ倍になった。常時動くアシスタント「Dots」を月20ドルのPlusプランにも広げたのと同じ時期の発表となった。",
+      "point": "無料中心だった生成AIで、お金を払う利用者が大規模に増えていることを示す数字。ただ個人向けと法人向けの内訳は公表されていない。",
+      "source": "tech-ish（OpenAIの発表を報道）",
+      "url": "https://tech-ish.com/2026/12/02/chatgpt-100-million-paying-subscribers/",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "ms-cyberstrikeai-isp",
+      "importance": 2,
+      "category": "安全性",
+      "title": "Microsoft、AI支援の攻撃ツールでネット事業者が侵入被害と報告",
+      "summary": "Microsoftの脅威分析チームは、ある通信事業者のLinuxサーバーへの侵入に、AIを使う侵入テスト用フレームワーク「CyberStrikeAI」が関わっていたと報告した。報道によれば攻撃者は数分で加入者データに到達し、13分で周辺サーバー3台に足場を築いた。完全な自律攻撃ではないとしている。",
+      "point": "本来は正規の診断用に作られたAIツールが攻撃を大幅に速めている実例で、防御側の検知と対応の速さが一層問われる。",
+      "source": "Microsoft Security Blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "jp-growth-plan-ai-construction",
+      "importance": 2,
+      "category": "国内",
+      "title": "政府の投資計画案、支援する建設案件に「AI活用」を要件に",
+      "summary": "高市政権が掲げる戦略17分野の5年間の投資計画案が判明した。政府が支援する投資案件の建設では、AIの活用を条件にする方向で、約4.8万人分の作業の省力化を見込む。建設現場の人手不足が国内投資の足かせになっていることへの対応だ。",
+      "point": "補助や支援の条件にAI活用を組み込むことで、国内の建設業でのAI導入が政策の力で進む可能性がある。",
+      "source": "日本経済新聞",
+      "url": "https://nikkei.com/article/DGXZQOUA035NJ0T01C26A2000000",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "gemini-tasks-free-190",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "GoogleのAI代行機能「Gemini Tasks」、190の国・地域で無料に",
+      "summary": "Googleは、電話や予約、買い物などをAIが代わりにこなす「Gemini Tasks」を、190の国と地域で無料提供すると発表した。これまでは6か国に限られていた。5月の開発者会議では「Gemini Spark」の名前で紹介されていた機能だ。",
+      "point": "OpenAIのDotsなど、ユーザーの代わりに動くエージェント機能の普及競争が、無料化と地域拡大の段階に入った。",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "fujitsu-digital-twin-intelligence",
+      "importance": 1,
+      "category": "国内",
+      "title": "富士通、AIとの対話でデジタルツインを自動構築する仕組みを開発",
+      "summary": "富士通は、検証したい課題や条件を入力するとAIがデジタルツインを組み立てる「Digital Twin Intelligence」を開発した。データやモデルを部品として登録し再利用できるライブラリとあわせ、12月から国内外で試験提供を始める。",
+      "point": "",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2161472.html",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "hiverge-40m",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "元DeepMind研究者のHiverge、アルゴリズム探索AIで4000万ドル調達",
+      "summary": "Google DeepMind出身の研究者が創業したHivergeが、4000万ドルを調達した。Pluralが主導し、NVIDIAなども参加。AIを使って新しいアルゴリズムを自動で発見するエンジンの開発を進める。",
+      "point": "",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/timkeary/2026/12/03/ex-deepmind-researchers-raise-40-million-for-an-ai-discovery-engine/",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "soket-ai-27m",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "インドのSoket AI、自国発の基盤モデル開発へ2700万ドル調達",
+      "summary": "インド政府のAI計画「IndiaAI Mission」の支援を受けるベンガルールのSoket AIが、シード段階で2700万ドルを調達した。インド発の最先端AIモデルの開発に充てる。",
+      "point": "",
+      "source": "ANI",
+      "url": "https://aninews.in/news/business/indiaai-mission-backed-startup-soket-ai-raises-usd-27-million-seed-round-to-build-frontier-ai20261203150554",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "genai-award-2026-finalists",
+      "importance": 1,
+      "category": "国内",
+      "title": "「生成AI大賞2026」のファイナリスト8組が決定",
+      "summary": "一般社団法人Generative AI Japanは、企業や団体の生成AI活用を表彰する「生成AI大賞2026」のファイナリスト8組を発表した。最終審査は12月16日に行われる。",
+      "point": "",
+      "source": "Generative AI Japan（PR TIMES）",
+      "url": "https://prtimes.jp/main/html/rd/p/000000020.000136396.html",
+      "publishedAt": "2026-12-03"
+    }
+  ]
+}
