@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "issuedAt": "2026-12-03T11:16:49+09:00",
+  "overview": "テスラとスペースXが共同で進める半導体工場「Terafab」の遅れに備え、テスラがインテルと委託生産を協議したと報じられました。スペースXのAIデータセンター「Colossus 2」はTVAの送電網に接続。米国時間3日にはテスラの株主総会があり、合併協議の行方に関心が集まっています。",
+  "items": [
+    {
+      "id": "tesla-intel-terafab-backup",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "Terafab遅延に備え、テスラがインテルと協議と報道",
+      "summary": "米The Informationによると、テスラはスペースXと共同で進める半導体工場Terafabが計画より遅れた場合に備え、自社AIチップの製造をインテルに委ねる案を協議した。年内に届く予定だったASMLの製造装置は試験ラインの準備が間に合わず、2027年初めにずれ込んだという。",
+      "point": "マスク氏は10月の決算説明会で、試作チップを2027年半ば、量産を2028年7〜9月期と「非常に野心的」な日程を示していました。遅延が現実味を帯びれば、両社のAI計算資源の計画にも影響します。",
+      "source": "Yahoo Finance（The Information報道を引用）",
+      "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "colossus2-tva-grid",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "AIデータセンター「Colossus 2」、TVA送電網に接続",
+      "summary": "テネシー川流域開発公社（TVA）は、スペースXのAIデータセンター「Colossus 2」が同公社の送電網につながったと公表した。マスク氏は、これで1ギガワット近い電力が加わると述べているが、具体的な供給量はTVA側からは示されていない。",
+      "point": "大規模なAI学習には安定した電力確保が欠かせず、公共の送電網からの供給はスペースXのAI事業拡大を支える基盤になります。",
+      "source": "WBRC/RocketCityNow（TVA発表）",
+      "url": "https://www.rocketcitynow.com/article/news/nation-world/spacexs-colossus-2-data-center-connects-tva-power-grid-tennessee/525-8215ee39-441c-494a-9ab7-4370dadecfd4",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "nrol-132-dec4",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "偵察衛星「NROL-132」、4日にカリフォルニアから打ち上げ予定",
+      "summary": "スペースXは米国家偵察局（NRO）の機密ミッションNROL-132を、太平洋時間4日正午すぎにバンデンバーグ宇宙軍基地からFalcon 9で打ち上げる予定。第1段は太平洋上のドローン船に着陸させる計画。",
+      "point": "",
+      "source": "Ventura County Star（USA TODAY Network）",
+      "url": "https://www.aol.com/articles/spacex-plans-1-rocket-launch-140130000.html",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "tesla-agm-merger-hurdles",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "テスラ株主総会きょう、スペースX合併に高いハードル",
+      "summary": "テスラは米国時間3日に年次株主総会を開く。議題は取締役選任などで合併の議案はないが、スペースXとの株式交換による統合協議が報じられた直後だけに、マスク氏の発言に注目が集まる。実際に合併するには、発行済み株式の過半数の賛成と米欧中の規制当局の審査が必要になる。",
+      "point": "マスク氏のテスラ議決権は約2割にとどまり、一般株主の支持が不可欠です。総会でどこまで具体的な説明があるかが、統合の行方を占う材料になります。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/02/spacex-tesla-merger-coming-soon-biggest-hurdles-standing-in-its-way",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "musk-no-alien-evidence",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "「宇宙人の証拠は見たことがない」とマスク氏",
+      "summary": "マスク氏はポッドキャスト番組で、地球外生命の証拠を見たことはないと話した。約1万1000基の衛星を運用しているが、異星の宇宙船を避ける軌道変更をしたことは一度もないと述べ、中国のSNSでも大きな話題になった。",
+      "point": "",
+      "source": "TASS",
+      "url": "https://tass.com/society/2227889",
+      "publishedAt": "2026-12-01"
+    }
+  ]
+}
