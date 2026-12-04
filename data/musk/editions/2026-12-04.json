@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-04",
+  "issuedAt": "2026-12-04T11:16:58+09:00",
+  "overview": "テスラの株主総会でデンホルム会長が、スペースXとの合併は「まだ合意していない」と述べた一方、米CNBCはクリスマス前の発表をめざして交渉が加速していると報じました。総会ではマスク氏ら取締役3人が再選。スペースXはStarlink衛星約1000基の計画的な廃棄を発表し、アリゾナのデータセンター計画は郡と州司法長官の対立が続いています。",
+  "items": [
+    {
+      "id": "tesla-spacex-merger-no-deal-yet",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "テスラとの合併「まだ合意なし」、CNBCは年内発表を報道",
+      "summary": "テスラのデンホルム会長は米国時間3日の株主総会で、スペースXとの合併協議は進展しているものの合意には至っておらず、実現も保証できないと述べました。一方、米CNBCは関係者の話として、両社がクリスマス前の合意発表をめざして条件の詰めを急いでいると報じています。",
+      "point": "株式交換の比率やテスラ株主へのプレミアムが焦点です。スペースXが米軍の契約企業であることから、テスラの中国事業の扱いが大きな障壁になるとみられています。",
+      "source": "TechCrunch／CNBC（TechnoEdge経由）",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "starlink-deorbit-1000",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "Starlink、衛星約1000基を制御落下で廃棄へ",
+      "summary": "Starlinkは1日、すべての衛星に地上との常時通信を求めるよう安全基準を引き上げ、これに合わない約1000基を制御しながら大気圏に再突入させると発表しました。降下中も衝突回避機能は維持し、米宇宙軍や他の事業者と調整して人の住む地域から離れた海上に落とすとしています。",
+      "point": "2024年の約100基を大きく上回る規模の廃棄です。衛星の大量運用に伴う安全対策や、再突入による環境への影響に関心が集まりそうです。",
+      "source": "Drive Tesla Canada（Starlinkの発表）",
+      "url": "https://driveteslacanada.ca/news/starlink-deorbit-1000-satellites/",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "colossus3-cochise-county-ag",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "アリゾナのAI拠点計画、郡が州司法長官の延期要請を退ける",
+      "summary": "スペースXがアリゾナ州コチース郡に計画するデータセンター「Colossus 3」をめぐり、郡の監督委員会は1日、審査の延期を求めたメイズ州司法長官に対し、その要請は特別な重みを持たないとする書簡を全会一致で送ることを決めました。郡の計画委員会は9日に許可の公聴会と採決を予定しています。",
+      "point": "計画は最大600万キロワットの電力を使う可能性があり、州司法長官は州の発電能力の約2割に当たると指摘しています。電力や水の負担をめぐる議論の行方が注目されます。",
+      "source": "Tucson Daily Brief／アリゾナ州司法長官事務所",
+      "url": "https://tucsondailybrief.com/news-reports/cochise-bos-2026-12-01.html",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "tesla-agm-musk-reelected",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "テスラ株主総会、マスク氏ら取締役3人を再選",
+      "summary": "テスラは米国時間3日、テキサス州オースティンの工場で年次株主総会を開き、マスク氏、デンホルム会長、ストローベル氏の取締役再選が承認されたと発表しました（暫定集計）。役員報酬への助言投票も承認され、会計監査人の選任も可決されました。",
+      "point": "議決権行使助言会社のISSとグラスルイスはデンホルム氏の再選に反対を推奨していましたが、経営陣への支持が示された形です。合併協議を進める体制が維持されます。",
+      "source": "Drive Tesla Canada",
+      "url": "https://driveteslacanada.ca/news/tesla-shareholders-reelect-musk-denholm-straubel-board/",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "new-mexico-sues-musk-xai",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "ニューメキシコ州、Grokの性的画像めぐりマスク氏個人とxAIを提訴",
+      "summary": "米ニューメキシコ州の司法省は、xAIのAI「Grok」が本人の同意なく未成年者を含む人物の性的な画像を生成したとして、マスク氏個人とxAIを州の裁判所に提訴しました。社内外からの警告を無視したと主張し、不公正取引法違反など6つの請求で差し止めや制裁金を求めています。",
+      "point": "11月の2州による提訴に続く動きで、今回はマスク氏本人が被告に含まれています。AI生成画像をめぐる州の法的責任追及が広がっています。",
+      "source": "Telemundo（ニューメキシコ州司法省の発表）",
+      "url": "https://www.telemundo51.com/noticias/tecnologia/nuevo-mexico-demanda-elon-musk-xai-imagenes-sexuales-grok/2855623/",
+      "publishedAt": "2026-12-01"
+    }
+  ]
+}
