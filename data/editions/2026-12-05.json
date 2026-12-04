@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-05",
+  "issuedAt": "2026-12-05T05:46:29+09:00",
+  "overview": "米政権のAIタスクフォースが大手6社に安全対策の初めての期限を設け、DeepSeekも危険なモデルの公開に条件を付けるなど、安全をめぐるルールづくりが一段進んだ。Anthropicは上場1カ月でNasdaq-100入りが決まり、国内では富士通が独自構造の国産LLMを発表した。",
+  "items": [
+    {
+      "id": "wh-ai-taskforce-deadlines",
+      "importance": 3,
+      "category": "政策",
+      "title": "米政権のAIタスクフォース、大手6社に安全対策の初期限",
+      "summary": "ホワイトハウスのAIタスクフォースとSpaceX、Google、Meta、NVIDIA、OpenAI、Anthropicの6社が、自主的な合意に初めて期日を設けたとSemaforが報じた。社内の安全チーム設置と外部監査人の起用を12月31日までに、独立した遵守審査委員会の設置と内部統制の基準づくりを1月31日までに進める。",
+      "point": "これまで中身の見えにくかった米国のフロンティアAI規律に具体的な日付が付いた。ただし合意に法的拘束力や罰則はなく、実効性が今後の焦点になる。",
+      "source": "Semafor（Political Wire経由）",
+      "url": "https://politicalwire.com/2026/12/04/trump-ai-task-force-sets-first-safety-control-deadlines/",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "anthropic-nasdaq100",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "Anthropic、上場1カ月でNasdaq-100入りへ　12月21日から",
+      "summary": "Nasdaqは、Anthropicを年次の銘柄入れ替えに合わせてNasdaq-100に加えると発表した。新規上場企業向けの早期採用ルールが適用され、12月21日の取引開始前に反映される。発表日の株価は8%上がり121.04ドルで引けた。",
+      "point": "AI開発企業が主要株価指数の構成銘柄になることで、パッシブ運用の資金が流れ込み、一般投資家の資産にもAI企業の比重が増していく。",
+      "source": "CNBC / Nasdaq",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "pqc-joint-statement",
+      "importance": 2,
+      "category": "安全性",
+      "title": "AI・IT大手8社、耐量子暗号への早期移行を共同で呼びかけ",
+      "summary": "NSAが国家安全保障システムに耐量子暗号への移行を急ぐよう勧告したのを受け、Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社が、NISTの標準規格を支持し移行を急ぐべきだとする共同声明を出した。NSAはAI企業による暗号関連の発見を理由に挙げた。",
+      "point": "AIによる数学研究が暗号の安全性を揺さぶり得るという認識が、政府と業界の共通認識になりつつある。一方、米当局は「差し迫った広範な脅威」ではないとも説明している。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "deepseek-open-weight-policy",
+      "importance": 2,
+      "category": "安全性",
+      "title": "DeepSeek、危険度の高いモデルは公開を見送る方針を示す",
+      "summary": "DeepSeekはリスク管理方針の概要を公表し、サイバー攻撃や化学・生物兵器、悪用、制御不能の4分野で最先端水準に達したモデルは、十分な安全余裕を社内で確認できない限り重みを公開しないとした。既存モデルの公開は続き、オープン路線は維持すると強調している。",
+      "point": "オープンウェイトの旗手だった中国の主要ラボが、公開に条件を設けた。オープンモデルをめぐる安全性議論に影響しそうだ。",
+      "source": "Quartz",
+      "url": "https://qz.com/deepseek-open-source-limits-safety-policy-120326",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "fujitsu-photon-35b",
+      "importance": 2,
+      "category": "国内",
+      "title": "富士通、独自構造の国産LLM「PHOTON 35B A3B」を開発",
+      "summary": "富士通は、推論を高速にする独自アーキテクチャ「PHOTON」を使い、350億パラメータのモデルを一から学習したと発表した。自社測定では26種のベンチマーク中21種でGoogleのGemma 4 26B A4Bを上回るという。既存のオープンモデルをPHOTON構造に変換して長文処理を最大約10倍速くする技術も示し、顧客との試行を始めた。",
+      "point": "国産の基盤モデルとアーキテクチャで性能と効率を両立させる試み。成績は富士通自身の測定で、第三者による検証はこれからになる。",
+      "source": "AI Watch（インプレス）",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2162045.html",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "claude-changelog-design",
+      "importance": 1,
+      "category": "プロダクト",
+      "title": "Anthropic、Claudeの更新履歴ページを開設",
+      "summary": "AnthropicはClaudeの更新をまとめて載せるページを公開した。Claude DesignやClaude Scienceが本体アプリに統合されたことも記されており、単体サイトのDesign利用者は12月14日までにプロジェクトを移すか保存する必要がある。",
+      "point": "",
+      "source": "The Independent AI",
+      "url": "https://theindependentai.com/news/2026-12-04/claude-changelog-every-update",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "gemini-deferred-tier",
+      "importance": 1,
+      "category": "開発者",
+      "title": "Google Cloud、急がない処理を半額にするGeminiの新料金枠",
+      "summary": "Google Cloudは、すぐに結果がいらないバックグラウンド処理向けに、Geminiの利用料を通常の従量課金より50%安くする「deferred」枠を用意した。大量のデータ処理やエージェントの裏方作業のコストを抑えられる。",
+      "point": "",
+      "source": "IT Brief",
+      "url": "https://itbrief.com.au/story/google-cloud-launches-deferred-gemini-tier-for-ai-tasks",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "chatgpt-voice-retire",
+      "importance": 1,
+      "category": "プロダクト",
+      "title": "ChatGPT、旧来の音声モードを12月11日に終了",
+      "summary": "OpenAIはChatGPTのAdvanced VoiceとStandard Voiceを12月11日で終え、音声機能の改良を新しいGPT-Liveに集中させる。同日にはAPIでも旧モデルの提供終了が予定されている。",
+      "point": "",
+      "source": "OpenAI リリースノート（Releasebot経由）",
+      "url": "https://releasebot.io/updates/openai/chatgpt",
+      "publishedAt": "2026-12-04"
+    }
+  ]
+}
