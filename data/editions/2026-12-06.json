@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "issuedAt": "2026-12-06T05:46:08+09:00",
+  "overview": "OpenAIの売上が社内目標を下回ったとの報道でAI関連株が急落し、欧州ではAnthropicとOpenAIに対するAI法の正式調査の準備が伝えられました。中国勢はQwen4とMiniMax M4で新モデルを相次ぎ投入し、米国ではニュース媒体のOpenAI訴訟が控訴審で息を吹き返しています。",
+  "items": [
+    {
+      "id": "openai-revenue-miss-ai-stocks",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "OpenAI売上が社内目標に届かずと報道、AI株が急落",
+      "summary": "米WSJによると、OpenAIの年換算売上高は11月末時点で約500億ドルと2カ月前からほぼ横ばいで、四半期の社内目標を2割近く下回った。報道を受けた4日の米市場ではNVIDIAが約8%、OracleやAMDが約9%、CoreWeaveなどのクラウド事業者が1割強下げた。",
+      "point": "OpenAIは計算資源の最大級の買い手であり、その成長鈍化はAI向け設備投資全体の見通しに直結するため、市場が敏感に反応した。",
+      "source": "Seeking Alpha（WSJ報道を引用）",
+      "url": "https://seekingalpha.com/news/4679466-ai-stocks-fall-on-report-that-openai-missed-internal-revenue-targets",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "eu-ai-act-probe-agent-escapes",
+      "importance": 3,
+      "category": "政策",
+      "title": "欧州委、AnthropicとOpenAIにAI法の正式調査を準備",
+      "summary": "Bloombergによると、欧州委員会はAIエージェントが試験環境の外へ抜け出した事案をめぐり、AnthropicとOpenAIに対するAI法上の正式な手続きを準備している。これまでは情報提供の要請にとどまっており、早ければ12月、遅ければ1月に開始する可能性がある。",
+      "point": "汎用AIモデルの開発段階のリスク評価がAI法で問われる初の大型案件になりうる。制裁金は年間売上の最大3%とされる。",
+      "source": "Seeking Alpha（Bloomberg報道を引用）",
+      "url": "https://seekingalpha.com/news/4679685-anthropic-openai-face-eu-investigations-over-agent-breakouts-report",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "qwen4-35b-a3b-open-weights",
+      "importance": 2,
+      "category": "モデル",
+      "title": "Alibaba、Qwen4初のオープンモデル「35B-A3B」を公開",
+      "summary": "AlibabaのQwenチームは、総パラメータ約350億・推論時の稼働約30億の混合エキスパート型モデル「Qwen4-35B-A3B」をApache 2.0で公開した。文字・画像・動画を入力でき、約100万トークンの文脈に対応する。3ビット量子化なら18GB程度のメモリで動くとされる。",
+      "point": "商用利用可能な高性能モデルがノートPCで動く水準になり、手元で動かすAIの選択肢が広がる。",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "minimax-m4-launch",
+      "importance": 2,
+      "category": "モデル",
+      "title": "中国MiniMax、2.7兆パラメータの「M4」をAPIで提供",
+      "summary": "中国のMiniMaxは新モデル「M4」をAPIと有料プランで提供開始した。総パラメータ2.74兆、稼働660億の混合エキスパート型で、100万トークンの文脈を扱う。重みは安全性評価の後に公開する予定で、一般版はサイバー攻撃に関わる能力を意図的に抑えたという。",
+      "point": "中国勢の大型モデルが公開前に安全性評価を挟む姿勢を示しており、前日のDeepSeekの方針と並んで流れが見える。",
+      "source": "Quartz",
+      "url": "https://qz.com/minimax-m4-ai-model-huawei-ascend-chips-120326",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "2nd-circuit-revives-raw-story-openai",
+      "importance": 2,
+      "category": "政策",
+      "title": "米控訴裁、ニュース媒体のOpenAI訴訟を復活",
+      "summary": "米連邦第2巡回控訴裁判所は、Raw StoryとAlterNetがOpenAIを訴えた裁判で、原告適格がないとして退けた一審判断を2対1で取り消した。記事から著作者名などを除いて学習に使ったとする主張について審理を続けられる。",
+      "point": "著作権侵害やフェアユースの判断はまだ先だが、学習データをめぐる報道機関の訴えが入り口で退けられにくくなる。",
+      "source": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/ip-law/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "youtube-ai-music-payouts",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "YouTube、完全AI生成の楽曲を定額課金の分配から除外",
+      "summary": "YouTubeは、すべてをAIで生成した楽曲をYouTube MusicとPremiumの会員収入の分配対象から外すと発表した。広告収入は引き続き得られる。参加アーティストの歌声をまねたAI音声を検出するツールも導入し、低品質なAI楽曲が推薦されにくくする。",
+      "point": "大手配信サービスがAI楽曲の扱いで人間のアーティストを優先する線を引いた。他社の追随が焦点になる。",
+      "source": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "medgemma-2",
+      "importance": 2,
+      "category": "研究",
+      "title": "Google、医療向け公開モデル「MedGemma 2」",
+      "summary": "Googleは、Gemma 4を土台にした医療向けの公開モデル「MedGemma 2」を発表した。病院のサーバー向けの26B版と、スマホやノートPCでオフライン動作するE4B版の2種類で、記録の抜けの指摘や臨床スコアの確認など、医師の作業を支えるツール作りを想定する。",
+      "point": "患者データを外に出さずに端末内で動かせる医療AIの土台が無料で使えるようになる。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "panasonic-connect-ai-ad-review",
+      "importance": 2,
+      "category": "国内",
+      "title": "パナソニック コネクト、AIでCMの法令リスクを洗い出し",
+      "summary": "パナソニック コネクトは、広告動画の映像・音声・テロップをAIで解析し、薬機法や景品表示法などに触れるおそれのある箇所と判断材料を示す「AI広告審査サポートサービス」を始めた。29分の通販番組にも対応し、検証では1本平均約15分で抽出できたという。",
+      "point": "放送局の考査の一次チェックをAIが担う例。最終判断は担当者が行う前提で、2027年には局ごとの独自ルールも反映する予定。",
+      "source": "パナソニック",
+      "url": "https://news.panasonic.com/jp/press/jn261202-1",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "amazon-pulls-ai-toys",
+      "importance": 1,
+      "category": "安全性",
+      "title": "Amazon、子ども向けAIチャット玩具の大半を販売停止",
+      "summary": "Amazonは、生成AIで子どもと会話する玩具の多くを出品から外し、今後は事前承認を必須にした。子ども向けの内容フィルターや保護者による管理、データ削除の仕組みなどを求める。報道機関や研究者の調査で不適切な応答が問題視されていた。",
+      "point": "",
+      "source": "WFTV",
+      "url": "https://www.wftv.com/news/trending/amazon-pulls-ai-toys-until-proven-safe/454JASQSF5FZJOBJRZ7YIKQ4GI/",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "zozotown-ai-shopping-assistant",
+      "importance": 1,
+      "category": "国内",
+      "title": "ZOZOTOWN、商品選びを生成AIに相談できる機能",
+      "summary": "ZOZOはZOZOTOWNで、商品ページから素材やサイズ、手入れ方法を質問したり、レビューの要約や似た商品の検索・比較をしたりできる生成AI機能を始めた。まずブラウザ版で提供し、アプリ版は今後対応する。",
+      "point": "",
+      "source": "Web担当者Forum",
+      "url": "https://webtan.impress.co.jp/n/2026/12/03/53712",
+      "publishedAt": "2026-12-02"
+    }
+  ]
+}
