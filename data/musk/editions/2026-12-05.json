@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "issuedAt": "2026-12-05T11:21:45+09:00",
+  "overview": "スペースXはカナダMDAのレーダー衛星をFalcon 9で打ち上げ、インドでのStarlink開始へ向けた手続きも前進しました。マスク氏については、2026年中間選挙での政治献金が過去最大の4億8600万ドルに上ったことが選挙資金報告で明らかになり、テスラ株主総会での人型ロボットや暗号資産をめぐる発言も注目されました。",
+  "items": [
+    {
+      "id": "falcon9-mda-chorus",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "Falcon 9、カナダのレーダー衛星「Chorus」など5基を投入",
+      "summary": "スペースXは12月4日朝（米東部時間）、フロリダ州ケープカナベラルからFalcon 9を打ち上げ、カナダMDAの合成開口レーダー衛星Chorus 2基とICEYEの衛星など計5基を軌道に投入した。第1段ブースターは15回目の飛行を終えて陸上に着地した。",
+      "point": "MDAは衛星との初交信に成功したとしており、2027年の商業運用開始を見込む。Falcon 9は今年126回目の飛行で、高頻度の打ち上げが続いている。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "starlink-india-security",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "Starlink、インドの安全保障要件を「満たした」と表明",
+      "summary": "Starlinkは、インド電気通信局が課した安全保障上の条件をすべて満たし、初期のネットワーク設備も整えたと明らかにした。ただし商用サービスの開始には、最終的な規制当局の承認と周波数の割り当てがまだ必要だという。",
+      "point": "人口の多いインドは衛星通信の大きな潜在市場で、国内大手Jioも独自の衛星網を計画しており、参入の時期が競争を左右する。",
+      "source": "The American Bazaar",
+      "url": "https://americanbazaaronline.com/2026/12/04/starlink-says-it-has-met-indias-security-requirements-493845/",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "starship-flight16-target",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "Starship第16回飛行、12月16日以降を暫定目標か",
+      "summary": "地域の航空交通調整資料に、Starship第16回飛行の予定として12月16日以降との記載があったと報じられた。スペースXは日程を正式に発表しておらず、変更の可能性がある。前回の第15回飛行は11月13日だった。",
+      "point": "",
+      "source": "TeslaNorth",
+      "url": "https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target/",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "musk-midterm-donations",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏の中間選挙献金、過去最大の4億8600万ドル",
+      "summary": "連邦選挙委員会への報告をもとにした報道によると、マスク氏は2026年の米中間選挙で、共和党候補を支援するスーパーPACなどに計4億8600万ドルを拠出した。終盤だけで4100万ドルを投じ、最大の拠出先は自身が設立したアメリカPACだった。",
+      "point": "個人による選挙資金として記録的な規模とされる。支援した候補者の多くは落選したと報じられている。",
+      "source": "Bloomberg（Newsmax経由で確認）",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/musk-gave-record-486-million-to-super-pacs-in-midterm-elections",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "musk-optimus-revenue",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、テスラ売上の8割は将来ロボットに",
+      "summary": "テスラの年次株主総会でマスク氏は、人型ロボットOptimusが将来売上の約8割を占め、ロボタクシーCybercabが約15%になるとの見通しを示した。フリーモント工場のモデルS/X生産ラインはOptimus向けに転換を進めているという。",
+      "point": "現在は自動車が売上の約7割を占めており、事業の中心を移す構想をあらためて示した形。ただし時期や具体的な道筋は示されていない。",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/teslas-elon-musk-reveals-what-could-eventually-drive-80-of-revenue-at-shareholder-meeting",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "musk-bitcoin-ai-risk",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「AIによる暗号資産への当面のリスクはない」",
+      "summary": "マスク氏は株主総会でビットコインの長期的な将来は「良い」と述べ、4日にはXで、AIによる暗号解読で銀行口座や暗号資産がすぐ危険になることはないとの見方を投稿した。テスラとスペースXは合わせて約3万BTCを保有している。",
+      "point": "",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+      "publishedAt": "2026-12-04"
+    }
+  ]
+}
