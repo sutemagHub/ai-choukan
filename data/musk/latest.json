@@ -1,73 +1,62 @@
 {
-  "date": "2026-12-07",
-  "issuedAt": "2026-12-07T11:21:32+09:00",
-  "overview": "スペースXのショットウェル社長が米国防フォーラムで、Starlinkが軍事の攻撃連鎖に「誤用」されていたと述べ、政府向けのStarshieldと役割を分ける姿勢を示しました。同じ場でJPモルガンのダイモンCEOがStarlinkの試験に関心を示し、株式市場では8日の売却制限解除が控えます。マスク氏はF1のハミルトン氏をXで批判し、Cybertruckの次期型にも言及しました。",
+  "date": "2026-12-08",
+  "issuedAt": "2026-12-08T11:16:45+09:00",
+  "overview": "テスラとスペースXが合併交渉を打ち切ったと米国時間7日に開示し、評価額で折り合えなかったことが理由とされました。テスラ株は大きく下げ、マスク氏の資産も目減りしました。スペースX株は米国時間8日の取引終了後に上場後の売却制限が解除される節目を迎えます。",
   "items": [
     {
-      "id": "shotwell-starlink-starshield",
+      "id": "tesla-spacex-merger-ended",
       "importance": 3,
       "category": "スペースX",
-      "title": "ショットウェル社長「Starlinkは攻撃連鎖に誤用」、Starshieldと分離へ",
-      "summary": "スペースXのグウィン・ショットウェル社長は米カリフォルニア州で開かれたレーガン国防フォーラムで、民生用のStarlinkが軍の攻撃の指揮系統に誤用されていたと述べました。こうした通信は政府向け網Starshield（宇宙データネットワーク）が担うべきだとし、同網は年末までに本格運用に入るとの見通しを示しました。FAAの規制についても、安全面の知見は自社の方が上だと発言しました。",
-      "point": "民生通信網と軍事利用の線引きを経営トップが明言したことで、Starlinkの各国政府・軍との契約や規制当局との関係に影響しうるためです。",
-      "source": "Teslarati",
-      "url": "https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/",
-      "publishedAt": "2026-12-06"
+      "title": "テスラとスペースX、合併交渉を打ち切り　評価額で折り合わず",
+      "summary": "テスラは米国時間7日に米証券取引委員会へ提出した書類で、両社の特別委員会が評価額などの条件で合意できず、合併交渉を終えたと明らかにしました。双方とも特別委員会を解散し、スペースXは単独での戦略を進めるとしています。テスラ株は同日、一時10%を超えて下落しました。",
+      "point": "マスク氏が率いる2社を一体化する構想が白紙となり、両社の株価やマスク氏の事業グループ全体の今後の形に影響するためです。",
+      "source": "ABC News、Forbes",
+      "url": "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160",
+      "publishedAt": "2026-12-07"
     },
     {
-      "id": "jpmorgan-dimon-starlink-test",
+      "id": "spcx-lockup-after-merger",
       "importance": 2,
       "category": "スペースX",
-      "title": "JPモルガンのダイモンCEO、海底ケーブルとStarlinkの比較試験に関心",
-      "summary": "JPモルガンのジェイミー・ダイモンCEOは、同じ国防フォーラムでショットウェル社長と対談し、Starlinkを海底ケーブルと比べて試したい考えを示しました。契約の発表はありませんでした。スペースXの第3四半期決算では、Starlinkの企業・政府向け売上が前年比91%増の21.3億ドルに伸びています。",
-      "point": "大手金融機関が基幹回線の代替や予備としての衛星通信に関心を示したことは、Starlinkの法人向け事業の広がりを示す材料です。",
-      "source": "BeInCrypto（Yahoo Finance掲載）",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-lands-opportunity-jpmorgan-152044079.html",
-      "publishedAt": "2026-12-06"
+      "title": "合併破談の直後、スペースX株は売却制限解除へ",
+      "summary": "スペースX（SPCX）は米国時間8日の取引終了後、上場から180日の売却制限が切れ、最大約7億9760万株（発行済みの約6%）が売却可能になります。合併交渉打ち切りが伝わった7日の取引前、株価は上下に振れました。4日の終値は132.01ドルで、公開価格の135ドルを下回っています。",
+      "point": "合併という支援材料が消えた直後に需給の節目が重なり、株価の変動が大きくなる可能性があるためです。",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/spacex-stock-spcx-is-falling-in-pre-market-ahead-of-797-6-million-share-unlock-on-dec-8-what-investors-must-know",
+      "publishedAt": "2026-12-07"
     },
     {
-      "id": "spacex-lockup-dec8",
-      "importance": 2,
-      "category": "スペースX",
-      "title": "スペースX株、8日に上場後の売却制限が解除",
-      "summary": "スペースX（SPCX）の新規上場から180日間の売却制限（ロックアップ）が米国時間8日の取引終了後に切れ、目論見書によると約7億9760万株が売却可能になります。発行済み株式の約5.9%にあたります。テスラとの合併交渉が続くなか、需給への影響が市場の注目点になっています。",
-      "point": "内部関係者などの売りが出やすくなる節目で、直近下落している株価の値動きを左右しうるためです。",
-      "source": "MarketBeat（Yahoo Finance掲載）",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-merger-eclipse-spacexs-share-181500745.html",
-      "publishedAt": "2026-12-04"
-    },
-    {
-      "id": "oneweb-launch-21",
+      "id": "oneweb-21-launched",
       "importance": 1,
       "category": "スペースX",
-      "title": "OneWeb更新衛星32基の打ち上げ、7日朝に延期",
-      "summary": "仏ユーテルサットのOneWeb衛星網を更新する最初の32基を載せたFalcon 9の打ち上げは、6日の予定から現地時間7日朝（日本時間8日未明）に移りました。カリフォルニア州のバンデンバーグ宇宙軍基地から打ち上げます。",
+      "title": "OneWeb更新衛星32基の打ち上げに成功",
+      "summary": "Falcon 9が現地時間7日、カリフォルニア州のバンデンバーグ宇宙軍基地から仏ユーテルサットのOneWeb衛星32基を打ち上げ、衛星の分離を終えました。669基で網を更新する計画の第1陣で、第1段は着陸場に帰還しました。",
       "point": "",
-      "source": "KEYT",
-      "url": "https://keyt.com/vandenberg-space-base/2026/12/06/eutelsats-oneweb-launch-21-scheduled-for-liftoff-from-vandenberg-sfb-monday-morning/",
-      "publishedAt": "2026-12-06"
+      "source": "TeslaNorth",
+      "url": "https://teslanorth.com/2026/12/07/spacex-launches-32-satellites-for-starlink-rival-oneweb/",
+      "publishedAt": "2026-12-07"
     },
     {
-      "id": "musk-hamilton",
+      "id": "musk-trump-accounts-shares",
       "importance": 2,
       "category": "イーロン・マスク",
-      "title": "マスク氏、F1のハミルトン氏を「偽善者」と批判",
-      "summary": "F1のルイス・ハミルトン選手がアブダビGP前の会見で、超富裕層の資産と教育を受けられない子どもの問題を対比して語ったことに対し、マスク氏はXで同選手を「偽善者」と呼んで反論しました。富裕層の社会的責任をめぐる議論がスポーツ界にも広がっています。",
-      "point": "世界有数の富豪であるマスク氏の資産や寄付のあり方が、著名人の発言をきっかけに改めて注目されているためです。",
-      "source": "Teslarati",
-      "url": "https://www.teslarati.com/elon-musk-calls-lewis-hamilton-hypocrite-after-criticism-trillionaire-status/",
-      "publishedAt": "2026-12-06"
+      "title": "マスク氏、子ども向け口座へのスペースX株は「1週間ほど」で",
+      "summary": "マスク氏は6日、Xへの投稿で、子ども向けの「トランプ口座」へのスペースX株の配布が1週間ほどで始まる見通しを示しました。スペースXは11月、有効な口座ごとに新株1株を拠出すると表明しており、マスク氏個人の拠出は自身の売却制限が切れる2027年6月以降に行うとしています。",
+      "point": "上場企業の株式を多数の子ども向け口座に配る異例の取り組みで、実施時期と規模が株主や市場の関心を集めているためです。",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/spacex-shares-spcx-could-arrive-in-kids-trump-accounts-in-a-week-or-so-says-musk",
+      "publishedAt": "2026-12-07"
     },
     {
-      "id": "musk-cybertruck-v2",
+      "id": "musk-net-worth-drop",
       "importance": 2,
       "category": "イーロン・マスク",
-      "title": "マスク氏、ロボットが作る「Cybertruck V2」に言及",
-      "summary": "マスク氏はXで、超知能とOptimusロボットを使い、持ち主ごとに細かく仕様を変えられる「Cybertruck V2」を作ると投稿しました。時期は示していません。テスラは2027年夏の終わりまでにテキサス工場でのCybertruck生産を終え、ロボタクシーCybercabに生産能力を振り向ける計画です。",
-      "point": "既存車種の縮小とロボット生産への転換という、マスク氏が描くテスラの方向性を示す発言だからです。",
-      "source": "Teslarati",
-      "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
-      "publishedAt": "2026-12-04"
+      "title": "合併破談でマスク氏の資産、1日で約260億ドル減",
+      "summary": "米フォーブス誌の集計によると、合併交渉の打ち切りでテスラ株が急落したことを受け、マスク氏の資産は米国時間7日朝に約262億ドル減り、約8327億ドルとなりました。マスク氏はテスラ株の約19%、スペースX株の約48%を持つとされています。",
+      "point": "マスク氏の資産の大半が保有株で、両社の株価の動きがそのまま資産額に表れることを示しているためです。",
+      "source": "Forbes",
+      "url": "https://forbes.com/sites/zacharyfolk/2026/12/07/elon-musk-loses-nearly-20-billion-as-tesla-spacex-merger-talks-crumble",
+      "publishedAt": "2026-12-07"
     }
   ]
 }
