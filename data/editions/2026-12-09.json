@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-09",
+  "issuedAt": "2026-12-09T05:46:50+09:00",
+  "overview": "AnthropicがClaudeによる暗号破りの研究を禁じ、Microsoftのスミス社長は米議会に来年前半のAI安全法を求めるなど、AIの力をどう抑えるかが一段と前面に出た。一方でGoogleのNano Banana 3やテンセントHy4の数学成果など、能力面の前進も続いている。",
+  "items": [
+    {
+      "id": "anthropic-claude-crypto-ban",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Anthropic、Claudeで暗号の破り方を開発する利用を禁止",
+      "summary": "Anthropicは利用規約を改め、広く使われている暗号を破る新しい手法や、その土台となる数学的問題の解法をClaudeで開発することを即日禁止した。サイバー検証プログラムの参加者も対象で、影響を受けるのはOpus利用の0.006%未満と見積もる。",
+      "point": "12月5日にOpenAIと共同で暗号規格の弱点発見を公表した直後の措置で、AIの能力が暗号の安全性を脅かし始めた現実に企業側が自主規制で応じた形になる。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "microsoft-smith-ai-safety-law",
+      "importance": 3,
+      "category": "政策",
+      "title": "MSのスミス社長「AIは制御を離れつつある」、来年前半の立法を要請",
+      "summary": "Microsoftのブラッド・スミス社長は、2027年前半にAI安全法を成立させるよう米議会に求めた。白書では最も危険な能力への法的な制限や、政府によるフロンティアモデルの評価など5つの柱を示し、企業の自主規制だけでは不十分だと訴えた。",
+      "point": "規制に慎重なトランプ政権やNVIDIAと対照的に、AI大手の一角が明確に法規制を求めたことで、来年の米議会での議論に弾みがつく可能性がある。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "google-nano-banana-3",
+      "importance": 2,
+      "category": "モデル",
+      "title": "Google、画像モデル「Nano Banana 3」を公開　レイヤー分解や8K拡大",
+      "summary": "Googleは画像生成・編集モデル「Nano Banana 3」の提供を始めた。透過背景、画像のレイヤー分解、色コードやフォントの指定、最大8Kへの拡大などに対応する。Geminiアプリでは18歳以上の全ユーザーが使え、AI StudioやAPIにも順次広がる。",
+      "point": "生成画像を部品ごとに編集できるようになり、デザインの実務ツールとしての色合いが一段と強まった。",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "tencent-hy4-open-math",
+      "importance": 2,
+      "category": "研究",
+      "title": "テンセント、公開モデルHy4が未解決数学問題52問を解いたと発表",
+      "summary": "テンセントは、140問の未解決問題を集めた独自の評価で、公開重みモデル「Hy4」が単独で52問を解いたと発表した。マルチエージェントの仕組み「HyProver」と組み合わせると計65問に達したという。失敗例を含む全試行記録も公開したが、証明はLeanによる形式検証ではない。",
+      "point": "OpenAIやGoogleが続ける「AIによる数学的発見」の競争に、誰でも使える公開モデルで中国勢が加わった。成果の検証はこれからの課題だ。",
+      "source": "OfficeChai",
+      "url": "https://officechai.com/ai/chinas-tencent-says-its-open-hy4-model-has-solved-a-65-year-old-geometry-problem/",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "amodei-global-pause-china",
+      "importance": 2,
+      "category": "安全性",
+      "title": "Amodei氏、AI開発の一時停止は「中国も加わるなら」支持",
+      "summary": "AnthropicのDario Amodei CEOは、米国や自社だけが開発を止めることには反対する一方、中国を含み検証可能な世界的な一時停止なら支持すると表明した。実現の見込みは非常に低いとしつつ、半導体の輸出規制など複数の手段を組み合わせた減速の方が現実的だとの考えを示した。",
+      "point": "自社の次期モデル学習を遅らせたばかりのAnthropicが、業界全体の減速をどう実現するかについて条件を明確にした。",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "datologyai-100m",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "学習データ整備のDatologyAI、評価額10億ドルで1億ドル調達",
+      "summary": "AIの学習データを選別・整備するDatologyAIは、シリーズBで1億ドルを調達し、企業評価額が10億ドルに達したと発表した。Bain Capital VenturesとNEAが共同で主導した。企業が自社専用のモデルを学習させる需要が急増していることが背景にあるという。",
+      "point": "モデルそのものより「何を学ばせるか」が差別化の鍵になりつつあり、データ品質の専門企業に資金が集まっている。",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "nec-claude-code-modernization",
+      "importance": 2,
+      "category": "国内",
+      "title": "NEC、Claude Codeで基幹システムを刷新するサービスを開始",
+      "summary": "NECは、AnthropicのClaude Codeと自社のSIの知見を組み合わせ、古い基幹・業務システムを作り直すモダナイゼーションサービスを12月から提供する。独自の設計書や共通部品、脆弱性チェックや人による確認を工程に組み込む。日本総合研究所への先行適用ではコーディングとテストの工数を約70%減らせたという。",
+      "point": "COBOLなどの「塩漬け」システムを抱える国内企業にとって、大手SIerがAIエージェントを前提に刷新を請け負う流れが本格化してきた。",
+      "source": "NEC",
+      "url": "https://jpn.nec.com/press/202612/20261204_01.html",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "autoresearch-arena",
+      "importance": 1,
+      "category": "研究",
+      "title": "研究を自動で進めるAIエージェントの評価基盤「AutoResearch Arena」",
+      "summary": "研究の全工程をこなすAIエージェントを、根拠と結び付けて比較する評価基盤がarXivで公開された。7つのフレームワークと4つのモデル構成を比べたところ、最も成績の良い組み合わせは課題やモデルによって入れ替わった。コードと順位表も公開されている。",
+      "point": "",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.10395",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "california-ai-safety-bills",
+      "importance": 1,
+      "category": "政策",
+      "title": "カリフォルニア州議会、新会期でAIの破局的リスク対策が焦点に",
+      "summary": "カリフォルニア州議会が新しい会期を迎え、AIによる破局的なリスクを対象にした法案が相次いで準備されている。最大手のAI企業がより強力なシステムを開発するペースを制限する案も含まれる。",
+      "point": "",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/ai-safety-regulation-focus-many-033217861.html",
+      "publishedAt": "2026-12-08"
+    }
+  ]
+}
