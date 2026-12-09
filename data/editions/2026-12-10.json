@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-10",
+  "issuedAt": "2026-12-10T05:46:32+09:00",
+  "overview": "OpenAIがChatGPTで暴力的な会話への介入を強め、Googleは競合のClaudeも選べる業務用Geminiエージェントを世界に広げ始めた。AI半導体の中国への流出事件やデータセンター関連の大型買収も続き、安全対策と基盤への投資がともに動いている。",
+  "items": [
+    {
+      "id": "openai-chatgpt-violence-interventions",
+      "importance": 3,
+      "category": "安全性",
+      "title": "OpenAI、暴力への執着が続く会話を警告・終了・一時停止へ",
+      "summary": "OpenAIは暴力防止の専門団体Moonshotと組み、ChatGPTで暴力への関心が続く会話に対し、警告を出す、会話を終える、アカウントを24時間止めるといった段階的な介入を導入すると発表した。保護者とつながった10代のアカウントでは、保護者に知らせる場合もある。",
+      "point": "銃乱射事件をめぐる訴訟でChatGPTの応答が問題視された直後の発表で、対話AIが危険の兆候にどこまで踏み込んで介入するかの基準づくりが進んでいる。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "google-gemini-agent-global-claude",
+      "importance": 3,
+      "category": "プロダクト",
+      "title": "Google、業務向けGeminiエージェントを世界展開　Claudeも選択可に",
+      "summary": "Googleは企業向けのGeminiエージェントを世界で段階的に提供し始めた。WorkspaceのBusiness Standard/Plusの新規顧客はGmailやドキュメントの中から使える。管理者はAnthropicのClaude Opus 5.5とSonnet 5.5を追加でき、OpenAIのモデルも翌週にプレビュー対応する。専用のメールや予定表を持つ補助役「minis」もプレビューで始まる。",
+      "point": "自社モデルにこだわってきたGoogleが職場のエージェントに競合モデルを取り込んだ。企業向けAIの勝負が、モデル単体から業務の基盤づくりへ移っていることを示す。",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "doj-megaspeed-nvidia-indictment",
+      "importance": 2,
+      "category": "政策",
+      "title": "米司法省、NVIDIA搭載サーバーの中国流出でMegaspeed関与を明記",
+      "summary": "米司法省はNVIDIA製GPUを積んだサーバーを中国へ不正に流したとされる事件で起訴内容を改め、中国の電子機器会社幹部を新たに被告に加えた。シンガポールのクラウド企業Megaspeedのために調達したとしている。日本のダミー会社を通じて1000台超を買う計画があったとも記されている。",
+      "point": "AI半導体の輸出規制が抜け道でどれだけ崩れているかを示す事件で、NVIDIAや規制当局への圧力が強まりそうだ。",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/tech/tech-news/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-rcna613516",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "samsung-modexus-acquisition",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "サムスン、データセンター冷却のModexusを約145億ドルで買収",
+      "summary": "サムスン電子は、AIデータセンター向けの冷却設備を手がける米Modexus（旧Modine）を約145億ドルの現金で買収することで合意した。手元資金で支払い、両社の取締役会は全会一致で承認した。株主と規制当局の承認を経て、2027年半ばの完了を見込む。",
+      "point": "AIの計算需要で冷却が設備投資のボトルネックになっており、半導体大手が周辺インフラまで押さえにいく動きとして注目される。",
+      "source": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/samsung-to-acquire-modexus-for-145-billion-in-record-ai-data-center-cooling-deal/13013325",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "canva-cora-assistant",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "Canva、新AIアシスタント「Cora」を公開　推論コスト9割減と主張",
+      "summary": "Canvaは、ポスターやWebサイト、表計算、スライドまで一つの窓口で作れるAIアシスタント「Cora」を公開し、無料・有料の利用者に順次提供する。別々に動いていた十数種類のエージェントを置き換え、4月のCanva AI 2.0に比べ推論コストを9割以上減らしたと説明している。従業員の22%を削減した後の発表になる。",
+      "point": "AI機能の利用が増えるほどコストがかさむ問題に、ソフト企業がどう対応するかを示す例になる。",
+      "source": "Analytics Insight",
+      "url": "https://www.analyticsinsight.net/news/canva-launches-cora-ai-assistant-after-layoffs-and-slowing-growth",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "fujitsu-kozuchi-physical-os",
+      "importance": 2,
+      "category": "国内",
+      "title": "富士通、複数ロボットに作業を割り振るフィジカルAI基盤を開発",
+      "summary": "富士通は、言葉で出した業務指示から、どのロボットが何をどの順で行うかを計画して動かす基盤「Fujitsu Kozuchi Physical OS」V1.0を開発し、トライアルを始めた。指示の分解には自社LLM「Takane」を使う。同日の説明会では、AI事業の売上を2035年度に1.5兆円へ伸ばす目標も示した。",
+      "point": "国内大手がLLMをロボット制御に結びつける「フィジカルAI」を事業の柱に据え、具体的な売上目標まで示した。",
+      "source": "富士通",
+      "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/09-01",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "anthropic-coding-agents-social-science-rct",
+      "importance": 2,
+      "category": "研究",
+      "title": "Claude Codeで研究は増えたが論文は増えず　Anthropicの比較実験",
+      "summary": "Anthropicなどは、コーディングエージェントを使っていなかった社会科学者960人を無作為に分け、半年間追った。Claude Codeを無償で使えたグループは新しく始めた研究が14%多かったが、論文数の差は約3.5%にとどまり、偶然の範囲を出なかった。研究者は、コードよりもデータ探しや執筆が壁になっていると答えた。",
+      "point": "AIが研究の生産性を本当に上げるのかを無作為化実験で確かめた数少ない研究だ。効果が出る場所と出ない場所が見えてきた。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/coding-agents-social-sciences",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "claude-auto-router-beta",
+      "importance": 1,
+      "category": "プロダクト",
+      "title": "Anthropic、Claudeのモデルを自動で選ぶ「Auto」を企業向けに試験",
+      "summary": "Claude Enterpriseの一部組織で、最初のメッセージからOpus 5.5、Sonnet 5.5、Haiku 5.5のどれを使うか自動で決める機能「Auto」が限定ベータで提供されていると報じられた。振り分けに追加料金はかからず、選ばれたモデルの通常料金で課金される。",
+      "point": "",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "giga-energy-financing",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "米Giga Energy、AIデータセンター建設に4.65億ドルを調達",
+      "summary": "ヒューストンのデータセンター開発会社Giga Energyは、米国各地でAIデータセンターの建設を急ぐため、4億6500万ドルの新たな資金を調達したと発表した。",
+      "point": "",
+      "source": "Quartz",
+      "url": "https://qz.com/giga-energy-465-million-ai-data-centers-120926",
+      "publishedAt": "2026-12-09"
+    }
+  ]
+}
