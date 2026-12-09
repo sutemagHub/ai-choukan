@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-09",
+  "issuedAt": "2026-12-09T11:18:27+09:00",
+  "overview": "米ニューヨーク・タイムズが、Grokの学習をめぐりスペースXのAI部門を著作権侵害で提訴しました。テスラとの合併破談から一夜明け、スペースX株は上昇し、上場後の売却制限も解除。CFOは投資家会議で、2027年に計算能力を大きく増やす計画を示しました。",
+  "items": [
+    {
+      "id": "nyt-sues-spacexsi",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "NYT、Grokの学習めぐりスペースXのAI部門を提訴",
+      "summary": "米ニューヨーク・タイムズは7日、スペースXのAI部門「SpaceX Super Intelligence（SpaceXSI）」をサンフランシスコの連邦地裁に提訴した。対話AI「Grok」が記事をそのまま再現・要約し、読者を奪っていると主張。数十億ドル規模の損害賠償に加え、同紙の記事を使ったモデルと学習データの破棄を求めている。",
+      "point": "米大手報道機関がスペースXのAI事業を学習データで訴えるのは初めてとされ、上場企業となったスペースXのAI戦略に法的リスクが加わる。",
+      "source": "The Next Web（ロイター報道を引用）",
+      "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "spacex-cfo-wells-fargo",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "スペースXのCFO、計算能力を27年末に約13GWへ",
+      "summary": "スペースXのブレット・ジョンセンCFOは米ウェルズ・ファーゴの投資家会議で、2027年に約10GWの計算能力を追加し、年末に計約13GWとする計画を説明した。打ち上げ頻度は27年末までに週数回へ上げ、携帯直接通信用衛星は27年前半、AI衛星は後半の投入を見込むという。",
+      "point": "合併破談の直後に、単独で成長する道筋を投資家へ具体的に示した形となった。",
+      "source": "Investing.com",
+      "url": "https://jp.investing.com/news/transcripts/article-93CH-1783792",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "spcx-up-lockup-ends",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "スペースX株が5.4%高、売却制限は8日終了",
+      "summary": "スペースX株は8日、テスラとの合併交渉打ち切りを受けて5.4%上昇し、135.13ドルを付けた。モルガン・スタンレーは強気評価と目標株価300ドルを維持。上場から180日の売却制限は同日の取引終了後に切れ、最大で約7億9800万株が売却可能になった。",
+      "point": "大量の株式が市場に出せるようになり、初期投資家の売却が今後の株価を左右する可能性がある。",
+      "source": "The Motley Fool、Startup Fortune",
+      "url": "https://fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "nrol-53-scheduled",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "偵察衛星「NROL-53」、10日に打ち上げ予定",
+      "summary": "Falcon 9で米国家偵察局の衛星「NROL-53」を、米西部時間10日朝にカリフォルニア州バンデンバーグから打ち上げる予定。11日を予備日としている。",
+      "point": "",
+      "source": "The Optimist",
+      "url": "https://theoptimist.news/spacex-starship-launch-schedule/",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "merger-committees-dissolved",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "合併破談で両社の特別委員会が解散、テスラ時価総額は約15%減",
+      "summary": "マスク氏が率いるテスラとスペースXの合併交渉打ち切りを受け、両社が設けた特別委員会はそれぞれ解散した。テスラの時価総額は8日朝の時点で約1.4兆ドルと、交渉終了前から約15%減った。アナリストは合併に15〜20%の上乗せ価格を見込んでいたという。",
+      "point": "マスク氏の2社を一体化する構想はいったん白紙に戻り、テスラ株主への影響が数字に表れている。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "musk-tesla-christmas-update",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、テスラの年末アップデートを予告",
+      "summary": "マスク氏は8日、Xへの投稿で、テスラ車向けの今年のクリスマス・ソフトウェア更新は「とても楽しい」と予告した。具体的な機能や配信日は明らかにしていない。",
+      "point": "",
+      "source": "TeslaNorth",
+      "url": "https://teslanorth.com/2026/12/08/teslas-2026-christmas-software-update-is-a-lot-of-fun-teases-musk/",
+      "publishedAt": "2026-12-08"
+    }
+  ]
+}
