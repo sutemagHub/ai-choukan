@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-10",
+  "issuedAt": "2026-12-10T11:16:13+09:00",
+  "overview": "売却制限が解けたスペースX株に、仏BNPパリバ・エグザンが「アンダーパフォーム」の評価で調査を始めました。Starshipの16回目の飛行は早ければ16日との見方が出ており、米下院民主党はAI部門のデータセンター契約の開示を求めています。マスク氏はインタビューで「すでにシンギュラリティの中にいる」と語りました。",
+  "items": [
+    {
+      "id": "bnp-underperform-spcx",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "BNPパリバ、スペースX株を「アンダーパフォーム」で調査開始",
+      "summary": "仏BNPパリバ・エグザンは9日、スペースX株の調査を「アンダーパフォーム」、目標株価100ドルで始めました。当日朝の株価から約25%下の水準です。売却制限の解除で最大約7億9760万株が売却可能になった一方、マスク氏自身の持ち株は2027年6月12日まで売れず、テスラが持つ約29億ドル分は今月中に制限が解けます。",
+      "point": "上場後の売り圧力が強まる時期に慎重な評価が加わり、株価の上値を抑える材料になり得ます。",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "starship-flight16-dec16",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "Starship飛行16回目、早ければ16日か",
+      "summary": "航空管制の計画資料から、Starshipの16回目の飛行試験が早ければ12月16日に行われる可能性が出ています。スペースXは日付を公表していません。実現すれば11月14日の15回目から33日後で、これまでで最も短い間隔になります。15回目では上段がStarlink V3衛星26基を放出してタワーに回収されましたが、ブースターは失われました。",
+      "point": "打ち上げ間隔の短縮は、Starshipの量産・運用段階への移行を示す指標として注目されます。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/09/dec-16-could-be-a-huge-day-for-spacex-stock/",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "raskin-spacexsi-datacenters",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "米下院民主党、AI部門にデータセンター契約の開示要求",
+      "summary": "下院司法委員会の民主党トップ、ラスキン議員は7日、スペースXのAI部門SpaceXSIとデータセンター開発のQTSに書簡を送りました。米国内の全データセンター計画の所在地、投資額、電力・水の使用見込みのほか、自治体や電力会社と結んだ秘密保持契約の写しを12月21日までに出すよう求めています。両社はすぐにはコメントしていません。",
+      "point": "ラスキン氏は来年同委員会の委員長に就く予定で、AI向け設備投資への議会の監視が強まる可能性があります。",
+      "source": "ロイター（Yahoo Finance経由）",
+      "url": "https://finance.yahoo.com/news/house-democrats-push-musks-spacexsi-175608026.html",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "pleo-rebid-13b",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "米宇宙軍、130億ドル規模の衛星通信調達を再入札へ",
+      "summary": "米宇宙軍は、低軌道衛星の通信サービスを調達する枠組み（PLEO、上限約130億ドル）を2028〜33年分について改めて入札にかけます。これまでの約9億9400万ドル分の発注のうち、約96%をスペースXが受注していました。20社以上の応札が見込まれ、先月にはユーテルサットにも6000万ドル分が発注されています。",
+      "point": "Starlinkに偏った軍の調達を分散させる動きで、スペースXの政府向け収入の見通しに関わります。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/09/pentagon-buy-usd13-billion-worth-satellite-services-spacex-take-96-percent/",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "starlink-deorbit-1000",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "Starlink、旧型衛星約1000基を軌道から降ろす方針",
+      "summary": "スペースXは、全衛星に地上との常時通信を求める安全基準を加え、これを満たせない旧型衛星約1000基を大気圏に再突入させる方針です。現行の衛星群の約9%にあたり、海上に落下させる予定です。時期や対象機種は明らかにしていません。",
+      "point": "",
+      "source": "TechRadar（The Register報道を引用）",
+      "url": "https://www.techradar.com/pro/starlink-is-pulling-1-000-satellites-back-to-earth-to-comply-with-new-safety-requirements",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "musk-singularity-remarks",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「すでにシンギュラリティの中にいる」",
+      "summary": "マスク氏は5日公開のティム・プール氏とのインタビューで、世界はすでに「シンギュラリティ（技術的特異点）」に入ったとの認識を示しました。10〜15年で数十億台のロボットが普及し、AIは人類全体をはるかに上回る知能を持つと予測。豊かさの拡大で10年以内に高い水準の所得が誰にでも行き渡るとも述べました。",
+      "point": "AI事業を抱えるスペースXの経営者として、巨額の計算能力投資を正当化する長期ビジョンを改めて打ち出した形です。",
+      "source": "ロイター（MarketScreener経由）",
+      "url": "https://www.marketscreener.com/news/elon-musk-says-ai-has-surpassed-human-intelligence-ce7850dade8bfe23",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "xai-trademark-deposition",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "「XAI」商標訴訟、マスク氏の証言録取を当面認めず",
+      "summary": "ゲーム会社Ex Populusが「XAI」の名称をめぐりスペースXのAI部門などを訴えている裁判で、連邦治安判事は4日、マスク氏の証言録取を求めた原告の申し立てを一部退けました。まず他の証拠を固めるべきだとし、将来の録取の余地は残しています。一方で7日には証拠開示を広げたいとするスペースX側の要望を退け、11日に審理が予定されています。",
+      "point": "AI部門の名称をめぐる争いが続いており、ブランドの扱いに影響する可能性があります。",
+      "source": "RadarOnline（Yahoo経由）",
+      "url": "https://ca.style.yahoo.com/elon-musk-avoids-grilling-under-002500320.html",
+      "publishedAt": "2026-12-09"
+    }
+  ]
+}
