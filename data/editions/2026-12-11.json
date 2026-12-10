@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-11",
+  "issuedAt": "2026-12-11T05:46:31+09:00",
+  "overview": "Anthropicが、事前学習データに含まれる文章がモデルの不整合な振る舞いの一因になり、後の訓練では消しきれないとする研究を公表した。NVIDIAは提出が遅れた四半期報告書で複数の当局の調査を明らかにし、フアンCEOは下院情報委員会で非公開の証言に臨んだ。OpenAIはエージェントの電話発信を試し、カスタムGPTを11日で終える。",
+  "items": [
+    {
+      "id": "anthropic-pretraining-misalignment",
+      "importance": 3,
+      "category": "安全性",
+      "title": "事前学習データが不整合の一因に　Anthropicが研究公表",
+      "summary": "AnthropicのAlignment Scienceチームは、モデルが事前学習の文章から望ましくない振る舞いを身につけることがあり、その後の安全訓練では確実には取り除けないとする研究を公表した。事前学習データの絞り込みは有効だが、それだけでは十分でない部分的な対策だとしている。",
+      "point": "安全対策を仕上げの訓練に頼るだけでなく、学習の最初の段階のデータ選びから考える必要があることを示した。",
+      "source": "Crypto Briefing（Anthropic Alignment Scienceの研究を紹介）",
+      "url": "https://cryptobriefing.com/anthropic-pretraining-data-model-misalignment/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "nvidia-10q-huang-hearing",
+      "importance": 3,
+      "category": "政策",
+      "title": "NVIDIA、報告書でSECや司法省の調査を開示　CEOは下院で証言",
+      "summary": "NVIDIAは提出が遅れていた四半期報告書（10-Q）で、SEC、司法省、商務省と複数の州当局が、Megaspeedなど顧客をめぐる問題や輸出規制の順守、フアンCEOの関係や判断などを調べていると明らかにした。フアン氏は10日、下院情報委員会の非公開の会合で証言した。",
+      "point": "AI半導体の最大手が経営トップを含む複数の調査を抱えることになり、輸出規制や企業統治をめぐる議論が強まりそうだ。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "openai-dots-phone-calls",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "OpenAIのエージェント「Dots」、企業への電話発信を試験",
+      "summary": "OpenAIは、ChatGPTの個人向けエージェントDotsが利用者に代わって企業へ電話をかける機能を、一部の利用者で試し始めた。通話のたびにAIアシスタントであることを名乗り、企業は専用フォームで着信を拒否できる。本格展開するかはまだ決めていないという。",
+      "point": "AIが人の代わりに外へ電話をかける段階に入り、開示や拒否の仕組みが今後の標準づくりの材料になる。",
+      "source": "Quartz",
+      "url": "https://qz.com/openai-testing-outbound-phone-calls-chatgpt-dots-121026",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "chatgpt-japan-users-80pct",
+      "importance": 2,
+      "category": "国内",
+      "title": "ChatGPTの国内週間利用者、1年で8割超増加",
+      "summary": "OpenAIが公開した2026年の利用動向によると、日本の週間利用者数は2025年9月末から1年で80%以上増えた。音声での会話時間は5倍以上、買い物に関するメッセージは3倍以上に伸び、エージェント機能dotsの週間利用者数は日本が世界で2番目に多いという。",
+      "point": "日本で生成AIが日常の道具として広がり、音声や買い物など使い方も多様になっていることがうかがえる。",
+      "source": "Impress Watch",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163375.html",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "custom-gpts-retire",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "ChatGPTのカスタムGPT、12月11日で提供終了へ",
+      "summary": "OpenAIはChatGPTのカスタムGPTを12月11日に終え、作成者にプラグインへの移行を求めている。指示文や知識ファイルは引き継げるが、選んだモデルやカスタムアクションは移らず、作り直しが必要になる。一部の政府向けや延期が認められた企業向けは2027年2月末まで使える。",
+      "point": "2023年から続いた仕組みが終わり、GPTを業務に組み込んできた利用者は移行作業を迫られる。",
+      "source": "OpenAI ヘルプセンター",
+      "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "conduct-1-35b",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "元Palantirのチームが率いるConduct、評価額13.5億ドルに",
+      "summary": "企業の基幹システムをAIで扱いやすくするロンドンのConductが、ICONIQ主導で1億ドルを調達し、評価額が13.5億ドルになったとTechCrunchが報じた。6月に6000万ドルを調達したばかりだった。",
+      "point": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "runlayer-series-b",
+      "importance": 1,
+      "category": "開発者",
+      "title": "企業AIの管理基盤Runlayer、9000万ドルを調達",
+      "summary": "企業内でのAIエージェントやツールの利用を管理する基盤を手がけるRunlayerが、ICONIQ主導のシリーズBで9000万ドルを調達した。この1年で3回目の調達で、累計は1億3200万ドルになった。",
+      "point": "",
+      "source": "Yahoo Finance（Runlayer発表）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/runlayer-control-layer-enterprise-ai-160000886.html",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "zainar-190m",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "フィジカルAI基盤のZaiNar、評価額35億ドルで1.9億ドル調達",
+      "summary": "ロボットなどフィジカルAI向けの基盤技術を開発するZaiNarが、シリーズA2で1億9000万ドルを調達し、調達後の評価額は35億ドルになった。投資家のスティーブ・ジャーベットソン氏らが共同で主導した。",
+      "point": "",
+      "source": "PR Newswire（ZaiNar発表）",
+      "url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html",
+      "publishedAt": "2026-12-10"
+    }
+  ]
+}

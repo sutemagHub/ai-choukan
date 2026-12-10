@@ -1,106 +1,95 @@
 {
-  "date": "2026-12-10",
-  "issuedAt": "2026-12-10T05:46:32+09:00",
-  "overview": "OpenAIがChatGPTで暴力的な会話への介入を強め、Googleは競合のClaudeも選べる業務用Geminiエージェントを世界に広げ始めた。AI半導体の中国への流出事件やデータセンター関連の大型買収も続き、安全対策と基盤への投資がともに動いている。",
+  "date": "2026-12-11",
+  "issuedAt": "2026-12-11T05:46:31+09:00",
+  "overview": "Anthropicが、事前学習データに含まれる文章がモデルの不整合な振る舞いの一因になり、後の訓練では消しきれないとする研究を公表した。NVIDIAは提出が遅れた四半期報告書で複数の当局の調査を明らかにし、フアンCEOは下院情報委員会で非公開の証言に臨んだ。OpenAIはエージェントの電話発信を試し、カスタムGPTを11日で終える。",
   "items": [
     {
-      "id": "openai-chatgpt-violence-interventions",
+      "id": "anthropic-pretraining-misalignment",
       "importance": 3,
       "category": "安全性",
-      "title": "OpenAI、暴力への執着が続く会話を警告・終了・一時停止へ",
-      "summary": "OpenAIは暴力防止の専門団体Moonshotと組み、ChatGPTで暴力への関心が続く会話に対し、警告を出す、会話を終える、アカウントを24時間止めるといった段階的な介入を導入すると発表した。保護者とつながった10代のアカウントでは、保護者に知らせる場合もある。",
-      "point": "銃乱射事件をめぐる訴訟でChatGPTの応答が問題視された直後の発表で、対話AIが危険の兆候にどこまで踏み込んで介入するかの基準づくりが進んでいる。",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
-      "publishedAt": "2026-12-09"
+      "title": "事前学習データが不整合の一因に　Anthropicが研究公表",
+      "summary": "AnthropicのAlignment Scienceチームは、モデルが事前学習の文章から望ましくない振る舞いを身につけることがあり、その後の安全訓練では確実には取り除けないとする研究を公表した。事前学習データの絞り込みは有効だが、それだけでは十分でない部分的な対策だとしている。",
+      "point": "安全対策を仕上げの訓練に頼るだけでなく、学習の最初の段階のデータ選びから考える必要があることを示した。",
+      "source": "Crypto Briefing（Anthropic Alignment Scienceの研究を紹介）",
+      "url": "https://cryptobriefing.com/anthropic-pretraining-data-model-misalignment/",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "google-gemini-agent-global-claude",
+      "id": "nvidia-10q-huang-hearing",
       "importance": 3,
-      "category": "プロダクト",
-      "title": "Google、業務向けGeminiエージェントを世界展開　Claudeも選択可に",
-      "summary": "Googleは企業向けのGeminiエージェントを世界で段階的に提供し始めた。WorkspaceのBusiness Standard/Plusの新規顧客はGmailやドキュメントの中から使える。管理者はAnthropicのClaude Opus 5.5とSonnet 5.5を追加でき、OpenAIのモデルも翌週にプレビュー対応する。専用のメールや予定表を持つ補助役「minis」もプレビューで始まる。",
-      "point": "自社モデルにこだわってきたGoogleが職場のエージェントに競合モデルを取り込んだ。企業向けAIの勝負が、モデル単体から業務の基盤づくりへ移っていることを示す。",
-      "source": "VentureBeat",
-      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
-      "publishedAt": "2026-12-09"
-    },
-    {
-      "id": "doj-megaspeed-nvidia-indictment",
-      "importance": 2,
       "category": "政策",
-      "title": "米司法省、NVIDIA搭載サーバーの中国流出でMegaspeed関与を明記",
-      "summary": "米司法省はNVIDIA製GPUを積んだサーバーを中国へ不正に流したとされる事件で起訴内容を改め、中国の電子機器会社幹部を新たに被告に加えた。シンガポールのクラウド企業Megaspeedのために調達したとしている。日本のダミー会社を通じて1000台超を買う計画があったとも記されている。",
-      "point": "AI半導体の輸出規制が抜け道でどれだけ崩れているかを示す事件で、NVIDIAや規制当局への圧力が強まりそうだ。",
-      "source": "NBC News",
-      "url": "https://www.nbcnews.com/tech/tech-news/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-rcna613516",
-      "publishedAt": "2026-12-08"
+      "title": "NVIDIA、報告書でSECや司法省の調査を開示　CEOは下院で証言",
+      "summary": "NVIDIAは提出が遅れていた四半期報告書（10-Q）で、SEC、司法省、商務省と複数の州当局が、Megaspeedなど顧客をめぐる問題や輸出規制の順守、フアンCEOの関係や判断などを調べていると明らかにした。フアン氏は10日、下院情報委員会の非公開の会合で証言した。",
+      "point": "AI半導体の最大手が経営トップを含む複数の調査を抱えることになり、輸出規制や企業統治をめぐる議論が強まりそうだ。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "samsung-modexus-acquisition",
-      "importance": 2,
-      "category": "ビジネス",
-      "title": "サムスン、データセンター冷却のModexusを約145億ドルで買収",
-      "summary": "サムスン電子は、AIデータセンター向けの冷却設備を手がける米Modexus（旧Modine）を約145億ドルの現金で買収することで合意した。手元資金で支払い、両社の取締役会は全会一致で承認した。株主と規制当局の承認を経て、2027年半ばの完了を見込む。",
-      "point": "AIの計算需要で冷却が設備投資のボトルネックになっており、半導体大手が周辺インフラまで押さえにいく動きとして注目される。",
-      "source": "Korea JoongAng Daily",
-      "url": "https://www.koreajoongangdaily.com/business/samsung-to-acquire-modexus-for-145-billion-in-record-ai-data-center-cooling-deal/13013325",
-      "publishedAt": "2026-12-09"
-    },
-    {
-      "id": "canva-cora-assistant",
+      "id": "openai-dots-phone-calls",
       "importance": 2,
       "category": "プロダクト",
-      "title": "Canva、新AIアシスタント「Cora」を公開　推論コスト9割減と主張",
-      "summary": "Canvaは、ポスターやWebサイト、表計算、スライドまで一つの窓口で作れるAIアシスタント「Cora」を公開し、無料・有料の利用者に順次提供する。別々に動いていた十数種類のエージェントを置き換え、4月のCanva AI 2.0に比べ推論コストを9割以上減らしたと説明している。従業員の22%を削減した後の発表になる。",
-      "point": "AI機能の利用が増えるほどコストがかさむ問題に、ソフト企業がどう対応するかを示す例になる。",
-      "source": "Analytics Insight",
-      "url": "https://www.analyticsinsight.net/news/canva-launches-cora-ai-assistant-after-layoffs-and-slowing-growth",
-      "publishedAt": "2026-12-08"
+      "title": "OpenAIのエージェント「Dots」、企業への電話発信を試験",
+      "summary": "OpenAIは、ChatGPTの個人向けエージェントDotsが利用者に代わって企業へ電話をかける機能を、一部の利用者で試し始めた。通話のたびにAIアシスタントであることを名乗り、企業は専用フォームで着信を拒否できる。本格展開するかはまだ決めていないという。",
+      "point": "AIが人の代わりに外へ電話をかける段階に入り、開示や拒否の仕組みが今後の標準づくりの材料になる。",
+      "source": "Quartz",
+      "url": "https://qz.com/openai-testing-outbound-phone-calls-chatgpt-dots-121026",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "fujitsu-kozuchi-physical-os",
+      "id": "chatgpt-japan-users-80pct",
       "importance": 2,
       "category": "国内",
-      "title": "富士通、複数ロボットに作業を割り振るフィジカルAI基盤を開発",
-      "summary": "富士通は、言葉で出した業務指示から、どのロボットが何をどの順で行うかを計画して動かす基盤「Fujitsu Kozuchi Physical OS」V1.0を開発し、トライアルを始めた。指示の分解には自社LLM「Takane」を使う。同日の説明会では、AI事業の売上を2035年度に1.5兆円へ伸ばす目標も示した。",
-      "point": "国内大手がLLMをロボット制御に結びつける「フィジカルAI」を事業の柱に据え、具体的な売上目標まで示した。",
-      "source": "富士通",
-      "url": "https://global.fujitsu/ja-JP/pr/news/2026/12/09-01",
-      "publishedAt": "2026-12-09"
+      "title": "ChatGPTの国内週間利用者、1年で8割超増加",
+      "summary": "OpenAIが公開した2026年の利用動向によると、日本の週間利用者数は2025年9月末から1年で80%以上増えた。音声での会話時間は5倍以上、買い物に関するメッセージは3倍以上に伸び、エージェント機能dotsの週間利用者数は日本が世界で2番目に多いという。",
+      "point": "日本で生成AIが日常の道具として広がり、音声や買い物など使い方も多様になっていることがうかがえる。",
+      "source": "Impress Watch",
+      "url": "https://www.watch.impress.co.jp/docs/news/2163375.html",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "anthropic-coding-agents-social-science-rct",
+      "id": "custom-gpts-retire",
       "importance": 2,
-      "category": "研究",
-      "title": "Claude Codeで研究は増えたが論文は増えず　Anthropicの比較実験",
-      "summary": "Anthropicなどは、コーディングエージェントを使っていなかった社会科学者960人を無作為に分け、半年間追った。Claude Codeを無償で使えたグループは新しく始めた研究が14%多かったが、論文数の差は約3.5%にとどまり、偶然の範囲を出なかった。研究者は、コードよりもデータ探しや執筆が壁になっていると答えた。",
-      "point": "AIが研究の生産性を本当に上げるのかを無作為化実験で確かめた数少ない研究だ。効果が出る場所と出ない場所が見えてきた。",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/research/coding-agents-social-sciences",
-      "publishedAt": "2026-12-07"
-    },
-    {
-      "id": "claude-auto-router-beta",
-      "importance": 1,
       "category": "プロダクト",
-      "title": "Anthropic、Claudeのモデルを自動で選ぶ「Auto」を企業向けに試験",
-      "summary": "Claude Enterpriseの一部組織で、最初のメッセージからOpus 5.5、Sonnet 5.5、Haiku 5.5のどれを使うか自動で決める機能「Auto」が限定ベータで提供されていると報じられた。振り分けに追加料金はかからず、選ばれたモデルの通常料金で課金される。",
-      "point": "",
-      "source": "TestingCatalog",
-      "url": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
-      "publishedAt": "2026-12-07"
+      "title": "ChatGPTのカスタムGPT、12月11日で提供終了へ",
+      "summary": "OpenAIはChatGPTのカスタムGPTを12月11日に終え、作成者にプラグインへの移行を求めている。指示文や知識ファイルは引き継げるが、選んだモデルやカスタムアクションは移らず、作り直しが必要になる。一部の政府向けや延期が認められた企業向けは2027年2月末まで使える。",
+      "point": "2023年から続いた仕組みが終わり、GPTを業務に組み込んできた利用者は移行作業を迫られる。",
+      "source": "OpenAI ヘルプセンター",
+      "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "giga-energy-financing",
+      "id": "conduct-1-35b",
       "importance": 1,
       "category": "ビジネス",
-      "title": "米Giga Energy、AIデータセンター建設に4.65億ドルを調達",
-      "summary": "ヒューストンのデータセンター開発会社Giga Energyは、米国各地でAIデータセンターの建設を急ぐため、4億6500万ドルの新たな資金を調達したと発表した。",
+      "title": "元Palantirのチームが率いるConduct、評価額13.5億ドルに",
+      "summary": "企業の基幹システムをAIで扱いやすくするロンドンのConductが、ICONIQ主導で1億ドルを調達し、評価額が13.5億ドルになったとTechCrunchが報じた。6月に6000万ドルを調達したばかりだった。",
       "point": "",
-      "source": "Quartz",
-      "url": "https://qz.com/giga-energy-465-million-ai-data-centers-120926",
-      "publishedAt": "2026-12-09"
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "runlayer-series-b",
+      "importance": 1,
+      "category": "開発者",
+      "title": "企業AIの管理基盤Runlayer、9000万ドルを調達",
+      "summary": "企業内でのAIエージェントやツールの利用を管理する基盤を手がけるRunlayerが、ICONIQ主導のシリーズBで9000万ドルを調達した。この1年で3回目の調達で、累計は1億3200万ドルになった。",
+      "point": "",
+      "source": "Yahoo Finance（Runlayer発表）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/runlayer-control-layer-enterprise-ai-160000886.html",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "zainar-190m",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "フィジカルAI基盤のZaiNar、評価額35億ドルで1.9億ドル調達",
+      "summary": "ロボットなどフィジカルAI向けの基盤技術を開発するZaiNarが、シリーズA2で1億9000万ドルを調達し、調達後の評価額は35億ドルになった。投資家のスティーブ・ジャーベットソン氏らが共同で主導した。",
+      "point": "",
+      "source": "PR Newswire（ZaiNar発表）",
+      "url": "https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html",
+      "publishedAt": "2026-12-10"
     }
   ]
 }
