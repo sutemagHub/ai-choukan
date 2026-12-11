@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-11",
+  "issuedAt": "2026-12-11T11:15:41+09:00",
+  "overview": "スペースXがアリゾナ州で計画する大型AIデータセンターが、地元郡の委員会で最初の関門を通過し、株価も上向きました。CFOは大手通信会社がStarlinkの携帯事業を妨げていると批判。偵察衛星NROL-53の打ち上げは船の進入で延期されました。マスク氏は中国の太陽光発電の伸びを称える投稿を共有しました。",
+  "items": [
+    {
+      "id": "colossus3-zoning",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "アリゾナの500億ドルAI拠点、郡委員会が7対2で承認",
+      "summary": "アリゾナ州コチース郡の計画・区画委員会は9日、約10時間の審議の末、スペースXが計画する最大6GW規模のデータセンター「Colossus 3」を7対2で承認しました。投資額は約500億ドルで、2028年末の完成を目指します。郡監督委員会と州の公益事業委員会の承認がなお必要です。",
+      "point": "AI計算事業はスペースXの新たな成長の柱とされ、巨大拠点の実現に向けた最初の手続きが前進しました。",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/why-is-spacex-stock-spcx-rising-in-pre-market-today-december-10",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "starlink-mobile-cartel",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "CFO、通信大手が携帯事業を妨害と批判",
+      "summary": "スペースXのブレット・ジョンセンCFOは8日、大手携帯会社が事実上の「カルテル」を組んでStarlinkの携帯サービス参入を阻もうとしていると述べました。同社は同日、約80億ドルで取得予定の800MHz帯をめぐり、米連邦通信委員会（FCC）にAT&Tの主張に反論する書面を出しました。",
+      "point": "携帯事業はFCCの判断や地上網の整備に左右され、既存の通信大手との対立が今後の焦点になります。",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/10/spacexs-cfo-says-the-big-phone-carriers-are-ganging-up-on-starlink-mobile/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "nrol53-scrub",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "偵察衛星NROL-53、船の進入で打ち上げ延期",
+      "summary": "米国家偵察局（NRO）の衛星を載せたファルコン9は10日、カリフォルニア州ヴァンデンバーグから打ち上げる予定でしたが、警戒区域に船が入ったため中止しました。再挑戦は現地11日午前6時（日本時間11日午後11時）からの80分間で、12日が予備日です。",
+      "point": "今年8回目のNRO向け打ち上げで、国家安全保障分野でのスペースXの役割の大きさを示します。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "musk-china-solar",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、中国の太陽光発電を「本当にすごい」",
+      "summary": "マスク氏は、中国と米国の太陽光発電を比べた投稿をSNSで共有し、「中国は本当にすごい」とコメントしました。投稿は、2026年1〜9月の中国の新規導入量が米国の約5倍だとしています。マスク氏は米国も多くの分野で努力して追いつく必要があるとも述べました。",
+      "point": "テスラとスペースXは太陽光設備の生産拡大を掲げており、マスク氏の対中観と事業方針の両面で注目されます。",
+      "source": "AFPBB News（CGTN）",
+      "url": "https://www.afpbb.com/articles/-/3666770",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "berulis-defamation-service",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "内部告発者の名誉毀損訴訟、代替送達を裁判所が許可",
+      "summary": "元NLRB職員ダニエル・ベルリス氏がマスク氏を名誉毀損で訴えた裁判で、ワシントンの連邦地裁判事は、X社のテキサスの登録代理人と弁護士を通じた訴状送達を認めました。送達が完了したかは確認されていません。",
+      "point": "",
+      "source": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/judge-approves-alternative-service-elon-musk-defamation-case-1837516",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "gibney-musk-documentary",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "ドキュメンタリー「Musk」、監督が制作を語る",
+      "summary": "アレックス・ギブニー監督が、約4時間のドキュメンタリー映画「Musk」についてインタビューに答えました。マスク氏は取材に応じず、作品はマスク氏の過去の発言音声を使ったアバターで構成されています。マスク氏は撮影前にXで作品を批判していたといいます。",
+      "point": "",
+      "source": "TheWrap",
+      "url": "https://www.thewrap.com/industry-news/awards/alex-gibney-elon-musk-interview-erratic-and-unbalanced/",
+      "publishedAt": "2026-12-10"
+    }
+  ]
+}
