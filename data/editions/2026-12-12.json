@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-12",
+  "issuedAt": "2026-12-12T05:46:26+09:00",
+  "overview": "OpenAIが音声と動画を直接理解するGPT-6.3 Astraを出した一方、Anthropicは自社モデルの能力の高まりを理由にリスク評価を引き上げ、次の事前学習を延期した。カリフォルニア州はAIの緊急停止手順づくりに乗り出し、NVIDIAは輸出問題を受けて海外向けの提供方法を改める。",
+  "items": [
+    {
+      "id": "openai-gpt-6-3-astra",
+      "importance": 3,
+      "category": "モデル",
+      "title": "OpenAI、音声と動画を直接理解する「GPT-6.3 Astra」",
+      "summary": "OpenAIは新モデルGPT-6.3 Astraを発表し、ChatGPTとCodexの有料プラン利用者に提供を始めた。文字起こしや静止画を介さずに音声と動画をそのまま扱え、1つの課題に長時間取り組む「Persistent」モードも備える。APIの料金は前モデルと同じで、Plus・Pro・Businessでは利用枠が3倍になる。",
+      "point": "評価が振るわなかった前モデルからわずか1カ月足らずでの刷新で、音声・動画の直接理解と長時間作業という新たな競争軸を打ち出した。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "anthropic-risk-report-update",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Anthropic、リスク評価を引き上げ　次世代モデルの事前学習を延期",
+      "summary": "Anthropicは8月のリスク報告書を更新し、AIの不整合（ミスアライメント）による破局的リスクを「非常に低い」から「低い」へ、AIによる研究開発の自動化のリスクを「不確実」へ引き上げた。社内のModel 7が責任あるスケーリング方針の基準を超えたとして、11月予定だった次の事前学習を2027年1月以降に延ばす。",
+      "point": "最先端の開発企業が自社モデルの能力を理由に開発を遅らせる異例の判断で、AIがAIを作る段階への警戒が具体的な行動に表れた。",
+      "source": "Interesting Engineering",
+      "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "newsom-ai-executive-order",
+      "importance": 2,
+      "category": "政策",
+      "title": "カリフォルニア州知事、AIの緊急停止手順づくりを命じる大統領令",
+      "summary": "ニューサム知事は11日、高度なAIモデルを緊急に止める手順の策定や、AIが自らを改良する「再帰的自己改善」について開発企業に開示させる指標の定義を州機関に命じる行政命令に署名した。AIや量子計算による攻撃に備え、州のシステムの暗号も強化する。連邦政府に対し州の枠組みを最低基準として採用するよう求めた。",
+      "point": "命令自体に停止権限はないが、審議中の州法案の土台となり、連邦の規制先取りの動きとの対立が強まりそうだ。",
+      "source": "カリフォルニア州知事室",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "nvidia-compliance-leasing-model",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "NVIDIA、海外向けAI基盤を「所有したまま提供」へ転換",
+      "summary": "フアンCEOは下院情報委員会で、チップを売り切る形から、NVIDIAがシステムの所有権を持ち続けて提供する「一貫した法令順守型」の事業モデルへ移ると表明した。次世代のVera Rubinから地域のクラウド事業者向けに適用し、定期的な現地点検や米政府との情報共有も行う。議員からは管理の甘さへの批判が相次いだ。",
+      "point": "中国への不正流出問題を受け、AI半導体の売り方そのものを変える動きで、海外のデータセンター事業者の調達にも影響しうる。",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "claude-duet-general-availability",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "Claudeの自律型アシスタント「Duet」、待機リストを撤廃",
+      "summary": "Anthropicは、利用者の仕事を先回りして手伝うエージェント「Claude Duet」の研究プレビューを終え、Pro・Max・Ultra・Teamの各プランで招待なしに使えるようにした。これまで米国限定だった提供を150以上の国・地域に広げたが、欧州経済領域、英国、スイスは対象外としている。",
+      "point": "指示を待たずに動く「先回り型」エージェントが一般の有料利用者に広がる節目で、日本からも利用できるようになる。",
+      "source": "Anthropic",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "importance": 2,
+      "category": "開発者",
+      "title": "Google、文字起こし専用の「Gemini Transcribe」2モデル",
+      "summary": "Googleは録音向けのGemini Transcribe 1と、通話や音声エージェント向けのリアルタイム版Gemini Transcribe Live 1を公開し、Gemini APIとAI Studioで提供を始めた。録音版は最長8時間の音声を扱い、単語ごとの時刻や話者の区別に対応する。どちらも1回のリクエストで最大1000語の専門用語を登録できる。",
+      "point": "文字起こしでは今週Cohereも新モデルを出しており、会議記録やコールセンター向けの低価格競争が激しくなっている。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "cia-ai-intel-sharing",
+      "importance": 1,
+      "category": "政策",
+      "title": "CIA、中国のAI動向に関する機密情報を米AI企業に提供と報道",
+      "summary": "ワシントン・ポストによると、CIAは内部に専門部署を設け、中国のAI開発の進み具合や、中国の情報機関が狙う米国技術についての機密情報を国内の大手AI企業に説明し始めた。どの企業が対象かは確認されておらず、中国政府は強い懸念を示している。",
+      "point": "",
+      "source": "The Next Web（ワシントン・ポスト報道）",
+      "url": "https://thenextweb.com/news/cia-china-ai-intelligence-us-labs-gravely-concerned",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "midjourney-v9",
+      "importance": 1,
+      "category": "プロダクト",
+      "title": "Midjourney、新画像モデル「V9」を標準に",
+      "summary": "Midjourneyは画像生成モデルV9を公開し、ウェブとDiscordの標準モデルにした。入力中にプレビューが表示される機能や4K相当への拡大、複雑な指示向けの「思考モード」を備え、文字の描画も改善した。一部の旧機能はV9では使えない。",
+      "point": "",
+      "source": "The Defiant",
+      "url": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "nttdata-shinkin-genai",
+      "importance": 1,
+      "category": "国内",
+      "title": "NTTデータ、信用金庫の共同センターに生成AIを提供",
+      "summary": "NTTデータは、しんきん共同センターに金融機関向けの共同利用型生成AIサービス「LITRON Generative Assistant on finposs」を提供した。センターは11月から加盟する信用金庫への提供を始め、12月1日時点で42の信用金庫が使っているという。",
+      "point": "",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164175.html",
+      "publishedAt": "2026-12-11"
+    }
+  ]
+}
