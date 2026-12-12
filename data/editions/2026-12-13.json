@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-13",
+  "issuedAt": "2026-12-13T05:46:24+09:00",
+  "overview": "米政府がAIを使ったサイバー防御の加速を指示し、最先端AIへの政府関与を強める議論も表に出た。Anthropic向けデータセンターの工事中断をきっかけにAI投資の資金繰りへの不安が広がり、米株が急落。DeepSeekの大型上場計画や、日立とSakana AIの提携も伝わった。",
+  "items": [
+    {
+      "id": "us-ai-cyber-memo",
+      "importance": 3,
+      "category": "政策",
+      "title": "トランプ氏、AIによるサイバー防御の加速を指示",
+      "summary": "トランプ大統領は12月11日、連邦機関に最先端AIで自らのシステムの弱点を探して修正するよう求める覚書に署名した。不要なネット露出の削減や老朽システムの調査も指示し、AIを使った攻撃が州の失業保険システムなどを狙う中、重要インフラの防御強化と企業の脅威情報共有を促す。",
+      "point": "AIが攻撃と防御の両面で使われる段階に入り、政府自らがAIで脆弱性を洗い出す方針を明確にした。AI企業と防御側の協力体制づくりにも60日の期限が設けられた。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "nscale-pause-ai-selloff",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "Anthropic向けデータセンター建設が中断、米株急落",
+      "summary": "NVIDIA出資のNscaleは、Anthropicが450億ドル分の計算資源を借りる契約を結んだ米ウェストバージニア州の拠点で、資金調達のめどが立つまで工事を止めると明らかにした。再開は2027年1〜3月の見込み。10日の米市場ではAI投資の資金繰りへの不安と利上げ観測が重なり、ダウ平均が約1587ドル下落、NVIDIA株は年初来安値を付けた。",
+      "point": "AIインフラへの巨額投資を借入で支える構図にほころびが見え始めた。計算資源の確保を外部事業者に頼るAI企業の計画にも影響しうる。",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "soft-nationalization-talks",
+      "importance": 2,
+      "category": "安全性",
+      "title": "最先端AIの「緩やかな国有化」、米政府とAI各社が協議と報道",
+      "summary": "Axiosによると、米国の安全保障当局と主要AI企業が、政府が所有せずに管理を強める「ソフトな国有化」を非公式に話し合っている。研究の機密指定、安全保障要員の社内常駐、最先端モデル公開前の連邦承認などが案に上るが、研究者の多くが機密取扱資格の審査を通りにくいことが壁になっている。",
+      "point": "暗号解読やスパイ行為への懸念を背景に、最先端AI開発を軍事研究に近い扱いにする議論が現実味を帯びてきた。正式な政策ではない点に注意が必要。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "deepseek-ipo",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "DeepSeek、評価額2500億ドルで上海上場を検討と報道",
+      "summary": "ロイターによると、中国DeepSeekは上海の科創板への上場を計画し、評価額約2500億ドルを目指している。上場書類の提出は2月初めまで、上場は2027年半ばごろを想定。10月の資金調達時から約3倍の水準となるが、日程も評価額も暫定的で、同社は公式にコメントしていない。",
+      "point": "実現すれば中国AI企業として最大級の上場となり、米中のAI企業の評価競争にも影響する。",
+      "source": "The Japan Times（ロイター）",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/companies/deepseek-ipo-valuation/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "anthropic-490k-interviews",
+      "importance": 2,
+      "category": "研究",
+      "title": "Anthropic、49万人への聞き取り結果を公開　最多の要望は「より安全に」",
+      "summary": "Anthropicは、180カ国の約49万人にClaude上でAIへの期待を尋ねた結果を公表した。同社への要望では32%が安全な開発を、27%が価格引き下げや利用上限の緩和を挙げた。豊かな地域は安全性、低所得の地域は手の届きやすさを重視する傾向が出た。約18.7万件の対話記録はCC BY 4.0で公開された。",
+      "point": "利用者の声を大規模に集めて公開する珍しい試みで、地域による期待の違いが数字で示された。回答者はClaude利用者に限られる点は留意したい。",
+      "source": "Anthropic Institute",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "hitachi-sakana-ai",
+      "importance": 2,
+      "category": "国内",
+      "title": "日立とSakana AI、サイバー防御と国産AIで戦略提携",
+      "summary": "日立製作所とSakana AIは、鉄道・電力・製造などの社会インフラにAIを安全に導入するため戦略的提携を結んだ。Sakanaのセキュリティ特化LLMと日立の制御システムの知見を組み合わせ、脆弱性の発見から修正コード生成までをAIで支援する。国産モデルを使ったオンプレミス型のソブリンAI基盤も共同で開発する。",
+      "point": "AIによる脆弱性発見が世界的な課題になる中、国内の重要インフラ防御に国産AIを使う動きとして注目される。",
+      "source": "Impress AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164135.html",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "meta-blocks-instinct-whatsapp",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "Meta、AIアシスタント「Instinct」をWhatsAppから締め出しへ",
+      "summary": "Metaは12月14日から、人気の個人向けAIアシスタント「Instinct」を米国など多くの国でWhatsAppから利用できなくする。汎用AIアシスタントはWhatsAppのビジネス向けAPIで禁じられているとの説明で、欧州・ブラジル・トルコでは引き続き使える。Meta自身のアシスタント「Muse」は影響を受けない。",
+      "point": "巨大な対話プラットフォームを握る企業が、競合するAIアシスタントの流通を左右できることを改めて示した。",
+      "source": "Startup Fortune",
+      "url": "https://startupfortune.com/meta-cuts-instinct-and-rival-ai-assistants-off-whatsapp-on-december-14/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "exa-series-d",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "AIエージェント向け検索のExa、評価額70億ドルで5億ドル調達",
+      "summary": "AIエージェントが使う検索エンジンを提供するExaは、Menlo Venturesが主導するシリーズDで5億ドルを調達した。評価額は約7カ月前の約3倍の70億ドル。顧客はAWSやCognitionなど7000社超としている。",
+      "point": "",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/exa-raises-500m-series-d-at-7b-valuation-to-move-beyond-web-search/",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "meta-muse-ember-1-1",
+      "importance": 1,
+      "category": "モデル",
+      "title": "Meta、小型モデル「Muse Ember 1.1」　タスク当たり費用ほぼ半減",
+      "summary": "Metaは最小モデルの更新版「Muse Ember 1.1」を公開した。エージェントやコーディングの性能を上げつつ、タスク当たりの費用を前版の約半分に抑えたとしている。料金は30%下げ、12月15日まで無料で使える。",
+      "point": "",
+      "source": "Meta",
+      "url": "https://research.meta.ai/blog/muse-ember-1.1",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "youth-genai-survey-sendai",
+      "importance": 1,
+      "category": "国内",
+      "title": "若者の生成AI利用率が8割に　仙台大調査",
+      "summary": "仙台大の調査で、高校生や大学生の生成AI利用率が2024年の約3割から8割に上がった。一方、利用者の6割は内容の真偽を確かめる方法を知らないと答えた。",
+      "point": "",
+      "source": "読売新聞オンライン（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/pickup/6605998",
+      "publishedAt": "2026-12-12"
+    }
+  ]
+}
