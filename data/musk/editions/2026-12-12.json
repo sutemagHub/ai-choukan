@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-12",
+  "issuedAt": "2026-12-12T11:16:26+09:00",
+  "overview": "前日に船の進入で延期された偵察衛星NROL-53が米国時間11日に打ち上げられ、衛星の分離も確認されました。スペースXは航空会社向けに打ち上げ情報を無料で配信する「Cleared」を発表し、株価は約4%上昇。マスク氏はニューヨークの裁判所で、元交際相手との親権をめぐる協議に出廷しました。",
+  "items": [
+    {
+      "id": "nrol-53-launch",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "偵察衛星NROL-53、延期翌日に打ち上げ成功",
+      "summary": "米国家偵察局（NRO）の機密衛星NROL-53を載せたファルコン9が、米国時間11日朝にカリフォルニア州のバンデンバーグ宇宙軍基地から打ち上げられました。NROは衛星の分離成功を確認。第1段ブースターは15回目の飛行で、発射台近くの着陸場に戻りました。",
+      "point": "前日は立ち入り禁止区域への船の進入で直前に中止されていました。NROにとって今年8回目で最後の打ち上げで、国家安全保障分野でのスペースXの存在感を示します。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "cleared-airline-tool",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "航空会社に打ち上げ情報を無料配信「Cleared」",
+      "summary": "スペースXは、打ち上げの時間帯と危険区域を最大10日前から航空会社に伝え、打ち上げ後はロケットの実測データで随時更新するサービス「Cleared」を、米大手航空会社の多くに無料で提供すると明らかにしました。海外の航空会社や航空当局への展開も進めるとしています。",
+      "point": "打ち上げのたびに広い空域が長時間閉鎖される問題への対応です。同社は2030年にも米国で年1万回超の打ち上げ・再突入を見込んでおり、空との共存が課題になっています。",
+      "source": "AirPro News（スペースX発表）",
+      "url": "https://airpronews.com/2026/12/11/spacex-gives-airlines-free-cleared-data-on-rocket-launch-airspace/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "spcx-up-4pct",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "スペースX株が約4%高、144ドル台に",
+      "summary": "スペースX株（SPCX）は米国時間11日、前日比約4%高の144.76ドルで取引を終えました。出来高は3か月平均の2倍を超え、時価総額は約1.89兆ドル。テスラとの合併協議打ち切りで値動きの荒い1週間でしたが、週末を上昇で終えました。",
+      "point": "株価は6月の上場初日の終値をなお1割ほど下回っており、売却制限の解除後も投資家の評価が定まらない状況が続いています。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "southaven-noise-wall",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "AI拠点の発電所に高さ約20mの防音壁",
+      "summary": "スペースXは、AIデータセンター「Colossus」に電力を送るミシシッピ州サウスヘイブンの発電所の周りに、高さ64フィート（約20m）の壁を建てる計画です。地元市長は1月末までの稼働を見込んでいます。近隣住民は1年以上騒音を訴え、訴訟も起こしています。",
+      "point": "騒音への対策にはなる一方、ガスタービンの排出物をめぐる大気汚染の懸念は壁では解決しないと指摘されています。AI部門の拡大と地域との摩擦が各地で続いています。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "arizona-ag-questions",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "アリゾナ州司法長官、AI拠点で42項目の質問状",
+      "summary": "郡の委員会が初期の区画承認を出したアリゾナ州コチース郡の大型AIデータセンター計画について、州のメイズ司法長官は、スペースXに42項目の質問を送ったものの回答を得ていないと述べました。",
+      "point": "",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/11/headlines",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "musk-custody-court",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、親権めぐりNYの裁判所に出廷",
+      "summary": "マスク氏と元交際相手のアシュリー・セントクレア氏が米国時間11日、2歳の息子の親権をめぐり、ニューヨーク州マンハッタンの裁判所に出廷しました。セントクレア氏は2025年2月に親権を求めて提訴し、マスク氏は今年1月に単独親権を求める考えを示していました。",
+      "point": "10月に予定されていた期日は和解交渉のため見送られており、今回の出廷で協議が続いていることが明らかになりました。",
+      "source": "Page Six（AOL配信）",
+      "url": "https://www.aol.com/articles/elon-musk-ex-ashley-st-162154000.html",
+      "publishedAt": "2026-12-11"
+    }
+  ]
+}
