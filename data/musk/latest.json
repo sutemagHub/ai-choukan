@@ -1,73 +1,62 @@
 {
-  "date": "2026-12-12",
-  "issuedAt": "2026-12-12T11:16:26+09:00",
-  "overview": "前日に船の進入で延期された偵察衛星NROL-53が米国時間11日に打ち上げられ、衛星の分離も確認されました。スペースXは航空会社向けに打ち上げ情報を無料で配信する「Cleared」を発表し、株価は約4%上昇。マスク氏はニューヨークの裁判所で、元交際相手との親権をめぐる協議に出廷しました。",
+  "date": "2026-12-13",
+  "issuedAt": "2026-12-13T11:16:40+09:00",
+  "overview": "スペースXは全米4カ所のスーパーコンピューター拠点に計1640億ドルを投じる計画を公表し、雇用や電気料金への効果を打ち出しました。Starshipは第16回飛行用ブースターの燃焼試験を終え、フロリダ初打ち上げ用の機体もケネディ宇宙センターに到着しつつあります。マスク氏はテスラとの合併交渉をめぐる報道を「フェイクニュース」と否定しました。",
   "items": [
     {
-      "id": "nrol-53-launch",
+      "id": "spacex-164b-compute-campuses",
       "importance": 3,
       "category": "スペースX",
-      "title": "偵察衛星NROL-53、延期翌日に打ち上げ成功",
-      "summary": "米国家偵察局（NRO）の機密衛星NROL-53を載せたファルコン9が、米国時間11日朝にカリフォルニア州のバンデンバーグ宇宙軍基地から打ち上げられました。NROは衛星の分離成功を確認。第1段ブースターは15回目の飛行で、発射台近くの着陸場に戻りました。",
-      "point": "前日は立ち入り禁止区域への船の進入で直前に中止されていました。NROにとって今年8回目で最後の打ち上げで、国家安全保障分野でのスペースXの存在感を示します。",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-      "publishedAt": "2026-12-11"
+      "title": "AI拠点4カ所に計1640億ドル、雇用7000人規模",
+      "summary": "スペースXは、テネシー州メンフィス、ミシシッピ州サウスヘイブン、アリゾナ州コチース郡、テキサス州スターベースの4カ所のスーパーコンピューター拠点に計1640億ドルを投じる見通しを示した。アリゾナでは常勤1000人などの雇用を見込み、送電網の増強に36億ドルを負担するとしている。",
+      "point": "地元の反発や議会の追及が続くなか、雇用や電気料金の引き下げ（最大40%と説明）を前面に出し、AI部門の巨額投資への理解を得ようとしている。",
+      "source": "Benzinga（Yahoo Finance掲載）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-spacex-unveils-164-190008864.html",
+      "publishedAt": "2026-12-12"
     },
     {
-      "id": "cleared-airline-tool",
+      "id": "starship-b23-static-fire-ksc-booster",
       "importance": 2,
       "category": "スペースX",
-      "title": "航空会社に打ち上げ情報を無料配信「Cleared」",
-      "summary": "スペースXは、打ち上げの時間帯と危険区域を最大10日前から航空会社に伝え、打ち上げ後はロケットの実測データで随時更新するサービス「Cleared」を、米大手航空会社の多くに無料で提供すると明らかにしました。海外の航空会社や航空当局への展開も進めるとしています。",
-      "point": "打ち上げのたびに広い空域が長時間閉鎖される問題への対応です。同社は2030年にも米国で年1万回超の打ち上げ・再突入を見込んでおり、空との共存が課題になっています。",
-      "source": "AirPro News（スペースX発表）",
-      "url": "https://airpronews.com/2026/12/11/spacex-gives-airlines-free-cleared-data-on-rocket-launch-airspace/",
-      "publishedAt": "2026-12-11"
+      "title": "Starship、第16回飛行の機体が燃焼試験 フロリダ機も到着へ",
+      "summary": "スペースXは12日、第16回飛行に使うSuper Heavy「Booster 23」が全時間の静的燃焼試験を終えたと発表した。同じ日、フロリダでの初打ち上げに使うブースターがはしけでケープカナベラル港を通過し、ケネディ宇宙センターへ向かった。フロリダ初打ち上げは2027年1月、39A射点からの予定。",
+      "point": "テキサス以外で初となるStarship打ち上げに向けた準備が進み、打ち上げ頻度を上げる体制づくりが具体化している。",
+      "source": "Space Coast Daily／スペースX",
+      "url": "https://spacecoastdaily.com/2026/12/spacex-starship-super-heavy-booster-passes-port-canaveral-on-way-to-kennedy-space-center/",
+      "publishedAt": "2026-12-12"
     },
     {
-      "id": "spcx-up-4pct",
+      "id": "starlink-mexico-d2d-trial",
       "importance": 2,
       "category": "スペースX",
-      "title": "スペースX株が約4%高、144ドル台に",
-      "summary": "スペースX株（SPCX）は米国時間11日、前日比約4%高の144.76ドルで取引を終えました。出来高は3か月平均の2倍を超え、時価総額は約1.89兆ドル。テスラとの合併協議打ち切りで値動きの荒い1週間でしたが、週末を上昇で終えました。",
-      "point": "株価は6月の上場初日の終値をなお1割ほど下回っており、売却制限の解除後も投資家の評価が定まらない状況が続いています。",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/",
-      "publishedAt": "2026-12-11"
+      "title": "メキシコ、Starlinkの携帯直接通信の試験を14州で許可",
+      "summary": "メキシコの通信規制当局CRTは、Starlinkが衛星から携帯電話へ直接通信する方式を14州で試験することを認めた。期間は2年の実験扱いで、まず自社管理の端末で試し、現地通信会社と提携できれば各州最大1000台の一般利用者の端末でも無料で試験できる。",
+      "point": "米国の通信大手との対立が続くなか、海外で携帯向け衛星通信の足場を広げる動きとなる。",
+      "source": "TeleSemana",
+      "url": "https://www.telesemana.com/blog/2026/12/10/mexico-autorizo-a-starlink-a-probar-conexion-satelital-directa-a-celulares-en-14-estados/",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "southaven-noise-wall",
-      "importance": 2,
-      "category": "スペースX",
-      "title": "AI拠点の発電所に高さ約20mの防音壁",
-      "summary": "スペースXは、AIデータセンター「Colossus」に電力を送るミシシッピ州サウスヘイブンの発電所の周りに、高さ64フィート（約20m）の壁を建てる計画です。地元市長は1月末までの稼働を見込んでいます。近隣住民は1年以上騒音を訴え、訴訟も起こしています。",
-      "point": "騒音への対策にはなる一方、ガスタービンの排出物をめぐる大気汚染の懸念は壁では解決しないと指摘されています。AI部門の拡大と地域との摩擦が各地で続いています。",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "publishedAt": "2026-12-11"
-    },
-    {
-      "id": "arizona-ag-questions",
-      "importance": 1,
-      "category": "スペースX",
-      "title": "アリゾナ州司法長官、AI拠点で42項目の質問状",
-      "summary": "郡の委員会が初期の区画承認を出したアリゾナ州コチース郡の大型AIデータセンター計画について、州のメイズ司法長官は、スペースXに42項目の質問を送ったものの回答を得ていないと述べました。",
-      "point": "",
-      "source": "Democracy Now!",
-      "url": "https://www.democracynow.org/2026/12/11/headlines",
-      "publishedAt": "2026-12-11"
-    },
-    {
-      "id": "musk-custody-court",
+      "id": "musk-fake-news-merger-premium",
       "importance": 3,
       "category": "イーロン・マスク",
-      "title": "マスク氏、親権めぐりNYの裁判所に出廷",
-      "summary": "マスク氏と元交際相手のアシュリー・セントクレア氏が米国時間11日、2歳の息子の親権をめぐり、ニューヨーク州マンハッタンの裁判所に出廷しました。セントクレア氏は2025年2月に親権を求めて提訴し、マスク氏は今年1月に単独親権を求める考えを示していました。",
-      "point": "10月に予定されていた期日は和解交渉のため見送られており、今回の出廷で協議が続いていることが明らかになりました。",
-      "source": "Page Six（AOL配信）",
-      "url": "https://www.aol.com/articles/elon-musk-ex-ashley-st-162154000.html",
-      "publishedAt": "2026-12-11"
+      "title": "マスク氏、合併上乗せ幅めぐる報道を「フェイクニュース」",
+      "summary": "マスク氏は11日、テスラとスペースXの合併交渉が決裂した背景について、マスク氏がテスラ株主に大きな上乗せ幅を求めたためだとするニューヨーク・ポストのコラムを紹介する投稿に「フェイクニュース」と返信した。どの点が誤りかは示していない。交渉は7日に打ち切りが公表されていた。",
+      "point": "決裂の理由は条件面とだけ説明されており、両社の株主にとって交渉の中身は依然として不透明なままだ。",
+      "source": "EVXL",
+      "url": "https://evxl.co/2026/12/12/musk-fake-news-ny-post-tesla-premium-spacex-merger",
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "musk-ai-debt-crisis",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「AIの債務危機はすでに始まった」",
+      "summary": "マスク氏はXで、AIインフラをめぐる債務危機が来るのかという問いに「すでに始まっている」と答えた。英Nscaleが米ウェストバージニア州のデータセンター工事を資金調達の遅れで縮小したとの報道を受けたもので、投資適格の格付けや別の大きな収益源がない企業は厳しいとの見方を示した。",
+      "point": "",
+      "source": "ブルーミングビット",
+      "url": "https://jp.bloomingbit.io/feed/news/126359",
+      "publishedAt": "2026-12-10"
     }
   ]
 }
