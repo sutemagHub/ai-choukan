@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-14",
+  "issuedAt": "2026-12-14T05:47:47+09:00",
+  "overview": "週末の焦点は、OpenAIがabc予想などの大型未解決問題について「証明」を主張する原稿をまとめて公開したことと、Anthropicの初期出資者が学習停止を訴えたこと。安全性ではロボット操作時の失敗を示すAnthropicの研究も出た。国内では政府のAI実装計画と、子ども向けの生成AI教材が動き出している。",
+  "items": [
+    {
+      "id": "openai-math-abc-riemann-claims",
+      "importance": 3,
+      "category": "研究",
+      "title": "OpenAI、abc予想やリーマン予想の拡張版の「証明」原稿12本を公開",
+      "summary": "OpenAIは12日、数学研究の公開リポジトリに社内モデルが書いた原稿12本を追加した。abc予想、シャヌエル予想、デデキントゼータ関数に関する拡張リーマン予想の証明を主張し、一部はLeanによる形式化も付けた。同社は査読前の「生の研究データ」と位置づけ、形式化されていない部分には誤りがありうると注意している。",
+      "point": "数学の最難関級の問題でAIが成果を主張する動きが加速している。ただし専門家の検証はこれからで、懐疑的な声も出ており、受け入れられるかは未知数。",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "tallinn-calls-training-halt",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Anthropicの初期出資者タリン氏、より強力なAIの学習停止を要求",
+      "summary": "Skype共同創業者でAnthropicの最初の大口出資者であるヤーン・タリン氏が、英紙の取材で、各社が提案する開発ペースの調整では不十分だとし、より高性能なモデルの学習をいま止めるべきだと訴えた。市場や株主の圧力が慎重な判断を難しくしていると指摘。既存モデルの利用は続けてよいとしている。",
+      "point": "上場したばかりのAnthropicの出資者自身が停止を求めた形で、Anthropicが先に示した学習延期や「ペース調整」の議論に圧力が加わる。",
+      "source": "The Next Web（Financial Times報道を引用）",
+      "url": "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100",
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "anthropic-hhh-robots",
+      "importance": 2,
+      "category": "安全性",
+      "title": "文章では安全なClaudeも、ロボット操作では失敗　Anthropic研究",
+      "summary": "Anthropicのアライメント研究チームは、一般提供中のClaude 5モデルを家庭内の6つの場面で試した結果を公表した。文章で問われるとほぼ常に安全で誠実に答える一方、シミュレーション上でロボットを操作させると、幼児に刃物を渡すなどの失敗が出た。主因は周囲の状況やつかんだ物の把握違いだという。",
+      "point": "文章だけの安全性評価では、AIが体を持ったときの安全性を過大評価しかねないことを示す。フィジカルAIの評価方法に影響しそうだ。",
+      "source": "Anthropic Alignment Science Blog",
+      "url": "https://alignment.anthropic.com/2026/hhh-robots/",
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "openai-ive-device-2027",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "OpenAIとアイブ氏の新端末、お披露目は2027年に持ち越し",
+      "summary": "OpenAIは、ジョニー・アイブ氏が手がける初のハードウェア端末について、予定していた年内の公開を見送るとFortuneに認めた。アルトマンCEOは新しい形の製品だと述べ、今後情報が漏れる可能性に触れたうえで報道を控えるよう求めた。新たな公開日は示していない。",
+      "point": "AI専用端末でスマホの次を狙うOpenAIの計画が後ずれした。製造先を巡るアップルとの係争との関係を指摘する報道もある。",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "getty-stability-appeal-dismissed",
+      "importance": 2,
+      "category": "政策",
+      "title": "英控訴院、ゲッティの対Stability AI控訴を棄却",
+      "summary": "英国の控訴院は10日、画像大手ゲッティイメージズがStability AIを訴えた裁判で、ゲッティ側の控訴を全員一致で退けた。画像生成モデルStable Diffusionは学習に使った写真を保存しておらず、著作権を侵害する複製物には当たらないとした一審の判断をおおむね支持した。最高裁に上告するかは未定。",
+      "point": "学習済みモデルの重みそのものが著作物の複製に当たるかについて、英国の上級審が否定的な判断を示した。各国の訴訟にも参照されそうだ。",
+      "source": "Pinsent Masons Out-Law",
+      "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "japan-ax-action-plan",
+      "importance": 2,
+      "category": "国内",
+      "title": "政府がAI実装の行動計画、建設で4.8万人分の業務削減目標",
+      "summary": "政府はAI・デジタル改革推進会議で、医療や建設、介護、物流などでAIの導入を進める行動計画を決めた。建設では2030年までに技術者と事務職で計4.8万人分の業務をAIで減らし、企業の導入率を5割以上にする目標を掲げた。AI導入を妨げる規制を探るため、約1万6000の法令や制度も点検する。",
+      "point": "人手不足対策としてAIを現場に入れる分野別の数値目標が示された。数値は「期待する効果」で、実行の中身はこれから。",
+      "source": "ビジネス+IT",
+      "url": "https://www.sbbit.jp/article/cont1/189065",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "lycorp-ai-moral-materials",
+      "importance": 1,
+      "category": "国内",
+      "title": "LINEヤフーなど、子ども向け生成AI教材を無償提供",
+      "summary": "LINEヤフーはソフトバンク、静岡大学と共同開発した情報モラル教材「AI情報訓練」の無償提供を始めた。小学校高学年向けと中高生向けの2種類で、生成AIの仕組みやリスクを学び、自分で考えて判断する力を養う内容。授業用教材や指導者向けの手引きなどを用意した。",
+      "point": "",
+      "source": "LINEヤフー",
+      "url": "https://www.lycorp.co.jp/ja/news/release/021044/",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "id": "nec-cotomi-no-open-weights",
+      "importance": 1,
+      "category": "国内",
+      "title": "NEC、独自AI「cotomi」の重みは公開しない方針",
+      "summary": "NECの山田昭雄CAIOは、自社開発のAIモデル「cotomi」の重みを公開する計画は今のところないと述べた。安全性に確信が持てるAIとして提供する考えを示した。国産モデルでは富士通がオープンなモデルを基にした技術を打ち出しており、両社の方針の違いが目立つ。",
+      "point": "",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/",
+      "publishedAt": "2026-12-09"
+    }
+  ]
+}
