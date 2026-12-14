@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "issuedAt": "2026-12-14T11:16:59+09:00",
+  "overview": "週末のスペースXは、宇宙軍向けの移動目標追跡衛星をFalcon 9で打ち上げる予定を組み、社長らが子ども向け「トランプ口座」への株式贈与を始めました。マスク氏は元交際相手との親権問題が決着し、裁判所が子どもの情報公開を制限。ビル・ゲイツ氏との対外援助をめぐる応酬も続いています。",
+  "items": [
+    {
+      "id": "ussf-321-sb-amti",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "宇宙軍の移動目標追跡衛星、Falcon 9で打ち上げへ",
+      "summary": "スペースXは、空中を移動する目標を宇宙から追跡する米宇宙軍の衛星群（SB-AMTI計画、TH-4）を、カリフォルニア州バンデンバーグ基地からFalcon 9で打ち上げる予定を組みました。予定時刻は米太平洋時間13日夕方（日本時間14日午前）で、ブースターは洋上の無人船に着地する計画です。打ち上げ結果は本号作成時点で確認できていません。",
+      "point": "同社は宇宙軍からこの計画の打ち上げを18回まとめて受注しており、安全保障分野の収益基盤として重みを増しています。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "trump-accounts-shares",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "子ども向け「トランプ口座」にスペースX株の贈与始まる",
+      "summary": "ショットウェル社長夫妻が、所得水準の低い地域に住む2009〜2015年生まれの子どもを対象に、保有するスペースX株200万株超を寄付する取り組みで、10日から株式が口座に届き始めました。会社としても有効な口座1つにつき1株を約束していますが、入金はまだ確認されていません。マスク氏個人の拠出は、売却制限が解ける2027年6月以降になる見通しです。",
+      "point": "上場したばかりの同社株が子どもの資産形成の制度に組み込まれ、個人株主層の広がりにつながる可能性があります。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/13/spacex-shares-have-started-arriving-in-trump-accounts-here-s-when-to-expect-your-child-s/",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "id": "starlink-reentries",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "Starlink衛星6基、16日までに大気圏へ再突入の予測",
+      "summary": "衛星追跡サイトの集計によると、運用を終えたStarlink衛星6基が16日までに大気圏に再突入する見込みです。軌道上のStarlink衛星は1万1171基、うち稼働中は1万1156基で、これまでの打ち上げ総数は1万3122基に達しています。",
+      "point": "",
+      "source": "KeepTrack",
+      "url": "https://keeptrack.space/x-report/spacex-brief-2026-12-13",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "id": "musk-custody-resolved",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "親権問題が決着、裁判所は子どもの情報公開を制限",
+      "summary": "マスク氏と元交際相手のアシュリー・セントクレア氏の間の2歳の息子をめぐる親権争いについて、セントクレア氏の弁護士が「解決した」と明らかにしました。条件は公表されていません。11日の審理では、裁判官が両親に対し、子どもの居場所や写真などをSNSを含めて公開しないよう命じたと報じられています。",
+      "point": "2025年から続いた争いに区切りがつき、今後は双方が子どもに関する情報発信を控えることになります。",
+      "source": "Yahoo Entertainment（Wealth of Geeks）、IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/elon-musk-ashley-st-clair-custody-dispute-resolved-1838273",
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "musk-gates-usaid",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏とゲイツ氏、対外援助削減めぐり応酬",
+      "summary": "マスク氏はXで、ゲイツ財団ならアフリカ向けの援助を20年以上まかなえるとして、ビル・ゲイツ氏を強い言葉で非難しました。ゲイツ氏は同じ日のCNBCのインタビューで「確執はない」と述べる一方、USAIDの縮小で多くの子どもが亡くなると指摘し、マスク氏と話す用意があると語りました。",
+      "point": "政府効率化の一環だった対外援助の削減をめぐり、評価の対立がなお続いていることを示しています。",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/conormurray/2026/12/11/elon-musk-calls-bill-gates-an-evil-liar-after-he-slammed-musks-usaid-cuts",
+      "publishedAt": "2026-12-11"
+    }
+  ]
+}

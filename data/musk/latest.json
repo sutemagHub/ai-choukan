@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-13",
-  "issuedAt": "2026-12-13T11:16:40+09:00",
-  "overview": "スペースXは全米4カ所のスーパーコンピューター拠点に計1640億ドルを投じる計画を公表し、雇用や電気料金への効果を打ち出しました。Starshipは第16回飛行用ブースターの燃焼試験を終え、フロリダ初打ち上げ用の機体もケネディ宇宙センターに到着しつつあります。マスク氏はテスラとの合併交渉をめぐる報道を「フェイクニュース」と否定しました。",
+  "date": "2026-12-14",
+  "issuedAt": "2026-12-14T11:16:59+09:00",
+  "overview": "週末のスペースXは、宇宙軍向けの移動目標追跡衛星をFalcon 9で打ち上げる予定を組み、社長らが子ども向け「トランプ口座」への株式贈与を始めました。マスク氏は元交際相手との親権問題が決着し、裁判所が子どもの情報公開を制限。ビル・ゲイツ氏との対外援助をめぐる応酬も続いています。",
   "items": [
     {
-      "id": "spacex-164b-compute-campuses",
+      "id": "ussf-321-sb-amti",
       "importance": 3,
       "category": "スペースX",
-      "title": "AI拠点4カ所に計1640億ドル、雇用7000人規模",
-      "summary": "スペースXは、テネシー州メンフィス、ミシシッピ州サウスヘイブン、アリゾナ州コチース郡、テキサス州スターベースの4カ所のスーパーコンピューター拠点に計1640億ドルを投じる見通しを示した。アリゾナでは常勤1000人などの雇用を見込み、送電網の増強に36億ドルを負担するとしている。",
-      "point": "地元の反発や議会の追及が続くなか、雇用や電気料金の引き下げ（最大40%と説明）を前面に出し、AI部門の巨額投資への理解を得ようとしている。",
-      "source": "Benzinga（Yahoo Finance掲載）",
-      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-spacex-unveils-164-190008864.html",
-      "publishedAt": "2026-12-12"
+      "title": "宇宙軍の移動目標追跡衛星、Falcon 9で打ち上げへ",
+      "summary": "スペースXは、空中を移動する目標を宇宙から追跡する米宇宙軍の衛星群（SB-AMTI計画、TH-4）を、カリフォルニア州バンデンバーグ基地からFalcon 9で打ち上げる予定を組みました。予定時刻は米太平洋時間13日夕方（日本時間14日午前）で、ブースターは洋上の無人船に着地する計画です。打ち上げ結果は本号作成時点で確認できていません。",
+      "point": "同社は宇宙軍からこの計画の打ち上げを18回まとめて受注しており、安全保障分野の収益基盤として重みを増しています。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "publishedAt": "2026-12-14"
     },
     {
-      "id": "starship-b23-static-fire-ksc-booster",
+      "id": "trump-accounts-shares",
       "importance": 2,
       "category": "スペースX",
-      "title": "Starship、第16回飛行の機体が燃焼試験 フロリダ機も到着へ",
-      "summary": "スペースXは12日、第16回飛行に使うSuper Heavy「Booster 23」が全時間の静的燃焼試験を終えたと発表した。同じ日、フロリダでの初打ち上げに使うブースターがはしけでケープカナベラル港を通過し、ケネディ宇宙センターへ向かった。フロリダ初打ち上げは2027年1月、39A射点からの予定。",
-      "point": "テキサス以外で初となるStarship打ち上げに向けた準備が進み、打ち上げ頻度を上げる体制づくりが具体化している。",
-      "source": "Space Coast Daily／スペースX",
-      "url": "https://spacecoastdaily.com/2026/12/spacex-starship-super-heavy-booster-passes-port-canaveral-on-way-to-kennedy-space-center/",
-      "publishedAt": "2026-12-12"
+      "title": "子ども向け「トランプ口座」にスペースX株の贈与始まる",
+      "summary": "ショットウェル社長夫妻が、所得水準の低い地域に住む2009〜2015年生まれの子どもを対象に、保有するスペースX株200万株超を寄付する取り組みで、10日から株式が口座に届き始めました。会社としても有効な口座1つにつき1株を約束していますが、入金はまだ確認されていません。マスク氏個人の拠出は、売却制限が解ける2027年6月以降になる見通しです。",
+      "point": "上場したばかりの同社株が子どもの資産形成の制度に組み込まれ、個人株主層の広がりにつながる可能性があります。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/13/spacex-shares-have-started-arriving-in-trump-accounts-here-s-when-to-expect-your-child-s/",
+      "publishedAt": "2026-12-13"
     },
     {
-      "id": "starlink-mexico-d2d-trial",
-      "importance": 2,
-      "category": "スペースX",
-      "title": "メキシコ、Starlinkの携帯直接通信の試験を14州で許可",
-      "summary": "メキシコの通信規制当局CRTは、Starlinkが衛星から携帯電話へ直接通信する方式を14州で試験することを認めた。期間は2年の実験扱いで、まず自社管理の端末で試し、現地通信会社と提携できれば各州最大1000台の一般利用者の端末でも無料で試験できる。",
-      "point": "米国の通信大手との対立が続くなか、海外で携帯向け衛星通信の足場を広げる動きとなる。",
-      "source": "TeleSemana",
-      "url": "https://www.telesemana.com/blog/2026/12/10/mexico-autorizo-a-starlink-a-probar-conexion-satelital-directa-a-celulares-en-14-estados/",
-      "publishedAt": "2026-12-10"
-    },
-    {
-      "id": "musk-fake-news-merger-premium",
-      "importance": 3,
-      "category": "イーロン・マスク",
-      "title": "マスク氏、合併上乗せ幅めぐる報道を「フェイクニュース」",
-      "summary": "マスク氏は11日、テスラとスペースXの合併交渉が決裂した背景について、マスク氏がテスラ株主に大きな上乗せ幅を求めたためだとするニューヨーク・ポストのコラムを紹介する投稿に「フェイクニュース」と返信した。どの点が誤りかは示していない。交渉は7日に打ち切りが公表されていた。",
-      "point": "決裂の理由は条件面とだけ説明されており、両社の株主にとって交渉の中身は依然として不透明なままだ。",
-      "source": "EVXL",
-      "url": "https://evxl.co/2026/12/12/musk-fake-news-ny-post-tesla-premium-spacex-merger",
-      "publishedAt": "2026-12-12"
-    },
-    {
-      "id": "musk-ai-debt-crisis",
+      "id": "starlink-reentries",
       "importance": 1,
-      "category": "イーロン・マスク",
-      "title": "マスク氏「AIの債務危機はすでに始まった」",
-      "summary": "マスク氏はXで、AIインフラをめぐる債務危機が来るのかという問いに「すでに始まっている」と答えた。英Nscaleが米ウェストバージニア州のデータセンター工事を資金調達の遅れで縮小したとの報道を受けたもので、投資適格の格付けや別の大きな収益源がない企業は厳しいとの見方を示した。",
+      "category": "スペースX",
+      "title": "Starlink衛星6基、16日までに大気圏へ再突入の予測",
+      "summary": "衛星追跡サイトの集計によると、運用を終えたStarlink衛星6基が16日までに大気圏に再突入する見込みです。軌道上のStarlink衛星は1万1171基、うち稼働中は1万1156基で、これまでの打ち上げ総数は1万3122基に達しています。",
       "point": "",
-      "source": "ブルーミングビット",
-      "url": "https://jp.bloomingbit.io/feed/news/126359",
-      "publishedAt": "2026-12-10"
+      "source": "KeepTrack",
+      "url": "https://keeptrack.space/x-report/spacex-brief-2026-12-13",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "id": "musk-custody-resolved",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "親権問題が決着、裁判所は子どもの情報公開を制限",
+      "summary": "マスク氏と元交際相手のアシュリー・セントクレア氏の間の2歳の息子をめぐる親権争いについて、セントクレア氏の弁護士が「解決した」と明らかにしました。条件は公表されていません。11日の審理では、裁判官が両親に対し、子どもの居場所や写真などをSNSを含めて公開しないよう命じたと報じられています。",
+      "point": "2025年から続いた争いに区切りがつき、今後は双方が子どもに関する情報発信を控えることになります。",
+      "source": "Yahoo Entertainment（Wealth of Geeks）、IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/elon-musk-ashley-st-clair-custody-dispute-resolved-1838273",
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "musk-gates-usaid",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏とゲイツ氏、対外援助削減めぐり応酬",
+      "summary": "マスク氏はXで、ゲイツ財団ならアフリカ向けの援助を20年以上まかなえるとして、ビル・ゲイツ氏を強い言葉で非難しました。ゲイツ氏は同じ日のCNBCのインタビューで「確執はない」と述べる一方、USAIDの縮小で多くの子どもが亡くなると指摘し、マスク氏と話す用意があると語りました。",
+      "point": "政府効率化の一環だった対外援助の削減をめぐり、評価の対立がなお続いていることを示しています。",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/conormurray/2026/12/11/elon-musk-calls-bill-gates-an-evil-liar-after-he-slammed-musks-usaid-cuts",
+      "publishedAt": "2026-12-11"
     }
   ]
 }
