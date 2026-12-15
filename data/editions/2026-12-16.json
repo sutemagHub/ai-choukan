@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-16",
+  "issuedAt": "2026-12-16T05:46:11+09:00",
+  "overview": "OpenAIが声でPCを操作する「Skydive」を、Googleが自ら動く「Geminiエージェント」を同じ週末に出し、個人向けAIエージェントの競争が一段と激しくなりました。規制面では米上院の先端AI審査法案や英当局のWhatsApp命令が出され、NVIDIAの中国向け出荷停止の報道も伝わっています。国内ではNECが200体規模のAI社員を統治する拠点を動かし始めました。",
+  "items": [
+    {
+      "id": "openai-skydive",
+      "importance": 3,
+      "category": "プロダクト",
+      "title": "OpenAI、声で画面を操作する「Skydive」をMac向けに公開",
+      "summary": "ChatGPTのデスクトップアプリに、画面を見ながらクリックや入力、アプリ間の移動をリアルタイムでこなす新モードが加わった。静止画の代わりに画面の映像を流し続けてモデルに渡す方式で、従来のコンピューター操作機能より10倍以上速いという。まずmacOSのProとBusiness Premiumの利用者向けで、Windows版は準備中。",
+      "point": "話しかけるだけでPC作業を任せる使い方が、待ち時間の少ない実用段階に入りつつある。送信や削除の前には確認を挟む設計で、安全面の扱いも注目点になる。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "google-gemini-agent",
+      "importance": 3,
+      "category": "プロダクト",
+      "title": "Google、自分から声をかける「Geminiエージェント」を無料公開",
+      "summary": "Geminiアプリに「Agent」タブが加わり、1本の会話を続けながらGmailやカレンダーを読み、裏で作業を進めて必要なときに自ら知らせてくる。サイトへのログインやGoogle Payでの購入もでき、重要な操作には確認を求める。米国、カナダ、豪州、韓国で無料提供を始め、他国へは2027年初めに広げる予定。",
+      "point": "OpenAIのSkydiveと同じ週に、個人の生活全般を代行するエージェントを無料で出してきた。日本での提供時期も気になるところ。",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "nvidia-china-chip-halt",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "NVIDIA、米規制に適合した中国向けAIチップの出荷を停止と報道",
+      "summary": "ロイターによると、NVIDIAは中国の顧客に対し、米国の輸出規制を満たす複数のAIチップの出荷を止めると伝えた。L20やRTX Pro 5000などが対象とされ、12月に予定していた新製品の少量出荷も取りやめた。理由や期間ははっきりしていない。",
+      "point": "性能を抑えた製品で中国市場を守る戦略の転換になりうる。不正流出をめぐる米議会の追及が強まる中での動きで、17日の商務長官の議会証言も焦点。",
+      "source": "CNBC（ロイター報道）",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "frontier-model-visibility-act",
+      "importance": 2,
+      "category": "政策",
+      "title": "米上院に超党派法案、商務省が先端AIを審査し一時停止命令も",
+      "summary": "共和党のバンクス議員と民主党のキム議員が「フロンティアモデル可視化法案」を提出した。売上5億ドル以上か学習費10億ドル超のクローズドモデル開発者を対象に、商務省が安全保障上のリスクを調べ、差し迫った脅威には裁判所の審査付きで一時的な停止命令を出せる。重大事案は72時間以内の報告を義務づけ、オープンモデルは対象外。",
+      "point": "モデル公開に政府が歯止めをかける仕組みが具体的な条文になった。対象をクローズドの大手に絞った点も議論を呼びそう。",
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/technology/6279364-banks-kim-ai-bill-commerce/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "cma-whatsapp-ai-agents",
+      "importance": 2,
+      "category": "政策",
+      "title": "英CMA、WhatsAppに他社AIエージェントの締め出し停止を命令",
+      "summary": "英国の競争当局は、調査が終わるまでの暫定措置として、他社のAIアシスタントが従来どおりWhatsAppを使えるようMetaに命じた。Metaは同日、多くの国で個人向けAIアシスタントの接続を切り始めており、InstinctやLuziaなどが影響を受けていた。Metaは介入の必要はないと反論している。",
+      "point": "EUに続き英国も、メッセージアプリをAIエージェントの流通経路として守る姿勢を示した。プラットフォームによる囲い込みへの規制の先例になる。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "nemesiis-artex-attacks",
+      "importance": 2,
+      "category": "安全性",
+      "title": "AI攻撃ツールで米政府サーバー80台超に侵入、IIS脆弱性を悪用",
+      "summary": "セキュリティ企業の分析によると、MicrosoftのWebサーバーIISの深刻な脆弱性「NemesIIS」を突く攻撃で、65の米政府機関の81台に不正なプログラムが仕込まれた。攻撃者は自律的に攻撃を進めるオープンソースのAIツール「ARTEX」かその派生版を使ったとみられる。8日の緊急修正の直後から悪用が始まり、ランサムウェアの被害も確認されている。",
+      "point": "脆弱性の公開から悪用までの時間を、AIによる自動化がさらに縮めている実例。修正の即時適用がいっそう重要になる。",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "nec-aioc",
+      "importance": 2,
+      "category": "国内",
+      "title": "NEC、約200体の「AI社員」を人が統治する運用拠点を稼働",
+      "summary": "NECは、社内で働く約200体のAIエージェントをまとめて管理する運用センター「AIOC」を12月から動かしている。全てのAI社員にIDを与えて業務ごとに権限を管理し、稼働状況や品質はAIが見張り、異常時の停止など重要な判断は人が担う。8月に17体で始めた部門が4か月で200体規模に増えた。",
+      "point": "AIエージェントを「社員」として大量に使う際の統治の形を、国内大手が具体的に示した例。",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164602.html",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "perplexity-35b",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "Perplexity、評価額350億ドルで資金調達　NVIDIAが大きく出資",
+      "summary": "AI検索のPerplexityのCEOが年末の事業報告で、NVIDIAが主要な出資者となった資金調達を評価額350億ドルで終えたと明らかにした。2025年秋の200億ドルから大きく上がった。調達額や出資比率は公表していない。",
+      "point": "検索から企業向けエージェントへ軸足を移す中、半導体大手との結びつきを強めた。",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "cloudflare-86b-cpu-deal",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "Cloudflare、AI企業と86億ドル超の7年契約　CPUを専用提供",
+      "summary": "Cloudflareは社名非公表の米AI企業と、7年間で86億ドルを超える計算基盤の契約を結んだ。大半はCPUの専用設備で、AIエージェントによる通信の急増を見込んでGPUではなくCPUを選んだという。初めての単独顧客向け専用契約で、株価は上昇した。",
+      "point": "",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "claude-home-widgets",
+      "importance": 1,
+      "category": "プロダクト",
+      "title": "Claude、話すだけでスマホのホーム画面ウィジェットを作れる機能",
+      "summary": "Anthropicは、作りたいウィジェットを説明するとClaudeがホーム画面用のウィジェットを組み立てる機能を公開した。iPhone、iPad、Androidでベータ版として使える。",
+      "point": "",
+      "source": "DIGITIMES",
+      "url": "https://digitimes.com/news/a20261215VL212/claude-anthropic-android-apps-asia.html",
+      "publishedAt": "2026-12-15"
+    }
+  ]
+}
