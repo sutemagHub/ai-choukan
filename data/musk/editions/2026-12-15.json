@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-15",
+  "issuedAt": "2026-12-15T11:16:58+09:00",
+  "overview": "スペースXは20日のStarship第16回飛行で機体と上段の両方回収に初挑戦すると発表し、フロリダ用ブースターも到着した。一方、AI部門には新たな著作権訴訟が起こされた。マスク氏をめぐってはテキサス州の新しい民主党幹部が企業優遇の見直しを示唆している。",
+  "items": [
+    {
+      "id": "starship-flight16-dec20",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "Starship第16回飛行、20日に 機体と上段の両方回収に初挑戦",
+      "summary": "スペースXはStarshipの第16回飛行を米中部時間20日午後3時からの75分間で予定していると発表した（規制当局の承認待ち）。Starlink V3衛星24基を載せ、ブースターと上段宇宙船の両方を発射場の塔で捕まえる計画。21・22日が予備日で、見送りなら1月4日以降に再設定する。",
+      "point": "両方の回収に成功すれば、軌道級ロケット全体を初めて丸ごと回収することになり、完全再使用に向けた大きな節目になる。",
+      "source": "SpaceX公式発表（Drive Tesla Canada報道）",
+      "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "ussf-321-launch",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "宇宙軍の移動目標追跡衛星、Falcon 9で打ち上げ成功",
+      "summary": "Falcon 9が米西部時間13日夕、バンデンバーグ基地から宇宙軍の「USSF-321」を打ち上げた。空中の移動目標を宇宙から追跡する衛星網の4回目の打ち上げで、ブースターB1103は8回目の飛行を終えて海上の着地船に着陸した。",
+      "point": "宇宙軍はこの衛星網向けにFalcon 9の打ち上げを2027年まで多数発注しており、国防分野でのスペースXの存在感を示す。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "booster24-arrives-ksc",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "フロリダ初のStarship用ブースター、ケネディ宇宙センターに到着",
+      "summary": "スペースXは13日、Super Heavyブースター「24号機」がNASAケネディ宇宙センターに到着したと明らかにした。今後エンジンを取り付け、39A発射台で燃焼試験などを行う。上段の宇宙船はテキサスで試験中で、別に運ばれる。",
+      "point": "テキサス以外からのStarship打ち上げが現実味を帯びてきた。マスク氏は初のフロリダ打ち上げを1月としているが、会社は日付を示していない。",
+      "source": "TeslaNorth（SpaceXのX投稿）",
+      "url": "https://teslanorth.com/2026/12/13/spacex-super-heavy-arrives-kennedy-space-center/",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "id": "skyhorse-sues-ai-unit",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "出版社Skyhorse、Grokの学習めぐりスペースXのAI部門を提訴",
+      "summary": "米出版社Skyhorse Publishingは11日、海賊版の電子書籍や書籍のスキャンをGrokの学習に使ったとして、旧xAIのスペースXのAI部門をサンフランシスコの連邦地裁に訴えた。損害賠償や差し止めを求め、陪審裁判を請求している。会社側はまだ応じていない。",
+      "point": "先週のニューヨーク・タイムズに続く著作権訴訟で、AI部門の学習データをめぐる法的リスクが積み上がっている。",
+      "source": "OpenClassActions",
+      "url": "https://openclassactions.com/news/ai/skyhorse-publishing-xai-grok-copyright-lawsuit.php",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "id": "spcx-up-ackman",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "スペースX株が5日続伸、アックマン氏「最も差別化された企業」",
+      "summary": "14日の米市場でスペースX株は約1.5%上がり、146ドル台で推移した。著名投資家ビル・アックマン氏がポッドキャストで、スペースX・OpenAI・Anthropicの中でスペースXが最も差別化されていると述べたことが材料視された。",
+      "point": "",
+      "source": "MarketBeat／Benzinga",
+      "url": "https://www.marketbeat.com/instant-alerts/price-spacex-nasdaq-spcx-stock-price-up-15-whats-next-2026-12-14/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "texas-incentives-review",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "テキサス州の民主党新幹部、マスク氏企業への優遇見直しを示唆",
+      "summary": "ロイターによると、マスク氏の企業は過去10年でテキサス州から約19億ドルの税優遇や補助を受けてきた。来年就任する民主党の州幹部らは、審査中のテスラ太陽光工場向け優遇や、スターベース周辺の海岸閉鎖などを検証する考えを示している。マスク氏と各社はコメントしていない。",
+      "point": "州政府の顔ぶれが変わり、マスク氏の事業拠点であるテキサスでの規制や優遇の前提が変わる可能性がある。",
+      "source": "ロイター（Yahoo Finance掲載）",
+      "url": "https://finance.yahoo.com/news/texas-gave-musks-companies-1-133848144.html",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "cybercab-miami-crash",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マイアミでCybercabが事故、マスク氏は報道を「フェイクニュース」",
+      "summary": "テスラの無人タクシーCybercabが13日朝、マイアミ中心部でピックアップトラックと衝突した。けが人はなく、警察は相手の不適切な左折が原因としてトラックの運転手に違反切符を出した。マスク氏はXで、この事故をめぐる報道を「さらなるフェイクニュース」と批判した。",
+      "point": "マイアミはテキサス州外で初めてCybercabの営業運行が始まった都市で、安全性への注目が高い。",
+      "source": "International Business Times",
+      "url": "https://ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463",
+      "publishedAt": "2026-12-14"
+    }
+  ]
+}

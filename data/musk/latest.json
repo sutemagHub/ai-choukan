@@ -1,62 +1,84 @@
 {
-  "date": "2026-12-14",
-  "issuedAt": "2026-12-14T11:16:59+09:00",
-  "overview": "週末のスペースXは、宇宙軍向けの移動目標追跡衛星をFalcon 9で打ち上げる予定を組み、社長らが子ども向け「トランプ口座」への株式贈与を始めました。マスク氏は元交際相手との親権問題が決着し、裁判所が子どもの情報公開を制限。ビル・ゲイツ氏との対外援助をめぐる応酬も続いています。",
+  "date": "2026-12-15",
+  "issuedAt": "2026-12-15T11:16:58+09:00",
+  "overview": "スペースXは20日のStarship第16回飛行で機体と上段の両方回収に初挑戦すると発表し、フロリダ用ブースターも到着した。一方、AI部門には新たな著作権訴訟が起こされた。マスク氏をめぐってはテキサス州の新しい民主党幹部が企業優遇の見直しを示唆している。",
   "items": [
     {
-      "id": "ussf-321-sb-amti",
+      "id": "starship-flight16-dec20",
       "importance": 3,
       "category": "スペースX",
-      "title": "宇宙軍の移動目標追跡衛星、Falcon 9で打ち上げへ",
-      "summary": "スペースXは、空中を移動する目標を宇宙から追跡する米宇宙軍の衛星群（SB-AMTI計画、TH-4）を、カリフォルニア州バンデンバーグ基地からFalcon 9で打ち上げる予定を組みました。予定時刻は米太平洋時間13日夕方（日本時間14日午前）で、ブースターは洋上の無人船に着地する計画です。打ち上げ結果は本号作成時点で確認できていません。",
-      "point": "同社は宇宙軍からこの計画の打ち上げを18回まとめて受注しており、安全保障分野の収益基盤として重みを増しています。",
+      "title": "Starship第16回飛行、20日に 機体と上段の両方回収に初挑戦",
+      "summary": "スペースXはStarshipの第16回飛行を米中部時間20日午後3時からの75分間で予定していると発表した（規制当局の承認待ち）。Starlink V3衛星24基を載せ、ブースターと上段宇宙船の両方を発射場の塔で捕まえる計画。21・22日が予備日で、見送りなら1月4日以降に再設定する。",
+      "point": "両方の回収に成功すれば、軌道級ロケット全体を初めて丸ごと回収することになり、完全再使用に向けた大きな節目になる。",
+      "source": "SpaceX公式発表（Drive Tesla Canada報道）",
+      "url": "https://driveteslacanada.ca/news/spacex-starship-flight-16-december-20-launch/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "ussf-321-launch",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "宇宙軍の移動目標追跡衛星、Falcon 9で打ち上げ成功",
+      "summary": "Falcon 9が米西部時間13日夕、バンデンバーグ基地から宇宙軍の「USSF-321」を打ち上げた。空中の移動目標を宇宙から追跡する衛星網の4回目の打ち上げで、ブースターB1103は8回目の飛行を終えて海上の着地船に着陸した。",
+      "point": "宇宙軍はこの衛星網向けにFalcon 9の打ち上げを2027年まで多数発注しており、国防分野でのスペースXの存在感を示す。",
       "source": "Spaceflight Now",
       "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
       "publishedAt": "2026-12-14"
     },
     {
-      "id": "trump-accounts-shares",
+      "id": "booster24-arrives-ksc",
       "importance": 2,
       "category": "スペースX",
-      "title": "子ども向け「トランプ口座」にスペースX株の贈与始まる",
-      "summary": "ショットウェル社長夫妻が、所得水準の低い地域に住む2009〜2015年生まれの子どもを対象に、保有するスペースX株200万株超を寄付する取り組みで、10日から株式が口座に届き始めました。会社としても有効な口座1つにつき1株を約束していますが、入金はまだ確認されていません。マスク氏個人の拠出は、売却制限が解ける2027年6月以降になる見通しです。",
-      "point": "上場したばかりの同社株が子どもの資産形成の制度に組み込まれ、個人株主層の広がりにつながる可能性があります。",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/13/spacex-shares-have-started-arriving-in-trump-accounts-here-s-when-to-expect-your-child-s/",
+      "title": "フロリダ初のStarship用ブースター、ケネディ宇宙センターに到着",
+      "summary": "スペースXは13日、Super Heavyブースター「24号機」がNASAケネディ宇宙センターに到着したと明らかにした。今後エンジンを取り付け、39A発射台で燃焼試験などを行う。上段の宇宙船はテキサスで試験中で、別に運ばれる。",
+      "point": "テキサス以外からのStarship打ち上げが現実味を帯びてきた。マスク氏は初のフロリダ打ち上げを1月としているが、会社は日付を示していない。",
+      "source": "TeslaNorth（SpaceXのX投稿）",
+      "url": "https://teslanorth.com/2026/12/13/spacex-super-heavy-arrives-kennedy-space-center/",
       "publishedAt": "2026-12-13"
     },
     {
-      "id": "starlink-reentries",
+      "id": "skyhorse-sues-ai-unit",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "出版社Skyhorse、Grokの学習めぐりスペースXのAI部門を提訴",
+      "summary": "米出版社Skyhorse Publishingは11日、海賊版の電子書籍や書籍のスキャンをGrokの学習に使ったとして、旧xAIのスペースXのAI部門をサンフランシスコの連邦地裁に訴えた。損害賠償や差し止めを求め、陪審裁判を請求している。会社側はまだ応じていない。",
+      "point": "先週のニューヨーク・タイムズに続く著作権訴訟で、AI部門の学習データをめぐる法的リスクが積み上がっている。",
+      "source": "OpenClassActions",
+      "url": "https://openclassactions.com/news/ai/skyhorse-publishing-xai-grok-copyright-lawsuit.php",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "id": "spcx-up-ackman",
       "importance": 1,
       "category": "スペースX",
-      "title": "Starlink衛星6基、16日までに大気圏へ再突入の予測",
-      "summary": "衛星追跡サイトの集計によると、運用を終えたStarlink衛星6基が16日までに大気圏に再突入する見込みです。軌道上のStarlink衛星は1万1171基、うち稼働中は1万1156基で、これまでの打ち上げ総数は1万3122基に達しています。",
+      "title": "スペースX株が5日続伸、アックマン氏「最も差別化された企業」",
+      "summary": "14日の米市場でスペースX株は約1.5%上がり、146ドル台で推移した。著名投資家ビル・アックマン氏がポッドキャストで、スペースX・OpenAI・Anthropicの中でスペースXが最も差別化されていると述べたことが材料視された。",
       "point": "",
-      "source": "KeepTrack",
-      "url": "https://keeptrack.space/x-report/spacex-brief-2026-12-13",
-      "publishedAt": "2026-12-13"
+      "source": "MarketBeat／Benzinga",
+      "url": "https://www.marketbeat.com/instant-alerts/price-spacex-nasdaq-spcx-stock-price-up-15-whats-next-2026-12-14/",
+      "publishedAt": "2026-12-14"
     },
     {
-      "id": "musk-custody-resolved",
+      "id": "texas-incentives-review",
       "importance": 3,
       "category": "イーロン・マスク",
-      "title": "親権問題が決着、裁判所は子どもの情報公開を制限",
-      "summary": "マスク氏と元交際相手のアシュリー・セントクレア氏の間の2歳の息子をめぐる親権争いについて、セントクレア氏の弁護士が「解決した」と明らかにしました。条件は公表されていません。11日の審理では、裁判官が両親に対し、子どもの居場所や写真などをSNSを含めて公開しないよう命じたと報じられています。",
-      "point": "2025年から続いた争いに区切りがつき、今後は双方が子どもに関する情報発信を控えることになります。",
-      "source": "Yahoo Entertainment（Wealth of Geeks）、IBTimes UK",
-      "url": "https://www.ibtimes.co.uk/elon-musk-ashley-st-clair-custody-dispute-resolved-1838273",
-      "publishedAt": "2026-12-12"
+      "title": "テキサス州の民主党新幹部、マスク氏企業への優遇見直しを示唆",
+      "summary": "ロイターによると、マスク氏の企業は過去10年でテキサス州から約19億ドルの税優遇や補助を受けてきた。来年就任する民主党の州幹部らは、審査中のテスラ太陽光工場向け優遇や、スターベース周辺の海岸閉鎖などを検証する考えを示している。マスク氏と各社はコメントしていない。",
+      "point": "州政府の顔ぶれが変わり、マスク氏の事業拠点であるテキサスでの規制や優遇の前提が変わる可能性がある。",
+      "source": "ロイター（Yahoo Finance掲載）",
+      "url": "https://finance.yahoo.com/news/texas-gave-musks-companies-1-133848144.html",
+      "publishedAt": "2026-12-14"
     },
     {
-      "id": "musk-gates-usaid",
+      "id": "cybercab-miami-crash",
       "importance": 2,
       "category": "イーロン・マスク",
-      "title": "マスク氏とゲイツ氏、対外援助削減めぐり応酬",
-      "summary": "マスク氏はXで、ゲイツ財団ならアフリカ向けの援助を20年以上まかなえるとして、ビル・ゲイツ氏を強い言葉で非難しました。ゲイツ氏は同じ日のCNBCのインタビューで「確執はない」と述べる一方、USAIDの縮小で多くの子どもが亡くなると指摘し、マスク氏と話す用意があると語りました。",
-      "point": "政府効率化の一環だった対外援助の削減をめぐり、評価の対立がなお続いていることを示しています。",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/conormurray/2026/12/11/elon-musk-calls-bill-gates-an-evil-liar-after-he-slammed-musks-usaid-cuts",
-      "publishedAt": "2026-12-11"
+      "title": "マイアミでCybercabが事故、マスク氏は報道を「フェイクニュース」",
+      "summary": "テスラの無人タクシーCybercabが13日朝、マイアミ中心部でピックアップトラックと衝突した。けが人はなく、警察は相手の不適切な左折が原因としてトラックの運転手に違反切符を出した。マスク氏はXで、この事故をめぐる報道を「さらなるフェイクニュース」と批判した。",
+      "point": "マイアミはテキサス州外で初めてCybercabの営業運行が始まった都市で、安全性への注目が高い。",
+      "source": "International Business Times",
+      "url": "https://ibtimes.com.au/musk-defends-tesla-robotaxi-after-miami-crash-1880463",
+      "publishedAt": "2026-12-14"
     }
   ]
 }
