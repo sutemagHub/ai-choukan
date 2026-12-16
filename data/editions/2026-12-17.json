@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-17",
+  "issuedAt": "2026-12-17T05:46:37+09:00",
+  "overview": "米国の4州がOpenAIやAnthropicなど大手AI企業を相手取り、高リスクなモデルの開発・公開に第三者の安全確認を求める訴えを起こしました。一方、G20ではトランプ大統領が国際的なAI規制の枠組みを拒み、規制の進め方をめぐる溝が鮮明になっています。AnthropicやOpenAIの経済・利用調査、AIを使ったとされるサイバー攻撃の公表も続きました。",
+  "items": [
+    {
+      "id": "states-sue-ai-labs",
+      "importance": 3,
+      "category": "政策",
+      "title": "米4州がAI大手9社を提訴　高リスクモデルに第三者審査を要求",
+      "summary": "ケンタッキー、ニューハンプシャー、ニューメキシコ、ロードアイランドの4州の司法長官が、OpenAI、Anthropic、Google、Meta、SpaceXと中国のAlibaba、DeepSeekなどを連邦裁判所に訴えた。賠償金ではなく、高リスクな先端モデルの開発・公開を第三者の監視役が承認するまで止める差し止めを求めている。",
+      "point": "規制を待たずに州が裁判所を使って安全確認を迫る初の大型訴訟で、認められれば最先端モデルの公開手順そのものが変わりうる。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "trump-g20-rejects-global-ai-rules",
+      "importance": 3,
+      "category": "政策",
+      "title": "トランプ氏、G20で国際AI規制を拒否　米中での協議には含み",
+      "summary": "マイアミ近郊で開かれたG20首脳会議で、トランプ大統領は超知能を縛る国際的な規制の枠組みを全面的に拒むと表明した。一方で、歯止めが必要かどうかは習近平国家主席と話し合う用意があるとし、米中が主導すべきだとの考えを示した。欧州や中国は国際的な安全策を求めている。",
+      "point": "多国間でのAIルール作りに米国が加わらない姿勢がはっきりし、欧州などが米中抜きで規則を固める流れが強まりそうだ。",
+      "source": "The Korea Times（ロイター）",
+      "url": "https://www.koreatimes.co.kr/world/20261216/trump-xi-and-europeans-differ-over-global-ai-rules",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "anthropic-economic-index-dec",
+      "importance": 2,
+      "category": "研究",
+      "title": "AIは米国の生産性を年0.3〜1ポイント押し上げ　Anthropic調査",
+      "summary": "Anthropicが経済指数レポート「Undercurrents」を公開した。金利や貿易などの影響を除いた推計で、AIは2025年以降、米国の労働生産性の伸びを年0.3〜1ポイント高めたとする。AIの影響を受けやすい職種でも、賃金や失業率に全体として目立った変化は見られなかった。",
+      "point": "AIの効果が生産性には表れ始めた一方、働く人の賃金にはまだ届いていないことを、利用データから示した。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "allstate-ai-cyberattack",
+      "importance": 2,
+      "category": "安全性",
+      "title": "米保険大手オールステート、長期障害は「AIによるサイバー攻撃」",
+      "summary": "米保険大手オールステートが米証券取引委員会への届け出で、11月18日以降に続いたシステム障害は、AIを使ったサイバー攻撃とみられる不審な活動が原因だったと明らかにした。顧客対応や新規契約に支障が出ており、一部のシステムは今も止まっている。情報流出の有無はまだ公表していない。",
+      "point": "大企業が公式の開示書類でAI主導の攻撃を原因に挙げた例として、企業のサイバー対策や開示の考え方に影響しそうだ。",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "meta-project-vellum",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "Meta、最大2000万冊の書籍を買って裁断・スキャンする計画",
+      "summary": "公開された裁判資料から、MetaがAI「Muse」の学習用に最大2000万冊の紙の本を購入し、スキャンする「Project Vellum」を検討していたことが分かった。世界のスキャナー在庫を一時押さえたとも報じられた。Metaは無許諾でのスキャンを認めたうえで、フェアユースだと主張している。",
+      "point": "学習データの集め方をめぐる著作権訴訟で、大量の実物書籍の扱いが新たな争点になる。",
+      "source": "The Next Web（Politico報道）",
+      "url": "https://thenextweb.com/news/meta-project-vellum-book-scanning-politico",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "openai-enterprise-ai-gap",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "OpenAI調査、AI活用の企業間格差が半年で4.9倍から8.1倍に",
+      "summary": "OpenAIが企業のAI利用に関する調査を公表した。一般的な企業でも利用量は1年で2倍以上に増えた一方、上位1割の先進企業との差は5月の4.9倍から11月には8.1倍に広がったという。",
+      "point": "導入するかどうかより、使いこなせるかどうかで企業の差が開き始めていることを数字で示した。",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2165171.html",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "genai-award-2026-onestruction",
+      "importance": 2,
+      "category": "国内",
+      "title": "「生成AI大賞2026」、鳥取のONESTRUCTIONがグランプリ",
+      "summary": "Generative AI Japanと日経ビジネスが、生成AIの優れた活用事例を表彰する「生成AI大賞2026」を東京都内で開き、建設分野のスタートアップONESTRUCTION（鳥取市）がグランプリに選ばれた。最終審査には高校や銀行、大手企業グループなど8組が残っていた。",
+      "point": "地方のスタートアップが頂点に立ち、生成AIの実務活用が大企業以外にも広がっていることを示した。",
+      "source": "日経ビジネス電子版",
+      "url": "https://business.nikkei.com/atcl/gen/19/00700/121600006/",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "eff-block-ai-summaries",
+      "importance": 1,
+      "category": "プロダクト",
+      "title": "EFF、検索結果のAI要約を隠すブラウザー拡張を公開",
+      "summary": "米電子フロンティア財団（EFF）が、GoogleやBingの検索結果に出るAIの要約を表示させないブラウザー拡張機能を公開した。AI要約を使いたくない利用者が、従来のリンク中心の検索結果に戻せる。",
+      "point": "",
+      "source": "INTERNET Watch",
+      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2165175.html",
+      "publishedAt": "2026-12-16"
+    }
+  ]
+}
