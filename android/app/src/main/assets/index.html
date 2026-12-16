@@ -369,6 +369,13 @@ body {
 }
 .listen-btn[aria-pressed="true"] { background: var(--dawn); color: #fff; }
 .listen-note { font-size: var(--fs-xs); color: var(--muted); }
+.rate { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-xs); color: var(--ink-soft); font-weight: 700; }
+.rate select {
+  min-height: 36px; padding: 4px 8px;
+  border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface); color: var(--ink);
+  font: inherit; font-family: var(--font-mono); font-size: var(--fs-s);
+}
 .say-btn {
   display: inline-flex; align-items: center; gap: 4px;
   min-height: 36px; padding: 6px 12px;
@@ -460,6 +467,15 @@ body {
 
     <div class="listen" id="listen" hidden>
       <button type="button" class="listen-btn" id="listen-btn" data-action="listen" aria-pressed="false"></button>
+      <label class="rate">速度
+        <select id="rate">
+          <option value="1">1.0×</option>
+          <option value="1.25">1.25×</option>
+          <option value="1.5">1.5×</option>
+          <option value="1.75">1.75×</option>
+          <option value="2">2.0×</option>
+        </select>
+      </label>
       <span class="listen-note" id="listen-note" role="status"></span>
     </div>
 
@@ -550,7 +566,7 @@ body {
     issuesWrap: byId('issues-wrap'), issues: byId('issues'), notice: byId('notice'),
     lead: byId('lead'), leadLabel: byId('lead-label'), overview: byId('overview'),
     filters: byId('filters'), stories: byId('stories'), next: byId('next'), made: byId('made'),
-    listen: byId('listen'), listenBtn: byId('listen-btn'), listenNote: byId('listen-note')
+    listen: byId('listen'), listenBtn: byId('listen-btn'), listenNote: byId('listen-note'), rate: byId('rate')
   };
 
   function newFeedState() {
@@ -778,6 +794,13 @@ body {
     var supported = nativeOk || !!(synth && window.SpeechSynthesisUtterance);
     var cur = null; // { scope: 'all' | itemId, feed, date, chunks: [{text, item}], index }
     var gen = 0;
+    var RATE_KEY = 'ai-choukan:rate:v1';
+    var RATES = [1, 1.25, 1.5, 1.75, 2];
+    var rate = 1.5;
+    try {
+      var saved = Number(localStorage.getItem(RATE_KEY));
+      if (RATES.indexOf(saved) >= 0) rate = saved;
+    } catch (e) {}
     function jaVoice() {
       if (!synth) return null;
       var vs = synth.getVoices() || [];
@@ -785,7 +808,7 @@ body {
     }
     function onStart(i) {
       if (!cur) return;
-      cur.index = i;
+      cur.index = nativeOk ? (cur.offset || 0) + i : i;
       paint();
     }
     function onEnd() { cur = null; paint(); }
@@ -793,8 +816,8 @@ body {
       if (type === 'start') onStart(Number(i));
       else if (type === 'end' || type === 'error') onEnd();
     };
-    function speakWeb(chunks, myGen) {
-      var i = 0;
+    function speakWeb(chunks, myGen, from) {
+      var i = from || 0;
       function next() {
         if (myGen !== gen) return;
         if (i >= chunks.length) { onEnd(); return; }
@@ -802,7 +825,7 @@ body {
         u.lang = 'ja-JP';
         var v = jaVoice();
         if (v) u.voice = v;
-        u.rate = 1.05;
+        u.rate = rate;
         var idx = i;
         u.onstart = function () { if (myGen === gen) onStart(idx); };
         u.onend = function () { if (myGen === gen) { i++; next(); } };
@@ -818,22 +841,36 @@ body {
       try { if (nativeOk) Native.stopSpeaking(); else if (synth) synth.cancel(); } catch (e) {}
       if (was) paint();
     }
-    function start(scope, feedKey, date, chunks) {
+    function start(scope, feedKey, date, chunks, from) {
       stop();
-      if (!chunks.length) return;
-      cur = { scope: scope, feed: feedKey, date: date, chunks: chunks, index: 0 };
+      from = from || 0;
+      if (from >= chunks.length) return;
+      cur = { scope: scope, feed: feedKey, date: date, chunks: chunks, index: from, offset: from };
       var myGen = gen;
       if (nativeOk) {
-        try { Native.speak(JSON.stringify(chunks.map(function (c) { return c.text; }))); } catch (e) { cur = null; }
+        var texts = JSON.stringify(chunks.slice(from).map(function (c) { return c.text; }));
+        try {
+          if (typeof Native.speakAt === 'function') Native.speakAt(texts, rate);
+          else Native.speak(texts);
+        } catch (e) { cur = null; }
       } else {
-        speakWeb(chunks, myGen);
+        speakWeb(chunks, myGen, from);
       }
       paint();
+    }
+    /* Change speed; if something is being read, continue from the current piece at the new speed. */
+    function setRate(r) {
+      if (RATES.indexOf(r) < 0) return;
+      rate = r;
+      try { localStorage.setItem(RATE_KEY, String(r)); } catch (e) {}
+      if (cur) start(cur.scope, cur.feed, cur.date, cur.chunks, cur.index);
     }
     return {
       supported: supported,
       start: start,
       stop: stop,
+      setRate: setRate,
+      rate: function () { return rate; },
       state: function () { return cur; }
     };
   })();
@@ -894,6 +931,7 @@ body {
     els.listen.hidden = !tts.supported || !ed || !ed.items.length;
     var allOn = here && cur.scope === 'all';
     els.listenBtn.setAttribute('aria-pressed', String(allOn));
+    if (els.rate.value !== String(tts.rate())) els.rate.value = String(tts.rate());
     els.listenBtn.innerHTML = allOn
       ? '<span aria-hidden="true">■</span>読み上げを止める'
       : '<span aria-hidden="true">▶</span>この号を読み上げる';
@@ -1223,6 +1261,7 @@ body {
   });
   window.__refresh = function () { if (source) source.refresh(); };
   window.addEventListener('pagehide', function () { tts.stop(); });
+  els.rate.addEventListener('change', function () { tts.setRate(Number(els.rate.value)); });
 
   /* ---------- start ---------- */
   try { if (window.Native && Native.theme) document.documentElement.setAttribute('data-theme', Native.theme()); } catch (e) {}

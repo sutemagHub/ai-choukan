@@ -32,6 +32,7 @@ public class MainActivity extends Activity {
     private boolean ttsReady = false;
     private String[] pendingSpeech = null;
     private int speechTotal = 0;
+    private volatile float speechRate = 1.5f;
 
     @SuppressLint("SetJavaScriptEnabled")
     @Override
@@ -150,6 +151,7 @@ public class MainActivity extends Activity {
         }
         if (!ttsReady) { pendingSpeech = chunks; return; }
         tts.stop();
+        tts.setSpeechRate(speechRate);
         speechTotal = chunks.length;
         for (int i = 0; i < chunks.length; i++) {
             tts.speak(chunks[i], i == 0 ? TextToSpeech.QUEUE_FLUSH : TextToSpeech.QUEUE_ADD, null, "u" + i);
@@ -227,6 +229,12 @@ public class MainActivity extends Activity {
             }
             final String[] c = chunks;
             runOnUiThread(() -> speakNow(c));
+        }
+
+        @JavascriptInterface
+        public void speakAt(final String json, final float rate) {
+            speechRate = Math.max(0.5f, Math.min(3f, rate));
+            speak(json);
         }
 
         @JavascriptInterface
