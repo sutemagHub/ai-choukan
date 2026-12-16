@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "issuedAt": "2026-12-16T11:17:43+09:00",
+  "overview": "米連邦航空局（FAA）がStarship第16回飛行の許可を出し、20日（日本時間21日早朝）に機体と上段の両方回収へ挑む準備が整いました。Starlinkはシリアで全国免許を得る一方、米携帯大手は「Starlink Mobile」を警戒して販促を絞り始めています。マスク氏関連では、テスラの運転支援システムがEU全域での承認に前進し、同氏は英国での承認も近いとの見方を示しました。",
+  "items": [
+    {
+      "id": "faa-starship-flight16-license",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "FAA、Starship第16回飛行を許可 両段の回収へ",
+      "summary": "FAAはStarship第16回飛行の打ち上げと、ブースター・上段の両方を発射塔で回収するための再突入を認める許可を出した。打ち上げは米中部時間20日午後3時（日本時間21日午前6時）からの75分間で、予備日は21・22日。上段は次世代のStarlink V3衛星24基を搭載する。許可の公表を受け、スペースX株は15日に1.6%上昇した。",
+      "point": "両段とも回収できれば、軌道級ロケットの完全再使用へ大きく前進する。前回は燃料不足で海上に着水したブースターの回収が焦点。",
+      "source": "StockTwits（Yahoo Finance掲載）／Drive Tesla",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "syria-starlink-license",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "シリア、Starlinkに全国でのサービス免許",
+      "summary": "シリアの通信規制当局は15日、スペースXに対し陸上・領海・領空を対象とするStarlinkの全国免許を与えた。本人確認の徹底や救援機関への提供、アラビア語での料金公表などが条件。商用開始の日程は未定で、AFPによると2027年初めに企業・機関向けから始まる見通し。",
+      "point": "昨年まで端末の使用を禁じていた国での解禁で、中東でのStarlink網の拡大を示す。",
+      "source": "SANA（シリア国営通信）／Al Arabiya（AFP）",
+      "url": "https://sana.sy/en/syria/2368649/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "carriers-cut-promos-starlink-mobile",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "米携帯大手、Starlink Mobileを警戒し端末値引きを縮小",
+      "summary": "ブルームバーグによると、ベライゾン、AT&T、TモバイルはスペースXの携帯事業「Starlink Mobile」との値下げ競争を懸念し、新型iPhoneなどの端末販促を絞り始めている。本格的なサービス開始はまだ数年先とされるが、調査ではStarlinkの通信契約者の半数が携帯とのセット契約を検討すると答えた。",
+      "point": "サービス開始前から既存の携帯大手の経営判断に影響が出始めている。",
+      "source": "Digital Trends（Bloomberg報道を引用）",
+      "url": "https://www.digitaltrends.com/phones/free-iphone-18-deals-starlink-mobile/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "grok-bot-app-builder",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "Grok、チャットでWebアプリを作成・公開可能に",
+      "summary": "マスク氏は15日、Xで「Grok @Bot」を使ったアプリ作成機能を宣伝した。会話からWebアプリを作り、データベースやログイン機能付きでホスティング・公開まで行える。公開はユーザーが操作するまで行われない。",
+      "point": "",
+      "source": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/musk-promotes-grok-bot-app-building-spacex-shares-2026-12-15",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "tesla-fsd-eu-approval-uk",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "テスラの運転支援、EU全域承認へ マスク氏「英国も近く」",
+      "summary": "EU加盟国は15日、テスラの監視付き運転支援システムを域内全体で使えるようにすることを支持した。欧州委員会の承認公表後に配信が始まる。英国はEUの型式認証から外れているため別途承認が必要だが、マスク氏はXで英国の顧客に対し、来年2〜3月ごろまでには「おそらく」承認されるとの見方を示した。",
+      "point": "マスク氏が会社の将来の柱と位置づける自動運転技術が、欧州の大市場で使えるようになる節目となる。",
+      "source": "ロイター／StockTwits",
+      "url": "https://finance.yahoo.com/technology/articles/eu-countries-approve-tesla-assisted-104022482.html",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "musk-owning-will-be-a-choice",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「車の所有は選択肢になる」 Cybercabの安さ強調",
+      "summary": "マスク氏は15日、Xで「所有は選択肢になる」と投稿し、Cybercabやロボタクシーを呼ぶ方が便利で大幅に安くなるとの考えを示した。オースティンの利用者が、Uberの繁忙時料金42ドルの区間をCybercabで13ドルだったとする投稿も再共有した。",
+      "point": "車を売る事業から移動サービスへ軸足を移す考えを、改めて前面に出した発言といえる。",
+      "source": "Teslarati",
+      "url": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
+      "publishedAt": "2026-12-15"
+    }
+  ]
+}
