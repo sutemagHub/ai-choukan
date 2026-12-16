@@ -7,6 +7,10 @@
   - `data/latest.json` … 最新の号
   - `data/editions/YYYY-MM-DD.json` … 各日の号
   - `data/index.json` … 号の一覧（新しい順）
+- `data/musk/` … マスク・スペースXのニュース（毎日11:30）
+- `data/sns/` … 世界のSNSで話題のトピック10選（毎日11:30）。各トピックに `rank`・`countries`・`services` が付きます
+
+アプリとページでは、号全体や1本ずつを音声で読み上げられます（アプリはスマホの読み上げエンジン、ブラウザはWeb Speechを使用）。
 
 ## インストール
 

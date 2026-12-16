@@ -10,6 +10,8 @@ import android.content.res.Configuration;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.speech.tts.TextToSpeech;
+import android.speech.tts.UtteranceProgressListener;
 import android.view.View;
 import android.view.Window;
 import android.webkit.JavascriptInterface;
@@ -18,11 +20,18 @@ import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 
+import org.json.JSONArray;
 import org.json.JSONObject;
+
+import java.util.Locale;
 
 public class MainActivity extends Activity {
     private WebView web;
     private boolean pageReady = false;
+    private TextToSpeech tts;
+    private boolean ttsReady = false;
+    private String[] pendingSpeech = null;
+    private int speechTotal = 0;
 
     @SuppressLint("SetJavaScriptEnabled")
     @Override
@@ -99,6 +108,59 @@ public class MainActivity extends Activity {
     }
 
     @Override
+    protected void onDestroy() {
+        if (tts != null) {
+            tts.stop();
+            tts.shutdown();
+            tts = null;
+        }
+        super.onDestroy();
+    }
+
+    private void ttsEvent(String type, int index) {
+        final String js = "window.__ttsEvent && window.__ttsEvent('" + type + "'," + index + ")";
+        runOnUiThread(() -> {
+            if (web != null) web.evaluateJavascript(js, null);
+        });
+    }
+
+    /** Reads the chunks aloud in order with the phone's Japanese voice. */
+    private void speakNow(String[] chunks) {
+        if (tts == null) {
+            pendingSpeech = chunks;
+            tts = new TextToSpeech(getApplicationContext(), status -> {
+                ttsReady = status == TextToSpeech.SUCCESS;
+                if (!ttsReady) {
+                    pendingSpeech = null;
+                    ttsEvent("error", 0);
+                    return;
+                }
+                tts.setLanguage(Locale.JAPANESE);
+                tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
+                    @Override public void onStart(String id) { ttsEvent("start", index(id)); }
+                    @Override public void onDone(String id) { if (index(id) == speechTotal - 1) ttsEvent("end", index(id)); }
+                    @Override public void onError(String id) { ttsEvent("error", index(id)); }
+                    @Override public void onStop(String id, boolean interrupted) { }
+                });
+                String[] p = pendingSpeech;
+                pendingSpeech = null;
+                if (p != null) speakNow(p);
+            });
+            return;
+        }
+        if (!ttsReady) { pendingSpeech = chunks; return; }
+        tts.stop();
+        speechTotal = chunks.length;
+        for (int i = 0; i < chunks.length; i++) {
+            tts.speak(chunks[i], i == 0 ? TextToSpeech.QUEUE_FLUSH : TextToSpeech.QUEUE_ADD, null, "u" + i);
+        }
+    }
+
+    private static int index(String id) {
+        try { return Integer.parseInt(id.substring(1)); } catch (Exception e) { return 0; }
+    }
+
+    @Override
     protected void onPause() {
         if (web != null) web.onPause();
         super.onPause();
@@ -151,6 +213,28 @@ public class MainActivity extends Activity {
                     if (web != null) web.evaluateJavascript(js, null);
                 });
             }).start();
+        }
+
+        @JavascriptInterface
+        public void speak(final String json) {
+            String[] chunks;
+            try {
+                JSONArray a = new JSONArray(json);
+                chunks = new String[a.length()];
+                for (int i = 0; i < a.length(); i++) chunks[i] = a.optString(i);
+            } catch (Exception e) {
+                return;
+            }
+            final String[] c = chunks;
+            runOnUiThread(() -> speakNow(c));
+        }
+
+        @JavascriptInterface
+        public void stopSpeaking() {
+            runOnUiThread(() -> {
+                pendingSpeech = null;
+                if (tts != null) tts.stop();
+            });
         }
 
         @JavascriptInterface

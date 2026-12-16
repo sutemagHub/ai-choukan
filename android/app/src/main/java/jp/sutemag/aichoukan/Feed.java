@@ -1,6 +1,6 @@
 package jp.sutemag.aichoukan;
 
-/** The two papers in the app: when each arrives and where its newest edition lives. */
+/** The papers in the app: when each arrives and where its newest edition lives. */
 final class Feed {
     final String key;
     final int hour;
@@ -35,7 +35,11 @@ final class Feed {
             "musk", "マスク・スペースXのニュース", "毎日11時30分にマスク・スペースXのニュースが届いたことをお知らせします",
             "マスク・スペースXのニュース", 101, 2);
 
-    static final Feed[] ALL = {AI, MUSK};
+    static final Feed SNS = new Feed("sns", 11, 30, "data/sns/latest.json",
+            "sns", "世界のSNSの話題", "毎日11時30分に世界のSNSで話題のトピックが届いたことをお知らせします",
+            "世界のSNSの話題", 102, 3);
+
+    static final Feed[] ALL = {AI, MUSK, SNS};
 
     static Feed byKey(String key) {
         for (Feed f : ALL) if (f.key.equals(key)) return f;

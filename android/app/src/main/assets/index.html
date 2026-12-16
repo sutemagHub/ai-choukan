@@ -11,8 +11,9 @@
 <style>
 /* Layout: one phone-width column set like the front page of a Japanese morning paper.
    Masthead = vertical 題字 block at top right, date / era year / issue number at left.
-   Two papers share the layout: 生成AI朝刊 (07:00) and マスク通信 (11:30), switched by tabs.
-   AI stories are grouped by weight (一面 → 主なニュース → 短信); Musk stories by subject. */
+   Three papers share the layout: 生成AI朝刊 (07:00), マスク通信 (11:30) and 世界の話題 (11:30), switched by tabs.
+   AI stories are grouped by weight (一面 → 主なニュース → 短信); Musk stories by subject;
+   SNS topics as a ranked list of ten, each tagged with the countries and services where it is hottest. */
 :root {
   /* color: 白磁 paper, 紺 ink, 東雲 (dawn) accent */
   --paper: #F5F6F3;
@@ -106,7 +107,7 @@ body {
 /* ---------- paper tabs ---------- */
 .tabs {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 4px;
   margin-bottom: 16px;
   padding: 4px;
@@ -115,7 +116,7 @@ body {
 }
 .tab {
   min-height: 40px;
-  padding: 6px 10px;
+  padding: 6px 4px;
   border: 0;
   border-radius: 7px;
   background: transparent;
@@ -357,6 +358,48 @@ body {
 .story[data-weight="1"] .story-summary { font-size: var(--fs-s); color: var(--ink-soft); }
 .story[data-weight="1"] .story-foot { margin-top: 8px; }
 
+/* ---------- read aloud ---------- */
+.listen { margin-top: 16px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.listen-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 40px; padding: 8px 16px;
+  border: 0; border-radius: 999px;
+  background: var(--kon); color: var(--on-kon);
+  font: inherit; font-size: var(--fs-s); font-weight: 700; cursor: pointer;
+}
+.listen-btn[aria-pressed="true"] { background: var(--dawn); color: #fff; }
+.listen-note { font-size: var(--fs-xs); color: var(--muted); }
+.say-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  min-height: 36px; padding: 6px 12px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--ink-soft);
+  font: inherit; font-size: var(--fs-xs); font-weight: 700; cursor: pointer;
+}
+.say-btn[aria-pressed="true"] { border-color: var(--dawn); color: var(--dawn); }
+.story.is-speaking { background: var(--dawn-wash); border-radius: 6px; box-shadow: -8px 0 0 var(--dawn-wash), 8px 0 0 var(--dawn-wash); }
+
+/* ---------- SNS ranking ---------- */
+.story--ranked { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0 12px; }
+.rank {
+  padding-top: 4px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--muted);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.story--ranked[data-rank="1"] .rank,
+.story--ranked[data-rank="2"] .rank,
+.story--ranked[data-rank="3"] .rank { color: var(--dawn); }
+.where { margin: 10px 0 0; display: grid; gap: 6px; font-size: var(--fs-s); line-height: 1.5; }
+.where > div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: baseline; }
+.where dt { font-size: var(--fs-xs); font-weight: 700; letter-spacing: .1em; color: var(--dawn); white-space: nowrap; }
+.where dd { margin: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+.tag { padding: 1px 8px; border-radius: 4px; background: var(--chip); color: var(--ink-soft); font-size: var(--fs-xs); font-weight: 500; }
+
 /* ---------- states ---------- */
 .state { padding: 32px 0 8px; }
 .state h2 { margin: 0 0 8px; font-family: var(--font-display); font-weight: 900; font-size: var(--fs-xl); line-height: 1.4; }
@@ -397,7 +440,8 @@ body {
 <div class="page">
   <div class="tabs" role="tablist" aria-label="新聞を選ぶ">
     <button type="button" class="tab" role="tab" id="tab-ai" data-feed="ai" aria-selected="true" aria-controls="paper">生成AI朝刊<small>07:00</small></button>
-    <button type="button" class="tab" role="tab" id="tab-musk" data-feed="musk" aria-selected="false" aria-controls="paper">マスク・スペースX<small>11:30</small></button>
+    <button type="button" class="tab" role="tab" id="tab-musk" data-feed="musk" aria-selected="false" aria-controls="paper">マスク通信<small>11:30</small></button>
+    <button type="button" class="tab" role="tab" id="tab-sns" data-feed="sns" aria-selected="false" aria-controls="paper">世界のSNS<small>11:30</small></button>
   </div>
 
   <div id="paper" role="tabpanel" aria-labelledby="tab-ai">
@@ -413,6 +457,11 @@ body {
         </dl>
       </div>
     </header>
+
+    <div class="listen" id="listen" hidden>
+      <button type="button" class="listen-btn" id="listen-btn" data-action="listen" aria-pressed="false"></button>
+      <span class="listen-note" id="listen-note" role="status"></span>
+    </div>
 
     <nav class="issues-wrap" id="issues-wrap" aria-label="バックナンバー" hidden>
       <p class="label label--quiet">バックナンバー</p>
@@ -433,7 +482,7 @@ body {
 
   <footer class="foot">
     <p class="next" id="next"></p>
-    <p>各記事の要約は、Claudeが報道や各社の発表をもとに作成しています。正確な内容は元記事でご確認ください。</p>
+    <p id="disclaimer">各記事の要約は、Claudeが報道や各社の発表をもとに作成しています。正確な内容は元記事でご確認ください。</p>
     <p id="made"></p>
   </footer>
 </div>
@@ -478,8 +527,21 @@ body {
       leadToday: 'きょうの要点',
       groupBy: 'category',
       categories: ['スペースX', 'イーロン・マスク']
+    },
+    sns: {
+      key: 'sns',
+      daiji: '世界の話題',
+      launch: '2026-12-16',
+      deliverMin: 11 * 60 + 30,
+      deliverLabel: '11:30',
+      dir: 'data/sns/',
+      collection: 'sns',
+      leadToday: 'きょうの要点',
+      groupBy: 'rank',
+      categories: ['ニュース・社会', 'エンタメ', 'スポーツ', 'テクノロジー', 'ネット文化', '経済', 'その他']
     }
   };
+  var FEED_KEYS = Object.keys(FEEDS);
 
   function byId(id) { return document.getElementById(id); }
   var els = {
@@ -487,13 +549,15 @@ body {
     era: byId('era'), date: byId('date'), issueNo: byId('issue-no'), count: byId('count'),
     issuesWrap: byId('issues-wrap'), issues: byId('issues'), notice: byId('notice'),
     lead: byId('lead'), leadLabel: byId('lead-label'), overview: byId('overview'),
-    filters: byId('filters'), stories: byId('stories'), next: byId('next'), made: byId('made')
+    filters: byId('filters'), stories: byId('stories'), next: byId('next'), made: byId('made'),
+    listen: byId('listen'), listenBtn: byId('listen-btn'), listenNote: byId('listen-note')
   };
 
   function newFeedState() {
     return { status: 'loading', dates: [], cache: {}, selected: null, followLatest: true, filter: 'all', loadingEdition: false };
   }
-  var state = { feed: 'ai', feeds: { ai: newFeedState(), musk: newFeedState() } };
+  var state = { feed: 'ai', feeds: {} };
+  FEED_KEYS.forEach(function (k) { state.feeds[k] = newFeedState(); });
 
   var initial = '';
   try { initial = String(location.hash || '').replace('#', ''); } catch (e) {}
@@ -569,6 +633,9 @@ body {
   }
 
   /* ---------- edition shape ---------- */
+  function strList(v) {
+    return (Array.isArray(v) ? v : []).filter(function (x) { return typeof x === 'string' && x; }).slice(0, 8);
+  }
   function normalize(id, d) {
     d = d || {};
     var items = Array.isArray(d.items) ? d.items : [];
@@ -589,7 +656,10 @@ body {
             weight: (w === 1 || w === 2 || w === 3) ? w : 2,
             source: typeof it.source === 'string' ? it.source : '',
             url: safeUrl(it.url),
-            publishedAt: it.publishedAt || ''
+            publishedAt: it.publishedAt || '',
+            rank: Number(it.rank) > 0 ? Number(it.rank) : i + 1,
+            countries: strList(it.countries),
+            services: strList(it.services)
           };
         })
     };
@@ -643,7 +713,7 @@ body {
       var fs = state.feeds[key];
       getJson(FEEDS[key].dir + 'index.json').then(function (idx) {
         if (!idx) {
-          if (!fs.dates.length) fs.status = key === 'musk' ? 'empty' : 'error';
+          if (!fs.dates.length) fs.status = key === 'ai' ? 'error' : 'empty';
           return;
         }
         fs.dates = (Array.isArray(idx.dates) ? idx.dates : [])
@@ -661,8 +731,8 @@ body {
       });
     }
     return {
-      start: function () { refresh('ai'); refresh('musk'); },
-      refresh: function () { refresh('ai'); refresh('musk'); },
+      start: function () { FEED_KEYS.forEach(refresh); },
+      refresh: function () { FEED_KEYS.forEach(refresh); },
       open: function (key, date) {
         var fs = state.feeds[key];
         if (fs.cache[date]) return;
@@ -688,7 +758,7 @@ body {
       });
     }
     return {
-      start: function () { subscribe('ai', false); subscribe('musk', false); },
+      start: function () { FEED_KEYS.forEach(function (k) { subscribe(k, false); }); },
       refresh: function () { render(); },
       open: function () {}
     };
@@ -697,6 +767,148 @@ body {
   function failAll(status) {
     Object.keys(state.feeds).forEach(function (k) { state.feeds[k].status = status; });
     render();
+  }
+
+  /* ---------- read aloud: phone TTS in the app, Web Speech in the browser ---------- */
+  var tts = (function () {
+    var nativeOk = false;
+    try { nativeOk = !!(window.Native && typeof Native.speak === 'function'); } catch (e) {}
+    var synth = null;
+    try { synth = window.speechSynthesis || null; } catch (e) {}
+    var supported = nativeOk || !!(synth && window.SpeechSynthesisUtterance);
+    var cur = null; // { scope: 'all' | itemId, feed, date, chunks: [{text, item}], index }
+    var gen = 0;
+    function jaVoice() {
+      if (!synth) return null;
+      var vs = synth.getVoices() || [];
+      return vs.filter(function (v) { return /^ja/i.test(v.lang); })[0] || null;
+    }
+    function onStart(i) {
+      if (!cur) return;
+      cur.index = i;
+      paint();
+    }
+    function onEnd() { cur = null; paint(); }
+    window.__ttsEvent = function (type, i) {
+      if (type === 'start') onStart(Number(i));
+      else if (type === 'end' || type === 'error') onEnd();
+    };
+    function speakWeb(chunks, myGen) {
+      var i = 0;
+      function next() {
+        if (myGen !== gen) return;
+        if (i >= chunks.length) { onEnd(); return; }
+        var u = new SpeechSynthesisUtterance(chunks[i].text);
+        u.lang = 'ja-JP';
+        var v = jaVoice();
+        if (v) u.voice = v;
+        u.rate = 1.05;
+        var idx = i;
+        u.onstart = function () { if (myGen === gen) onStart(idx); };
+        u.onend = function () { if (myGen === gen) { i++; next(); } };
+        u.onerror = function () { if (myGen === gen) onEnd(); };
+        synth.speak(u);
+      }
+      next();
+    }
+    function stop() {
+      gen++;
+      var was = !!cur;
+      cur = null;
+      try { if (nativeOk) Native.stopSpeaking(); else if (synth) synth.cancel(); } catch (e) {}
+      if (was) paint();
+    }
+    function start(scope, feedKey, date, chunks) {
+      stop();
+      if (!chunks.length) return;
+      cur = { scope: scope, feed: feedKey, date: date, chunks: chunks, index: 0 };
+      var myGen = gen;
+      if (nativeOk) {
+        try { Native.speak(JSON.stringify(chunks.map(function (c) { return c.text; }))); } catch (e) { cur = null; }
+      } else {
+        speakWeb(chunks, myGen);
+      }
+      paint();
+    }
+    return {
+      supported: supported,
+      start: start,
+      stop: stop,
+      state: function () { return cur; }
+    };
+  })();
+
+  function itemSpeech(feed, it) {
+    var t = '';
+    if (feed.groupBy === 'rank') t += it.rank + '位。';
+    t += it.title + '。';
+    if (it.summary) t += it.summary;
+    if (feed.groupBy === 'rank') {
+      if (it.countries.length) t += '　話題の国と地域は、' + it.countries.join('、') + '。';
+      if (it.services.length) t += '　主なサービスは、' + it.services.join('、') + '。';
+    }
+    return t.replace(/https?:\/\/\S+/g, '');
+  }
+  function orderedItems(feed, ed) {
+    if (feed.groupBy === 'rank') return ed.items.slice().sort(function (a, b) { return a.rank - b.rank; });
+    if (feed.groupBy === 'weight') return ed.items.slice().sort(function (a, b) { return b.weight - a.weight; });
+    var cats = feed.categories.concat(ed.items.map(function (it) { return it.category; })
+      .filter(function (c, i, a) { return feed.categories.indexOf(c) < 0 && a.indexOf(c) === i; }));
+    var out = [];
+    cats.forEach(function (c) {
+      out = out.concat(ed.items.filter(function (it) { return it.category === c; })
+        .sort(function (a, b) { return b.weight - a.weight; }));
+    });
+    return out;
+  }
+  function currentEdition() {
+    var fs = state.feeds[state.feed];
+    return fs.status === 'ready' ? (fs.cache[fs.selected] || null) : null;
+  }
+  function listenAll() {
+    var feed = FEEDS[state.feed], ed = currentEdition();
+    if (!ed) return;
+    var head = feed.daiji.replace(/<[^>]+>/g, '') + '、' + longDate(ed.date).replace(/[（）]/g, ' ') + 'の号です。';
+    var chunks = [{ text: head + (ed.overview || ''), item: null }];
+    orderedItems(feed, ed).forEach(function (it) { chunks.push({ text: itemSpeech(feed, it), item: it.id }); });
+    chunks.push({ text: '以上です。', item: null });
+    tts.start('all', feed.key, ed.id, chunks);
+  }
+  function listenOne(id) {
+    var feed = FEEDS[state.feed], ed = currentEdition();
+    if (!ed) return;
+    var it = ed.items.filter(function (x) { return x.id === id; })[0];
+    if (it) tts.start(id, feed.key, ed.id, [{ text: itemSpeech(feed, it), item: it.id }]);
+  }
+  function sayBtn(it) {
+    if (!tts.supported) return '';
+    return '<button type="button" class="say-btn" data-say="' + esc(it.id) + '" aria-pressed="false">' +
+      '<span aria-hidden="true">🔈</span>読み上げ</button>';
+  }
+  /* Reflect the speaking state without rebuilding the page. */
+  function paint() {
+    var cur = tts.state();
+    var fs = state.feeds[state.feed];
+    var here = !!(cur && cur.feed === state.feed && cur.date === fs.selected);
+    var ed = currentEdition();
+    els.listen.hidden = !tts.supported || !ed || !ed.items.length;
+    var allOn = here && cur.scope === 'all';
+    els.listenBtn.setAttribute('aria-pressed', String(allOn));
+    els.listenBtn.innerHTML = allOn
+      ? '<span aria-hidden="true">■</span>読み上げを止める'
+      : '<span aria-hidden="true">▶</span>この号を読み上げる';
+    var speakingItem = here ? (cur.chunks[cur.index] || {}).item : null;
+    els.listenNote.textContent = allOn
+      ? (speakingItem ? '読み上げ中（' + cur.index + '/' + (cur.chunks.length - 2) + '本目）' : '読み上げ中')
+      : '';
+    document.querySelectorAll('.story[data-item]').forEach(function (el) {
+      el.classList.toggle('is-speaking', !!speakingItem && el.getAttribute('data-item') === speakingItem);
+    });
+    document.querySelectorAll('[data-say]').forEach(function (b) {
+      var on = here && cur.scope === b.getAttribute('data-say');
+      b.setAttribute('aria-pressed', String(on));
+      b.innerHTML = on ? '<span aria-hidden="true">■</span>止める' : '<span aria-hidden="true">🔈</span>読み上げ';
+    });
   }
 
   /* ---------- render ---------- */
@@ -720,6 +932,7 @@ body {
     renderFilters(feed, fs, ed);
     renderStories(feed, fs, ed);
     renderFooter(feed, fs, today, ed);
+    paint();
   }
 
   function renderMasthead(feed, ymd, ed) {
@@ -799,6 +1012,7 @@ body {
   function storyHtml(feed, ed, it) {
     var key = (feed.key === 'ai' ? '' : feed.key + ':') + ed.id + '/' + it.id;
     var read = readSet.has(key);
+    if (feed.groupBy === 'rank') return rankedHtml(feed, key, read, it);
     var lead = feed.groupBy === 'category' && it.weight === 3;
     var title = it.url
       ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-key="' + esc(key) + '">' + esc(it.title) + '</a>'
@@ -807,7 +1021,7 @@ body {
     var tag = feed.groupBy === 'category'
       ? (lead ? '<span class="cat cat--lead">注目</span>' : '')
       : '<span class="cat">' + esc(it.category) + '</span>';
-    return '<article class="story' + (lead ? ' story--lead' : '') + (read ? ' is-read' : '') + '" data-weight="' + it.weight + '">' +
+    return '<article class="story' + (lead ? ' story--lead' : '') + (read ? ' is-read' : '') + '" data-weight="' + it.weight + '" data-item="' + esc(it.id) + '">' +
       '<div class="story-meta">' + tag +
         (it.source ? '<span>' + esc(it.source) + '</span>' : '') +
         (pub ? '<time>' + esc(pub) + '</time>' : '') + '</div>' +
@@ -819,8 +1033,36 @@ body {
       '<div class="story-foot">' +
         (it.url ? '<a class="read-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-key="' +
           esc(key) + '">元記事を読む' + ARROW + '</a>' : '') +
+        sayBtn(it) +
         '<span class="read-flag"' + (read ? '' : ' hidden') + '>既読</span>' +
       '</div>' +
+    '</article>';
+  }
+
+  function rankedHtml(feed, key, read, it) {
+    var pub = pubLabel(it.publishedAt);
+    function tags(list) { return list.map(function (x) { return '<span class="tag">' + esc(x) + '</span>'; }).join(''); }
+    var title = it.url
+      ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-key="' + esc(key) + '">' + esc(it.title) + '</a>'
+      : esc(it.title);
+    return '<article class="story story--ranked' + (read ? ' is-read' : '') + '" data-weight="2" data-rank="' + it.rank + '" data-item="' + esc(it.id) + '">' +
+      '<div class="rank" aria-label="' + it.rank + '位">' + it.rank + '</div><div>' +
+      '<div class="story-meta"><span class="cat">' + esc(it.category) + '</span>' +
+        (it.source ? '<span>' + esc(it.source) + '</span>' : '') +
+        (pub ? '<time>' + esc(pub) + '</time>' : '') + '</div>' +
+      '<h3 class="story-title">' + title + '</h3>' +
+      (it.summary ? '<p class="story-summary">' + esc(it.summary) + '</p>' : '') +
+      ((it.countries.length || it.services.length) ? '<dl class="where">' +
+        (it.countries.length ? '<div><dt>国・地域</dt><dd>' + tags(it.countries) + '</dd></div>' : '') +
+        (it.services.length ? '<div><dt>サービス</dt><dd>' + tags(it.services) + '</dd></div>' : '') +
+      '</dl>' : '') +
+      (it.point ? '<p class="story-point"><span class="point-label">なぜ話題</span><span>' + esc(it.point) + '</span></p>' : '') +
+      '<div class="story-foot">' +
+        (it.url ? '<a class="read-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" data-key="' +
+          esc(key) + '">関連記事を読む' + ARROW + '</a>' : '') +
+        sayBtn(it) +
+        '<span class="read-flag"' + (read ? '' : ' hidden') + '>既読</span>' +
+      '</div></div>' +
     '</article>';
   }
 
@@ -856,7 +1098,10 @@ body {
       return;
     }
     var html = '';
-    if (feed.groupBy === 'weight') {
+    if (feed.groupBy === 'rank') {
+      var ranked = ed.items.slice().sort(function (a, b) { return a.rank - b.rank; });
+      html = ranked.length ? sectionHtml('sec-rank', '話題のトピック', '', ranked, feed, ed) : '';
+    } else if (feed.groupBy === 'weight') {
       var items = ed.items.filter(function (it) { return fs.filter === 'all' || it.category === fs.filter; });
       html = feed.groups.map(function (g) {
         var group = items.filter(function (it) { return it.weight === g.weight; });
@@ -895,11 +1140,16 @@ body {
     els.next.innerHTML = text;
     var stamp = ed && ed.issuedAt ? stampLabel(ed.issuedAt) : '';
     els.made.textContent = stamp ? 'この号の作成：' + stamp : '';
+    var disc = document.getElementById('disclaimer');
+    if (disc) disc.textContent = feed.groupBy === 'rank'
+      ? '話題のトピックは、Claudeがトレンド集計サイトや報道をもとに選んでまとめています。各サービスの公式ランキングではありません。'
+      : '各記事の要約は、Claudeが報道や各社の発表をもとに作成しています。正確な内容は元記事でご確認ください。';
   }
 
   /* ---------- interaction ---------- */
   function switchFeed(key) {
     if (!FEEDS[key]) return;
+    if (key !== state.feed) tts.stop();
     state.feed = key;
     try { localStorage.setItem(TAB_KEY, key); } catch (e) {}
     render();
@@ -909,6 +1159,7 @@ body {
 
   function select(date) {
     var fs = state.feeds[state.feed];
+    if (date !== fs.selected) tts.stop();
     fs.selected = date;
     fs.followLatest = date === fs.dates[0];
     fs.filter = 'all';
@@ -928,6 +1179,17 @@ body {
         var flag = art.querySelector('.read-flag');
         if (flag) flag.hidden = false;
       }
+      return;
+    }
+    if (t.closest('[data-action="listen"]')) {
+      var c = tts.state();
+      if (c && c.scope === 'all' && c.feed === state.feed) tts.stop(); else listenAll();
+      return;
+    }
+    var say = t.closest('[data-say]');
+    if (say) {
+      var id = say.getAttribute('data-say'), c2 = tts.state();
+      if (c2 && c2.scope === id && c2.feed === state.feed) tts.stop(); else listenOne(id);
       return;
     }
     var tab = t.closest('[data-feed]');
@@ -950,7 +1212,8 @@ body {
   });
   document.querySelector('.tabs').addEventListener('keydown', function (ev) {
     if (ev.key !== 'ArrowLeft' && ev.key !== 'ArrowRight') return;
-    var next = state.feed === 'ai' ? 'musk' : 'ai';
+    var i = FEED_KEYS.indexOf(state.feed);
+    var next = FEED_KEYS[(i + (ev.key === 'ArrowRight' ? 1 : FEED_KEYS.length - 1)) % FEED_KEYS.length];
     switchFeed(next);
     var btn = byId('tab-' + next);
     if (btn) btn.focus();
@@ -959,6 +1222,7 @@ body {
     if (document.visibilityState === 'visible') render();
   });
   window.__refresh = function () { if (source) source.refresh(); };
+  window.addEventListener('pagehide', function () { tts.stop(); });
 
   /* ---------- start ---------- */
   try { if (window.Native && Native.theme) document.documentElement.setAttribute('data-theme', Native.theme()); } catch (e) {}

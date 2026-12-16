@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-16",
+  "issuedAt": "2026-12-16T15:53:58+09:00",
+  "overview": "世界ではマーベル新作『アベンジャーズ／ドゥームズデイ』の初反応がXで約64万件と突出し、米国ではミネアポリスの射殺事件の起訴が大きな話題になりました。日本では「りくりゅう」の結婚発表と、ネット流行語100の発表、円安が注目を集めています。",
+  "items": [
+    {
+      "id": "avengers-doomsday-premiere",
+      "rank": 1,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "『アベンジャーズ／ドゥームズデイ』初反応で世界的に盛り上がり",
+      "summary": "ロサンゼルスで14日夜にワールドプレミアが開かれ、試写を見た人の感想が一斉に投稿された。Xでは「Doomsday」が世界トレンドで約64万件に達し、韓国語の「둠스데이」も上位に入った。公開は18日で、同日公開の『デューン 砂の惑星 PART3』と合わせ「Dunesday」とも呼ばれている。",
+      "point": "マーベル作品の大型新作で、公開直前の評価が興行の行方を左右するため、ファンの反応が世界中で注目されている。",
+      "countries": [
+        "米国",
+        "韓国",
+        "世界各地"
+      ],
+      "services": [
+        "X",
+        "TikTok"
+      ],
+      "source": "The Hollywood Reporter／trends24",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-first-reactions-premiere-060059211.html",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "rikuryu-marriage",
+      "rank": 2,
+      "importance": 3,
+      "category": "スポーツ",
+      "title": "「りくりゅう」三浦璃来さんと木原龍一さんが結婚発表",
+      "summary": "ミラノ・コルティナ五輪のフィギュアスケート・ペアで金メダルを取った三浦璃来さんと木原龍一さんが16日朝、それぞれのSNSで入籍を報告した。指輪の写真を添えた投稿で、三浦さんの25歳の誕生日の前日だった。8月に婚約を発表していた。",
+      "point": "日本のペア初の五輪金メダリストとして人気が高く、祝福の投稿が相次いでいる。「りくりゅう」はネット流行語100でも6位に入った。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X",
+        "Instagram"
+      ],
+      "source": "モデルプレス／KSB（ANN）",
+      "url": "https://mdpr.jp/news/detail/4894858",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "alex-pretti-murder-charge",
+      "rank": 3,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "ミネアポリスの射殺事件、連邦捜査官を殺人罪で起訴",
+      "summary": "1月に移民取り締まりへの抗議の中で看護師のアレックス・プレッティさんが撃たれて死亡した事件で、ミネソタ州ヘネピン郡の検察は15日、国境警備隊の捜査官を第2級殺人の罪で起訴した。逮捕状が出ているが、本人の所在は分かっていない。",
+      "point": "事件の様子を撮った動画が全米で広く見られた事件で、起訴を受けてXでは政治カテゴリーのトレンドに名前が上がった。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "CBS News／ABC（AP）",
+      "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "net-ryukogo-2026",
+      "rank": 4,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "ネット流行語100、年間大賞は『超かぐや姫！』",
+      "summary": "ピクシブなどが選ぶ「ネット流行語100 2026」が15日に発表され、年間大賞はNetflixで世界配信されたアニメ映画『超かぐや姫！』に決まった。2位はスマホゲームのキャラクター「ｽﾋﾟｷ」で、特別賞にはXの投稿から日米交流に広がった「BBQ（テキサスニキ）」などが選ばれた。",
+      "point": "1年間にネットで盛り上がった言葉の総決算で、各作品のファンがXやニコニコで受賞を祝っている。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X",
+        "ニコニコ",
+        "pixiv"
+      ],
+      "source": "ファミ通",
+      "url": "https://www.famitsu.com/article/202612/97438",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "gran-hermano-chile",
+      "rank": 5,
+      "importance": 1,
+      "category": "エンタメ",
+      "title": "チリ版「ビッグ・ブラザー」新シーズン開幕",
+      "summary": "チリのテレビ局チリビシオンのリアリティ番組『Gran Hermano』第3シーズンが15日に始まった。事前の視聴者投票（100万票超）では看護師のアニタ・ベルドゥゴさんが最初の参加者に選ばれた。番組のハッシュタグ「#GranHermanoCHV」はXの世界トレンドで首位に立った。",
+      "point": "",
+      "countries": [
+        "チリ",
+        "中南米"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "TVenserio／trends24",
+      "url": "https://tvenserio.com/2026/12/15/anitta-verdugo-ganadora-casa-de-cristal-gran-hermano/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "wemby-39-cavs",
+      "rank": 6,
+      "importance": 1,
+      "category": "スポーツ",
+      "title": "ウェンバンヤマが39得点、スパーズが逆転勝ち",
+      "summary": "NBAで15日、サンアントニオ・スパーズがクリーブランド・キャバリアーズに117－113で競り勝った。ビクター・ウェンバンヤマ選手が39得点12リバウンドを記録し、リードが20回入れ替わる接戦を制した。スパーズは22勝5敗となった。",
+      "point": "",
+      "countries": [
+        "米国",
+        "フランス"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "NerdSports／ESPN",
+      "url": "https://nerdsports.com/2026/12/15/spurs-cavaliers-wembanyama-game-recap/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "yen-162",
+      "rank": 7,
+      "importance": 2,
+      "category": "経済",
+      "title": "円が一時1ドル＝162円台、日本のSNSで「止まらない円安」",
+      "summary": "15日の外国為替市場で円相場が一時1ドル＝162円台まで下がり、7月末以来の円安水準となった。その後は米国の物価指標を受けて値を戻した。株価の下落も重なり、日本のSNSでは生活への影響を心配する声や投資家の投稿が広がった。",
+      "point": "週後半に日米欧の金融政策の会合を控え、為替の動きに関心が集まっている。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X",
+        "Yahoo!リアルタイム検索"
+      ],
+      "source": "外為どっとコム",
+      "url": "https://www.gaitame.com/media/entry/2026/12/16/083802",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "vijay-diwas",
+      "rank": 8,
+      "importance": 1,
+      "category": "ニュース・社会",
+      "title": "インド「勝利の日」、軍をたたえる投稿が広がる",
+      "summary": "インドでは12月16日を、1971年の第3次印パ戦争の勝利を記念する「ビジャイ・ディワス（勝利の日）」としている。毎年この日には首相や軍がXで追悼のメッセージを出し、今年も「#VijayDiwas」や「インド陸軍」を意味するヒンディー語が世界トレンドの上位に入った。",
+      "point": "",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "trends24／Vajiram & Ravi",
+      "url": "https://vajiramandravi.com/current-affairs/vijay-diwas-2026/",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "tiktok-panem-trend",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "TikTokで「Panem today…」の口パク動画が流行",
+      "summary": "映画『ハンガー・ゲーム』のせりふ「Panem today, Panem tomorrow, Panem forever」に合わせ、嫌々何かを擁護する場面や何とかやり過ごす日常を演じる動画が増えている。ほかにもアヴリル・ラヴィーンの曲に合わせたスローモーション歩きの投稿が人気を集めている。",
+      "point": "",
+      "countries": [
+        "米国",
+        "英語圏"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "Virlo（TikTokトレンド集計）",
+      "url": "https://virlo.ai/trends",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "duck-hunt-proposal",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "カモ猟の最中のプロポーズ動画が話題に",
+      "summary": "恋人がカモを手にした写真を撮ってくれると思っていた女性に、男性が突然ひざまずいて指輪を差し出す動画がTikTokで広がった。女性の大きな叫び声に男性が耳をふさぐ場面が「一番笑えるプロポーズ」と反響を呼んでいる。",
+      "point": "",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-15-2026-duck-hunting-trip-takes-an-unexpected-romantic-turn-3544107",
+      "publishedAt": "2026-12-15"
+    }
+  ]
+}
