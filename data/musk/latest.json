@@ -1,72 +1,61 @@
 {
-  "date": "2026-12-16",
-  "issuedAt": "2026-12-16T11:17:43+09:00",
-  "overview": "米連邦航空局（FAA）がStarship第16回飛行の許可を出し、20日（日本時間21日早朝）に機体と上段の両方回収へ挑む準備が整いました。Starlinkはシリアで全国免許を得る一方、米携帯大手は「Starlink Mobile」を警戒して販促を絞り始めています。マスク氏関連では、テスラの運転支援システムがEU全域での承認に前進し、同氏は英国での承認も近いとの見方を示しました。",
+  "date": "2026-12-17",
+  "issuedAt": "2026-12-17T11:16:48+09:00",
+  "overview": "スペースXはフロリダ初のStarship打ち上げに向け、ブースターをケネディ宇宙センターの39A発射台へ移し、新発射台で初の推進剤充填試験に入る構えです。一方、4州の司法長官がAI開発の制限を求めてスペースXを含むAI企業を提訴しました。マスク氏は子ども向け「トランプ口座」への株式配布が今週にも始まるとの見通しを示しています。",
   "items": [
     {
-      "id": "faa-starship-flight16-license",
+      "id": "starship-booster-39a-rollout",
       "importance": 3,
       "category": "スペースX",
-      "title": "FAA、Starship第16回飛行を許可 両段の回収へ",
-      "summary": "FAAはStarship第16回飛行の打ち上げと、ブースター・上段の両方を発射塔で回収するための再突入を認める許可を出した。打ち上げは米中部時間20日午後3時（日本時間21日午前6時）からの75分間で、予備日は21・22日。上段は次世代のStarlink V3衛星24基を搭載する。許可の公表を受け、スペースX株は15日に1.6%上昇した。",
-      "point": "両段とも回収できれば、軌道級ロケットの完全再使用へ大きく前進する。前回は燃料不足で海上に着水したブースターの回収が焦点。",
-      "source": "StockTwits（Yahoo Finance掲載）／Drive Tesla",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-stock-edges-higher-faa-225630039.html",
-      "publishedAt": "2026-12-15"
+      "title": "フロリダのStarshipブースター、39A発射台で初の充填試験へ",
+      "summary": "12日にテキサスから到着したSuper Heavyブースター24号機が、ケネディ宇宙センターの39A発射台へ垂直に運ばれる見通しとなった。発射台のアームで機体をつかんだうえで液体酸素とメタンの充填試験を行い、その後エンジンを取り付けて33基の燃焼試験に進む計画。フロリダからの初打ち上げは2027年1月を見込む。",
+      "point": "テキサス以外で初めてのStarship発射拠点が稼働に近づき、打ち上げ頻度の引き上げに直結する。",
+      "source": "Spectrum News 13",
+      "url": "https://mynews13.com/fl/orlando/space/2026/12/16/spacex-starship-first-rollout",
+      "publishedAt": "2026-12-16"
     },
     {
-      "id": "syria-starlink-license",
+      "id": "four-states-sue-ai-compute",
       "importance": 2,
       "category": "スペースX",
-      "title": "シリア、Starlinkに全国でのサービス免許",
-      "summary": "シリアの通信規制当局は15日、スペースXに対し陸上・領海・領空を対象とするStarlinkの全国免許を与えた。本人確認の徹底や救援機関への提供、アラビア語での料金公表などが条件。商用開始の日程は未定で、AFPによると2027年初めに企業・機関向けから始まる見通し。",
-      "point": "昨年まで端末の使用を禁じていた国での解禁で、中東でのStarlink網の拡大を示す。",
-      "source": "SANA（シリア国営通信）／Al Arabiya（AFP）",
-      "url": "https://sana.sy/en/syria/2368649/",
-      "publishedAt": "2026-12-15"
+      "title": "4州がAI企業を提訴、スペースXも被告に",
+      "summary": "ロードアイランドなど4州の司法長官が、OpenAI、グーグル、メタ、Anthropic、スペースXなどを相手取り連邦地裁に提訴した。危険性の高いAIモデルの開発・公開を独立した監視役の確認まで凍結し、計算資源の一定割合を安全研究に充てるよう求めている。金銭的な賠償は求めていない。",
+      "point": "xAIを統合したスペースXのAI事業にも、州レベルの規制圧力が及び始めたことを示す。",
+      "source": "FOX Business（Biz Insider転載）",
+      "url": "https://www.bizinsider.org/four-states-sue-openai-google-meta-and-spacex-to-cap-ai-computing-power/",
+      "publishedAt": "2026-12-16"
     },
     {
-      "id": "carriers-cut-promos-starlink-mobile",
+      "id": "spcx-six-day-gain",
       "importance": 2,
       "category": "スペースX",
-      "title": "米携帯大手、Starlink Mobileを警戒し端末値引きを縮小",
-      "summary": "ブルームバーグによると、ベライゾン、AT&T、TモバイルはスペースXの携帯事業「Starlink Mobile」との値下げ競争を懸念し、新型iPhoneなどの端末販促を絞り始めている。本格的なサービス開始はまだ数年先とされるが、調査ではStarlinkの通信契約者の半数が携帯とのセット契約を検討すると答えた。",
-      "point": "サービス開始前から既存の携帯大手の経営判断に影響が出始めている。",
-      "source": "Digital Trends（Bloomberg報道を引用）",
-      "url": "https://www.digitaltrends.com/phones/free-iphone-18-deals-starlink-mobile/",
-      "publishedAt": "2026-12-15"
+      "title": "スペースX株が6日続伸、10月以来の高値",
+      "summary": "スペースX株（SPCX）は15日、前日比1.6%高の149.25ドルで取引を終え、6営業日連続の上昇となった。主要株価指数が下落するなかでの上げで、10月21日以来の高値。Starship第16回飛行の許可が材料視された。",
+      "point": "20日の第16回飛行を前に、投資家の期待が株価に表れている。",
+      "source": "FinanceFeeds",
+      "url": "https://financefeeds.com/spacex-spcx-stock-149-wednesday-six-straight-gains-flight-16-licensed-bull-159-bear-139/",
+      "publishedAt": "2026-12-16"
     },
     {
-      "id": "grok-bot-app-builder",
+      "id": "musk-trump-accounts-shares",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、トランプ口座への株式配布「今週にも」",
+      "summary": "マスク氏は15日、子ども向けの「トランプ口座」を保護者に開設するよう呼びかけ、スペースXによる株式の配布が今週始まることを期待すると述べた。同社は有効な口座1つにつき新株1株を贈ると表明しており、マスク氏も同数を個人で上乗せするとしている。具体的な配布日は示していない。",
+      "point": "上場企業株を全国の子どもに配る異例の取り組みで、実施時期と規模に関心が集まる。",
+      "source": "International Business Times",
+      "url": "https://www.ibtimes.co.uk/elon-musk-spacex-shares-trump-accounts-1839214",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "tesla-shareholder-suit-ai-compute",
       "importance": 1,
-      "category": "スペースX",
-      "title": "Grok、チャットでWebアプリを作成・公開可能に",
-      "summary": "マスク氏は15日、Xで「Grok @Bot」を使ったアプリ作成機能を宣伝した。会話からWebアプリを作り、データベースやログイン機能付きでホスティング・公開まで行える。公開はユーザーが操作するまで行われない。",
+      "category": "イーロン・マスク",
+      "title": "テスラ株主訴訟、スペースXのAI事業拡大で再び注目",
+      "summary": "マスク氏がテスラの人材やGPUをxAIに回したとして株主が起こした訴訟は、4月に手続き上の理由で却下され、デラウェア州最高裁で控訴審が続いている。スペースXのAI部門が7〜9月期に売上の半分超を稼いだことで、テスラが得られたはずの機会をめぐる議論が改めて取り上げられている。",
       "point": "",
-      "source": "Unusual Whales",
-      "url": "https://unusualwhales.com/news/musk-promotes-grok-bot-app-building-spacex-shares-2026-12-15",
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "id": "tesla-fsd-eu-approval-uk",
-      "importance": 3,
-      "category": "イーロン・マスク",
-      "title": "テスラの運転支援、EU全域承認へ マスク氏「英国も近く」",
-      "summary": "EU加盟国は15日、テスラの監視付き運転支援システムを域内全体で使えるようにすることを支持した。欧州委員会の承認公表後に配信が始まる。英国はEUの型式認証から外れているため別途承認が必要だが、マスク氏はXで英国の顧客に対し、来年2〜3月ごろまでには「おそらく」承認されるとの見方を示した。",
-      "point": "マスク氏が会社の将来の柱と位置づける自動運転技術が、欧州の大市場で使えるようになる節目となる。",
-      "source": "ロイター／StockTwits",
-      "url": "https://finance.yahoo.com/technology/articles/eu-countries-approve-tesla-assisted-104022482.html",
-      "publishedAt": "2026-12-15"
-    },
-    {
-      "id": "musk-owning-will-be-a-choice",
-      "importance": 2,
-      "category": "イーロン・マスク",
-      "title": "マスク氏「車の所有は選択肢になる」 Cybercabの安さ強調",
-      "summary": "マスク氏は15日、Xで「所有は選択肢になる」と投稿し、Cybercabやロボタクシーを呼ぶ方が便利で大幅に安くなるとの考えを示した。オースティンの利用者が、Uberの繁忙時料金42ドルの区間をCybercabで13ドルだったとする投稿も再共有した。",
-      "point": "車を売る事業から移動サービスへ軸足を移す考えを、改めて前面に出した発言といえる。",
-      "source": "Teslarati",
-      "url": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
+      "source": "Digital Today",
+      "url": "https://www.digitaltoday.co.kr/en/view/139552/tesla-shareholders-sue-as-musk-ai-compute-leasing-plan-lands-at-spacex",
       "publishedAt": "2026-12-15"
     }
   ]
