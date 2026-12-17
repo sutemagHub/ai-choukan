@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-18",
+  "issuedAt": "2026-12-18T05:46:58+09:00",
+  "overview": "けさは規制と安全性の話題が中心です。Googleが子どものGemini利用をめぐりFTCと過去最大の10億ドルで和解し、米下院民主党は先端モデルの公開前審査などを盛り込んだ「AI権利章典」を出しました。製品面ではGoogleのサイバー防御特化モデルや全二重の音声AI、AnthropicのOutlook対応と機器制御規格など、AIの活動範囲を広げる発表が相次ぎました。",
+  "items": [
+    {
+      "id": "google-ftc-gemini-kids",
+      "importance": 3,
+      "category": "政策",
+      "title": "Google、子どものGemini利用でFTCと10億ドルの和解",
+      "summary": "米連邦取引委員会（FTC）は、Googleが13歳未満の子どものアカウントで保護者の同意なくGeminiを初期状態で有効にしたのは児童オンラインプライバシー保護法（COPPA）違反だとして、過去最大となる10億ドルの支払いで和解すると発表した。保護者や学校がAI機能を切った検索を選べるようにし、子どものGeminiデータの削除も求める。裁判所の承認が必要。",
+      "point": "子ども向けAIの「初期設定でオン」に初めて大きな代償が課された。他社の未成年向けAI展開にも同様の配慮が求められそうだ。",
+      "source": "米連邦取引委員会（FTC）",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "gemini-titanium",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Google、脆弱性を探し修正するAI「Gemini Titanium」",
+      "summary": "Googleは、ソフトウェアの脆弱性の発見・検証・修正やマルウェア解析に特化したサイバー防御向けモデル「Gemini Titanium」を発表した。一般には公開せず、審査を通った防御側の組織だけに限定提供する。Googleは、Chromiumで未知の脆弱性を140件見つけたとしている。",
+      "point": "攻撃にも転用できる高性能な「サイバー特化AI」を、対象を絞って防御側に先に渡す提供方式が各社で広がりつつある。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "jeffries-ai-bill-of-rights",
+      "importance": 2,
+      "category": "政策",
+      "title": "米下院民主党が「AI権利章典」、先端モデルに公開前審査",
+      "summary": "次期下院議長に就く予定のジェフリーズ氏と党の委員会が、AI規制の柱を10項目にまとめた「AI権利章典」を公表した。先端モデルの公開前審査、未成年とAIコンパニオンの切り離し、労働者保護、データセンター規制、無断スクレイピングからの著作物保護などを掲げる。法的拘束力はなく、来年1月からの立法の土台にするという。",
+      "point": "来年の議会で民主党が主導権を握る中、連邦レベルのAI規制の方向性を示す文書になる。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "microsoft-amazon-white-house-accord",
+      "importance": 2,
+      "category": "政策",
+      "title": "MicrosoftとAmazon、ホワイトハウスのAI安全協定に参加",
+      "summary": "トランプ大統領は、MicrosoftとAmazonがホワイトハウスの自主的なAI安全協定に加わることを認めたと発表した。協定には9月にGoogle、Anthropic、Meta、OpenAI、NVIDIA、SpaceXの6社が署名している。法的拘束力はなく、外部の独立した審査者を入れることなどを求めている。",
+      "point": "米大手AI企業がほぼ全社、同じ自主ルールのもとに並ぶことになる。一方で実効性を疑う声もある。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "anthropic-arm-model-hardware-standard",
+      "importance": 2,
+      "category": "開発者",
+      "title": "Anthropic、AIが機器を動かす共通規格にArmが参画",
+      "summary": "Anthropicは、AIエージェントがロボットやセンサーなどの機器を見つけて操作を頼むための共通規格「Model Hardware Standard」に、Armが中心的な共同開発者として加わったと発表した。Armは機器同士をつなぐオープンソースの仕組みを提供し、温度センサーのような小さなチップでも動くという。各機器は独自の安全上の制限を保ち、どのエージェントをつなぐかは所有者が決める。",
+      "point": "AIエージェントの活躍の場がソフトの中から工場やロボットなど物理世界へ広がる土台になりうる。",
+      "source": "The New Stack",
+      "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "claude-for-outlook-ga",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "「Claude for Outlook」が有料プラン全体で正式提供",
+      "summary": "Anthropicは、Outlook内でメールの整理や返信・予定の下書きを手伝う「Claude for Outlook」を正式版とし、すべての有料プランで使えるようにした。メールを自動送信はせず、下書きは利用者が確認してから送る。あわせてWordでの修正履歴付き編集や、PowerPointでのスライド作成の高速化も加えた。",
+      "point": "Excel・Word・PowerPointに続きメールまでそろい、Microsoft 365の中でCopilotと正面から競う形になった。",
+      "source": "Anthropic",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "importance": 2,
+      "category": "モデル",
+      "title": "Google、聞きながら話せる音声AI「Gemini Live Duplex 1」",
+      "summary": "Googleは、相手の声を聞き、映像を見ながら同時に話せる「全二重」方式の音声モデル「Gemini Live Duplex 1」を開発者向けにGoogle AI Studioで公開した。交互に話す必要がなく、より人間同士に近い会話ができるという。あわせて70以上の言語に対応する「Gemini Live 1」もGeminiアプリに展開する。",
+      "point": "相づちや割り込みを自然に扱える音声AIは、電話応対や音声アシスタントの使い勝手を大きく変えうる。",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/google-launches-gemini-live-1-and-its-first-full-duplex-voice-ai-model/",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "meta-muse-video-2",
+      "importance": 1,
+      "category": "モデル",
+      "title": "Meta、音声付き動画を作る「Muse Video 2」を公開",
+      "summary": "Metaは画像生成「Muse Image 2」と動画生成「Muse Video 2」を公開した。動画は4〜30秒・720pで音声付きで生成でき、文章での編集や延長にも対応する。Museアプリのほか、APIや外部の動画制作サービスからも使える。",
+      "point": "",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "openai-beal-conjecture-claim",
+      "importance": 1,
+      "category": "研究",
+      "title": "OpenAI、未公開モデルが「ビール予想」を証明したと主張",
+      "summary": "OpenAIは、未公開の社内モデルが1993年に提起された数論の難問「ビール予想」を証明したとする論文をGitHubで公開した。補助的なLeanによる形式証明は動作が確認されたと伝えられるが、論文本体は外部の数学者による検証がまだ済んでいない。",
+      "point": "",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "id": "toshiba-zukan-image-recognition",
+      "importance": 1,
+      "category": "国内",
+      "title": "東芝、再学習なしで新しい対象を見分ける「図鑑型」画像認識AI",
+      "summary": "東芝は、見本画像と見分けるための特徴をまとめた「図鑑」を自動で作り、それと照らし合わせて種類を判定する画像認識AIを開発した。新しい対象のたびにAIを学習し直す必要がなく、熟練者の知見を後から加えられる。未学習の対象での評価では正解率65.4％だった。",
+      "point": "",
+      "source": "AI Watch",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2165721.html",
+      "publishedAt": "2026-12-17"
+    }
+  ]
+}
