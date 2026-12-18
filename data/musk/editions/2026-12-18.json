@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-18",
+  "issuedAt": "2026-12-18T11:16:42+09:00",
+  "overview": "ロイターがスペースXとブロードコムによる独自AIチップ開発を報じ、マスク氏は即座に否定しました。スペースX株は3.5%上昇しています。フロリダではStarshipブースターが39A発射台に据え付けられ、18日に初の推進剤充填試験が予定されています。AI部門をめぐっては、Grokの回答が男性の死につながったとして遺族が提訴しました。マスク氏はトランプ口座への株式贈与に向けて、ロックアップの適用除外を受けたと報じられています。",
+  "items": [
+    {
+      "id": "spacex-broadcom-chip-denial",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "スペースXの独自AIチップ報道、マスク氏が否定",
+      "summary": "ロイターは関係者2人の話として、スペースXがブロードコムと地上施設向けのAIチップを共同設計しており、2028年半ばにもTSMCで生産すると報じた。マスク氏はXで「事実ではない」と否定した。17日のスペースX株は3.53%高の152.41ドルで引けた。",
+      "point": "スペースXは12月に最大513億ドル分のNvidia製チップを借りる契約を固めたばかり。AIインフラの調達方針に投資家の関心が集まっている。",
+      "source": "Data Center Dynamics（ロイター報道を引用）／Motley Fool",
+      "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "florida-booster-propellant-test",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "フロリダのStarshipブースター、きょう初の充填試験",
+      "summary": "スペースXは17日、Super Heavyブースター24号機をケネディ宇宙センター39A発射台へ移して初期点検を行った。18日には推進剤の充填試験を始める予定だ。フロリダからの初のStarship打ち上げは2027年1月を目指しており、上段はStarlink V3衛星を載せる計画となっている。",
+      "point": "テキサス以外で初めての発射拠点が実際に動き出す段階に入った。打ち上げ頻度を高める上で重要な一歩になる。",
+      "source": "WKMG News 6（ClickOrlando）",
+      "url": "https://www.clickorlando.com/news/local/2026/12/17/spacex-fuels-up-starship-booster-set-for-first-propellant-test-at-kennedy-space-center-friday/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ussf-491-classified-launch",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "Falcon 9、宇宙軍の機密ミッションUSSF-491を打ち上げ",
+      "summary": "Falcon 9が米西部時間16日夜、ヴァンデンバーグ基地から機密ミッションUSSF-491を打ち上げた。第1段は19回目の飛行で、洋上の回収船に着地した。宇宙軍の機密打ち上げは4日間で2回目になる。報道によると、Starshieldを基にした通信網「宇宙データネットワーク・バックボーン」の衛星を運んだという。",
+      "point": "スペースXは5月に22.9億ドルでこの通信網の開発を受注している。軍事分野への依存度が高まりつつある。",
+      "source": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/17/spacex-classified-us-space-mission/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "grok-wrongful-death-suit",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "Grokの回答が死につながったとして遺族が提訴",
+      "summary": "27歳の男性の遺族が、マスク氏とスペースXのAI部門を相手取りテキサス州の連邦裁判所に提訴した。男性はGrokにスポーツ賭博の助言を求めた後に多額の借金を抱え、亡くなったと訴えている。ロイターによると、GrokをめぐるスペースXへの不法死亡訴訟はこれが初めてとみられる。同社はコメントの求めにすぐには応じていない。",
+      "point": "Grokをめぐってはすでに性的画像生成でも多数の訴訟が起きており、AIの安全対策をめぐる法的リスクが広がっている。",
+      "source": "ロイター（Yahoo News掲載）",
+      "url": "https://www.yahoo.com/news/us/articles/musk-spacex-sued-over-claims-204404016.html",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "starlink-india-terminal-spectrum",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "Starlink、インドで端末試験用の周波数を申請",
+      "summary": "StarlinkはPTI通信の報道として、インド製の利用者端末を設計・試験するため、2年間の実験用周波数を申請した。目的は端末の開発で、サービスの試験ではない。インドでの商用周波数の割り当ては、安全保障上の懸念から保留が続いている。",
+      "point": "",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/starlink-seeks-two-year-spectrum-to-test-india-made-satellite-terminals-126121700199_1.html",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "musk-lockup-waiver-trump-accounts",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、トランプ口座への株式贈与でロックアップ適用除外",
+      "summary": "ロイターによると、マスク氏は上場後の株式売却制限（ロックアップ）の適用除外を受けた。これにより、対象となる子どものトランプ口座にスペースX株を1株ずつ贈与できるようになる。マスク氏自身のロックアップは本来2027年6月まで続く予定だった。",
+      "point": "会社による1株の寄付に加えて、マスク氏個人の上乗せ分も前倒しで実現する可能性が出てきた。",
+      "source": "Motley Fool（ロイター報道を引用）",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "musk-agents-bandwidth-1000x",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「AIエージェントで通信需要は1000倍超に」",
+      "summary": "マスク氏はXで、AIエージェントの普及によって通信帯域の需要が1000倍以上に増えるとの見方を示した。米Anthropicが社内で約4万3000のエージェントを常時稼働させているとしたブログ記事に反応したもの。",
+      "point": "Starlinkを、AI時代の通信基盤として売り込む姿勢がうかがえる。",
+      "source": "The Tribune（ANI配信）",
+      "url": "https://tribuneindia.com/news/business/musk-sees-starlink-opportunity-as-ai-agents-expected-to-drive-1000-fold-jump-in-bandwidth-demand",
+      "publishedAt": "2026-12-17"
+    }
+  ]
+}
