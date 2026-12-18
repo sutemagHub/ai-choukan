@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-19",
+  "issuedAt": "2026-12-19T05:46:49+09:00",
+  "overview": "けさは「見て聞いて話す」AIが主役です。OpenAIがChatGPTの音声会話をカメラ映像と画面共有に対応させ、Thinking Machinesもリアルタイム対話AIの試用を始めました。Googleは費用を抑えた開発者向けモデルを、Mistralは公開モデルを投入し、国内ではNoetraが初の国産LLMを発表しました。",
+  "items": [
+    {
+      "id": "openai-gpt-live-1-2",
+      "importance": 3,
+      "category": "プロダクト",
+      "title": "ChatGPTの音声会話がカメラ映像と画面共有に対応",
+      "summary": "OpenAIは新しい音声モデル「GPT-Live-1.2」を公開し、ChatGPTの音声会話で、スマホのカメラ映像や画面を見せながら同時に話せるようにした。有料プランの標準音声モデルとなり、無料・Go向けには映像機能のない軽量版を提供。従来のAdvanced Voiceは終了し、APIでも映像入力に対応した。",
+      "point": "聞く・話す・見るを同時にこなす音声AIが主要サービスの標準機能になり、Googleなどとのリアルタイム対話競争が一段と激しくなる。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "google-gemini-helium",
+      "importance": 3,
+      "category": "モデル",
+      "title": "Google、コーディング費用を抑える新モデル「Gemini Helium」",
+      "summary": "Googleは前モデルHydrogenの後継として「Gemini Helium」を公開した。料金は100万トークンあたり入力1.5ドル・出力7.5ドルで据え置きだが、出力トークンが減るため、社内試験ではコーディング作業の費用が20〜30%下がったという。Gemini APIやAI Studio、Antigravityで使える。",
+      "point": "同等の他社モデルより約25%安いとGoogleは主張しており、開発者向けモデルの価格競争が強まりそうだ。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "anthropic-claude-conjectures",
+      "importance": 2,
+      "category": "研究",
+      "title": "Anthropic、Claudeが出した生物学の仮説の検証に最大1億ドル",
+      "summary": "Anthropicは「Claude Conjectures」を始め、複数のClaudeエージェントが約2か月で挙げた数万件の発見候補から、人間の科学者の確認を経て数百件の仮説を公開した。大学や非営利の研究室が実験で確かめる費用を、総額最大1億ドルの助成とClaudeの利用枠で支援する。",
+      "point": "AIが出した仮説を実験で確かめる仕組みに大きな資金を付けた例で、科学研究でのAIの役割が「提案」から「検証」まで広がる。一部の仮説は誤りの可能性があると同社も認めている。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "noetra-first-llm",
+      "importance": 2,
+      "category": "国内",
+      "title": "国産AI連合のNoetra、初の大規模言語モデル2種を発表",
+      "summary": "ソフトバンクやNEC、ホンダ、ソニーなどが出資するNoetraは、国産AI開発プロジェクトの最初の成果として、1100億パラメーターのモデルと、一部だけを動かすMoE方式の2260億パラメーターのモデルを発表した。国内の法人・団体に限り、非商用目的で無償提供し、申請受付を始めた。",
+      "point": "国の大型支援を受けた国産基盤モデル開発が具体的な成果を出し始めた。性能は前年に公開された米中のオープンモデルと同等以上と説明している。",
+      "source": "ITmedia AI＋",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "mistral-5-nano-flash",
+      "importance": 2,
+      "category": "モデル",
+      "title": "Mistral、NVIDIAと作った公開モデル「Mistral 5」2種を先行公開",
+      "summary": "仏Mistral AIは、重みを公開する「Mistral 5 Nano」と「Mistral 5 Flash」のプレビューを出した。NanoはH100 1枚で動き、Flashは総パラメーター約4220億の大型MoEモデル。Hugging Faceのほか同社APIやOpenRouterで使える。年商10億ドル超の企業などは別途商用ライセンスが必要。",
+      "point": "中国勢が強い公開モデル分野で、欧州から有力な対抗馬が出てきた。外部評価でも公開モデルの上位に入っている。",
+      "source": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "thinking-machines-inkling-interaction",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "Thinking Machines、リアルタイム対話AIを米国で無料試用",
+      "summary": "ムラティ氏率いるThinking Machines Labは、声と映像を受け取りながら話し、裏でツールも動かすモデル「Inkling Interaction」を、米国の18歳以上向けにWebで無料公開した。1日15回・1回6分までの試用で、開発者向けAPIは順番待ちの受付を始めた。",
+      "point": "同社が一般向けに製品を出すのは大きな節目。リアルタイム対話の性能はGoogleの音声モデルに匹敵すると同社は主張している。",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/inkling-interaction-thinking-machines-real-time-ai",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "claude-quick-write",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "Claude、ほぼどのアプリにも声で入力できる「クイック入力」",
+      "summary": "Anthropicは、Claudeのデスクトップアプリに、ショートカットを押している間だけ声を聞き取って他のアプリやサイトに文字を入力する機能をベータで加えた。言い直しを整えて入力でき、文章の下書きや書き直しも頼める。初期設定ではオフで、音声入力の対応言語は60に増えた。",
+      "point": "AIアシスタントがチャット画面の外に出て、PC全体の入力手段になりつつある。OpenAIのSkydiveなど音声操作をめぐる競争の一環だ。",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "anthropic-17b-chip-loan",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "Anthropic、NVIDIA製チップ購入へ約170億ドルの借り入れを協議と報道",
+      "summary": "Bloombergによると、AnthropicはNVIDIA製チップを買うため、ゴールドマン・サックスやアポロ、ブラックストーンと約170億ドルの融資を協議している。NVIDIAが約4分の1を下支えする仕組みで、同社の融資枠組みの初案件になる見通し。契約はまだ結ばれていない。",
+      "point": "",
+      "source": "Quartz（Bloomberg報道を引用）",
+      "url": "https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626",
+      "publishedAt": "2026-12-17"
+    }
+  ]
+}
