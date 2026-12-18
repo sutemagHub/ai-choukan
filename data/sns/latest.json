@@ -1,147 +1,196 @@
 {
-  "date": "2026-12-17",
-  "issuedAt": "2026-12-17T11:23:00+09:00",
-  "overview": "世界では『アベンジャーズ／ドゥームズデイ』の公開週に入り、ロバート・ダウニー・Jr.の殿堂入りや中国での初日興行が引き続き最大の話題です。新作『ナルニア』予告編や英国の受信料改革、G20マイアミ首脳会議のミームも広がりました。アジアでは韓国の双子パンダの中国行き、日本ではVTuberの新メンバー発表やPHPの緊急更新が注目を集めています。",
+  "date": "2026-12-18",
+  "issuedAt": "2026-12-18T11:23:12+09:00",
+  "overview": "米国では『アベンジャーズ／ドゥームズデイ』と『デューン 砂の惑星 PART3』が同じ週末に公開され、評価と興行の行方に注目が集まっています。インドではシャー・ルク・カーン主演『King』の予告編が記録的な再生数を集め、日本ではSteamのウィンターセール開始や特急サンダーバード廃止方針が話題です。",
   "items": [
     {
-      "id": "doomsday-release-week",
+      "id": "doomsday-us-release",
       "rank": 1,
       "importance": 3,
       "category": "エンタメ",
-      "title": "『ドゥームズデイ』公開週、ダウニー・Jr.殿堂入りと中国初日興収",
-      "summary": "ロバート・ダウニー・Jr.さんがハリウッド殿堂の星を授与され、式典の場面が動画で拡散しました。中国では16日に公開され、初日の夕方までに興行収入2億元を超えたと報じられ、米国では18日の公開を前に関連ミームがTikTokやInstagramで広がっています。",
-      "point": "前日の初反応に続き、公開が始まったことで話題が世界各地に広がり、短尺動画でも最大級の再生の伸びになっています。",
-      "countries": ["米国", "中国", "シンガポール"],
-      "services": ["TikTok", "Instagram", "X", "Weibo"],
-      "source": "ABC7、新浪、Virlo",
-      "url": "https://abc7news.com/post/robert-downey-jr-receive-star-hollywood-walk-fame-ahead-avengers-doomsday-release/20111685/",
+      "title": "『ドゥームズデイ』北米公開、MCU最低の批評家スコアで議論",
+      "summary": "マーベル映画『アベンジャーズ／ドゥームズデイ』が12月18日に北米で公開されました。英国やフランス、オーストラリアなどでは先行公開済みで、ロッテントマトの批評家スコアは44％とMCU作品で最も低い水準に。北米の前売りは記録的とされ、評価と興行のずれをめぐる投稿がTikTokやInstagramで急増しています。",
+      "point": "シリーズ最大級の話題作で、厳しい批評と記録的な前売りという対照的な数字がファンの議論を呼んでいます。",
+      "countries": [
+        "米国",
+        "英国",
+        "シンガポール"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "Forbes、Virlo",
+      "url": "https://www.forbes.com/sites/carolinereid/2026/12/16/avengers-doomsday-becomes-lowest-rated-marvel-mcu-movie-on-rotten-tomatoes/",
       "publishedAt": "2026-12-16"
     },
     {
-      "id": "narnia-trailer-aslan",
+      "id": "king-trailer-record",
       "rank": 2,
       "importance": 3,
       "category": "エンタメ",
-      "title": "新作『ナルニア』予告編、アスランの声にメリル・ストリープ",
-      "summary": "グレタ・ガーウィグ監督の『ナルニア国物語／魔術師のおい』の予告編がNetflixから公開され、メリル・ストリープさんがアスランを演じることが明らかになりました。Xでは「Aslan」がトレンド入りし、TikTokでもファンの考察や反応動画が増えています。",
-      "point": "名作の映像化と意外な配役の組み合わせが、ファンの考察を呼んでいます。",
-      "countries": ["米国"],
-      "services": ["TikTok", "Instagram", "X"],
-      "source": "Virlo、trends24",
-      "url": "https://virlo.ai/trending/2026-12-16",
-      "publishedAt": "2026-12-16"
+      "title": "シャー・ルク・カーン主演『King』予告編、24時間で7120万回",
+      "summary": "インド映画『King』のヒンディー語版予告編が12月15日に公開され、YouTubeで24時間に約7120万回再生と、同じく主演作『Dunki』の記録を塗り替えました。複数プラットフォームの累計では2億回を超えたと発表されています。映画は12月24日に公開予定です。",
+      "point": "ボリウッドの予告編として過去最高の再生数で、公開前からファンの期待が爆発しています。",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "YouTube"
+      ],
+      "source": "ThePrint、Sacnilk",
+      "url": "https://theprint.in/entertainment/shah-rukh-khan-breaks-his-own-record-king-trailer-clocks-71-2-million-views-in-24-hours/3128929/",
+      "publishedAt": "2026-12-17"
     },
     {
-      "id": "uk-media-licence-150",
+      "id": "dune-part-three-release",
       "rank": 3,
       "importance": 2,
-      "category": "ニュース・社会",
-      "title": "英国、BBC受信料を年150ポンドの新制度へ",
-      "summary": "英国政府は、テレビの有無にかかわらず全世帯を対象とする年150ポンドの「ナショナル・メディア・ライセンス」を2028年1月から導入する方針を示しました。現行の受信料より安くなるとされ、TikTokやInstagramで解説や反応の動画が広がっています。",
-      "point": "多くの家庭の負担に関わる制度変更のため、英国の短尺動画で大きく再生されています。",
-      "countries": ["英国"],
-      "services": ["TikTok", "Instagram"],
-      "source": "LADbible、Virlo",
-      "url": "https://www.ladbible.com/news/uk-news/date-new-150-bbc-licence-fee-start-households-face-major-changes-969422-20261216",
-      "publishedAt": "2026-12-16"
+      "category": "エンタメ",
+      "title": "『デューン PART3』も同日公開、「時間の飛躍」に賛否",
+      "summary": "ドゥニ・ヴィルヌーヴ監督の三部作完結編『デューン 砂の惑星 PART3』が12月18日に米国で公開されました。先行した批評では映像の迫力がほぼ一致して称賛される一方、前作から20年後に飛ぶ物語の構成には評価が割れています。ドゥームズデイとの同日公開も話題です。",
+      "point": "大作2本が同じ週末にぶつかる異例の公開で、どちらを観るかという投稿が広がっています。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "IndieWire（Yahoo!エンタメ）、Virlo",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-first-reactions-055103801.html",
+      "publishedAt": "2026-12-03"
     },
     {
-      "id": "g20-miami-memes",
+      "id": "psg-intercontinental-cup",
       "rank": 4,
       "importance": 2,
-      "category": "ニュース・社会",
-      "title": "G20マイアミ首脳会議、記念撮影や会食の場面がミームに",
-      "summary": "米国が議長国を務めたG20首脳会議が14〜15日にマイアミ近郊で開かれました。首脳の記念撮影や会食の場面の切り抜きがTikTokやInstagramで広まり、シンガポールやオーストラリア、英国で関連動画の再生が伸びています。",
-      "point": "国際会議の映像が、各国の首脳の表情や立ち位置に注目したミームとして楽しまれています。",
-      "countries": ["シンガポール", "オーストラリア", "英国"],
-      "services": ["TikTok", "Instagram"],
-      "source": "DD India、Virlo",
-      "url": "https://ddindia.co.in/2026/12/world-leaders-gather-for-traditional-family-photograph-at-g20-summit-in-miami/",
+      "category": "スポーツ",
+      "title": "PSGがインターコンチネンタル杯制覇、サンダウンズに2－0",
+      "summary": "サッカーのFIFAインターコンチネンタルカップ決勝が12月16日にカタールで行われ、パリ・サンジェルマンが南アフリカのマメロディ・サンダウンズを2－0で破りました。フェラン・トーレス選手の先制点に続き、19歳のケンタン・ンジャントゥ選手が追加点を挙げています。",
+      "point": "欧州王者とアフリカ王者の対戦で、19歳の若手のゴールが注目されています。",
+      "countries": [
+        "フランス",
+        "南アフリカ"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "ロイター（The Star）",
+      "url": "https://www.thestar.com.my/sport/football/2026/12/17/soccer-psg-prove-winning-habit-runs-deep-with-another-intercontinental-cup-triumph",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "steam-winter-sale",
+      "rank": 5,
+      "importance": 2,
+      "category": "テクノロジー",
+      "title": "Steamウィンターセール開始、10年の「殿堂」投票も",
+      "summary": "PCゲーム配信のSteamで、ウィンターセールが日本時間12月18日未明に始まりました。2027年1月4日までの18日間です。今年のSteam Awardsには歴代の年間大賞作から過去10年の最高作を選ぶ新部門が加わり、日本のSNSでも割引情報や投票の話題が相次いでいます。",
+      "point": "年末恒例の大型セールに加え、歴代名作が競う新しい投票部門が関心を集めています。",
+      "countries": [
+        "日本",
+        "米国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "The Loadout、Yahoo!リアルタイム検索",
+      "url": "https://theloadout.com/steam-winter-sale-2026-dates-hall-of-fame",
       "publishedAt": "2026-12-15"
     },
     {
-      "id": "ishowspeed-guiyang",
-      "rank": 5,
-      "importance": 2,
-      "category": "ネット文化",
-      "title": "IShowSpeedさんが中国・貴陽で配信、子どもとバク転対決",
-      "summary": "米国の人気配信者IShowSpeedさんがアジアツアー第2弾で中国を訪れ、貴州省貴陽市で曲芸を学ぶ子どもたちとバク転を競う場面を配信しました。切り抜き動画がXやTikTokで拡散し、中国語を交えたやりとりも注目されています。",
-      "point": "海外の人気配信者が中国の地方都市を訪れる様子が、国をまたいで視聴されています。",
-      "countries": ["中国", "シンガポール"],
-      "services": ["YouTube", "TikTok", "X"],
-      "source": "Virlo、IBTimes UK",
-      "url": "https://www.ibtimes.co.uk/ishowspeed-mandarin-second-china-tour-1837290",
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "id": "rui-hui-bao-farewell",
+      "id": "meloni-daughter-drawing",
       "rank": 6,
       "importance": 2,
       "category": "ネット文化",
-      "title": "韓国の双子パンダ、ルイバオとフイバオが中国へ",
-      "summary": "韓国のエバーランドで生まれた双子のパンダ、ルイバオとフイバオが中国へ移ることになり、15日にお別れの式が行われました。韓国のネット掲示板では、別れを惜しむファンの投稿や関連の話題が人気記事に並んでいます。",
-      "point": "生まれた時から見守ってきたファンが多く、別れを惜しむ声が広がっています。",
-      "countries": ["韓国"],
-      "services": ["ネット掲示板"],
-      "source": "Korea Times、YTN",
-      "url": "https://koreatimes.co.kr/lifestyle/people-events/20261208/everland-to-hold-farewell-event-for-beloved-panda-twins",
+      "title": "伊首相の娘の絵を李大統領が紹介、K-POPファンと話題",
+      "summary": "韓国の李在明大統領が、G20首脳会議の場でイタリアのメローニ首相から、K-POPファンだという首相の娘が描いた絵を受け取ったとXに投稿しました。首脳同士の和やかなやり取りとして、韓国とイタリアを中心に反響が広がっています。",
+      "point": "K-POP人気が首脳外交の場にまで届いたエピソードとして親しまれています。",
+      "countries": [
+        "韓国",
+        "イタリア"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Open",
+      "url": "https://open.online/2026/12/15/figlia-meloni-corea-del-sud-kpop-disegno-g20",
       "publishedAt": "2026-12-15"
     },
     {
-      "id": "im-with-you-slow-motion",
+      "id": "thunderbird-to-end",
       "rank": 7,
       "importance": 2,
-      "category": "ネット文化",
-      "title": "TikTokでアヴリル・ラヴィーン曲のスロー歩き動画が流行",
-      "summary": "アヴリル・ラヴィーンさんの「I'm With You」に合わせ、人通りの多い場所でミュージックビデオのようにスローモーションで歩く動画がTikTokで広がっています。参加する投稿者が1週間で大きく増え、1千万回を超えて再生された例もあります。",
-      "point": "身近な場所で手軽にまねでき、懐かしい曲との組み合わせが受けています。",
-      "countries": ["米国"],
-      "services": ["TikTok"],
-      "source": "Virlo",
-      "url": "https://virlo.ai/trends/avril-lavigne-im-with-you-slow-motion",
-      "publishedAt": "2026-12-16"
+      "category": "ニュース・社会",
+      "title": "特急サンダーバード、北陸新幹線の大阪延伸で廃止へ",
+      "summary": "JR西日本が、北陸新幹線が新大阪まで延びた時点で大阪と北陸を結ぶ特急「サンダーバード」を廃止する方針を示したと、北陸や新潟の地方紙が報じました。湖西線はJRが維持する見通しで、SNSでは長年親しまれた列車との別れを惜しむ声が出ています。",
+      "point": "関西と北陸を結ぶ看板特急の行方として、鉄道ファンや沿線の利用者が反応しています。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "福井新聞、新潟日報、北日本新聞",
+      "url": "https://www.fukuishimbun.co.jp/articles/-/2775171",
+      "publishedAt": "2026-12-17"
     },
     {
-      "id": "anesthesia-english-teacher",
+      "id": "woolworths-online-halt",
       "rank": 8,
-      "importance": 1,
-      "category": "ネット文化",
-      "title": "麻酔から覚めた男性が流ちょうな英語、動画が話題",
-      "summary": "中国・南京の病院で手術を受けた英語教師の男性が、全身麻酔から覚める際に流ちょうな英語で話す様子の動画が拡散しました。本人は覚えていないと話しており、海外メディアも取り上げています。",
-      "point": "",
-      "countries": ["中国", "インド"],
-      "services": ["X"],
-      "source": "The Sunday Guardian",
-      "url": "https://sundayguardianlive.com/trending/watch-video-chinese-man-wakes-up-from-anaesthesia-speaking-fluent-english-forgets-everything-later-viral-clip-leaves-internet-amused-337115/",
+      "importance": 2,
+      "category": "経済",
+      "title": "豪ウールワース、サイバー攻撃でネット販売を年明けまで停止",
+      "summary": "オーストラリアのスーパー大手ウールワースは12月16日、2度の不正侵入を受けてネット通販の停止を年明けまで続けると発表しました。約1400万件の顧客記録が閲覧されたものの、カード情報やパスワードは流出していないとしています。年末の買い物への影響が話題です。",
+      "point": "クリスマス商戦のさなかに生活に身近なサービスが止まり、利用者の関心が高まっています。",
+      "countries": [
+        "オーストラリア",
+        "ニュージーランド"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "Just Food、Virlo",
+      "url": "https://www.just-food.com/news/woolworths-cyberattack-halts-online-orders/",
       "publishedAt": "2026-12-16"
     },
     {
-      "id": "momosuzu-family-audition",
+      "id": "doomsday-rdj-meme",
       "rank": 9,
       "importance": 1,
       "category": "ネット文化",
-      "title": "ホロライブ桃鈴ねねさんの「桃鈴家オーディション」に新メンバー",
-      "summary": "VTuberの桃鈴ねねさんの企画「桃鈴家オーディション」で、すうちゃんとつづりちゃんの加入が発表されました。配信中のねねさんの発言も話題になり、日本のXで関連の投稿が相次いでいます。",
+      "title": "TikTokで「ドゥームズデイ」インタビューの口パクが流行",
+      "summary": "ロバート・ダウニー・Jr.さんが映画のタイトルを繰り返すインタビュー音声に合わせて口パクし、「周りは興味がないのに自分だけ夢中な話題」を表すミームがTikTokで流行しています。この1週間で560人以上のクリエイターが投稿しました。",
       "point": "",
-      "countries": ["日本"],
-      "services": ["X", "YouTube"],
-      "source": "Yahoo!リアルタイム検索",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/404bb8c467cd4d678beafc9161d35bf3-1797433500",
+      "countries": [
+        "英語圏"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "Virlo",
+      "url": "https://virlo.ai/trends",
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "php-critical-update",
+      "id": "korean-air-asiana",
       "rank": 10,
       "importance": 1,
-      "category": "テクノロジー",
-      "title": "PHPの重要なセキュリティ更新、今夜公開予定",
-      "summary": "ウェブ開発で広く使われるPHPで、深刻度「Critical」とされるセキュリティ更新が日本時間の今夜に公開される予定と伝えられ、日本の開発者の間で対応の準備や懸念の投稿が広がっています。",
+      "category": "経済",
+      "title": "大韓航空とアシアナ航空が統合、新体制で始動",
+      "summary": "大韓航空によるアシアナ航空の統合が12月17日付で完了しました。買収合意から約6年を経ての一本化で、韓国のその日の主要ニュースとして広く取り上げられました。提携先の米デルタ航空も祝意を表しています。",
       "point": "",
-      "countries": ["日本"],
-      "services": ["X"],
-      "source": "Yahoo!リアルタイム検索",
-      "url": "https://search.yahoo.co.jp/realtime/search/matome/49e16c6bc0ae44edb553a838bfc0bece-1797469200",
-      "publishedAt": "2026-12-17"
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Delta News Hub、KoreaTalk",
+      "url": "https://news.delta.com/delta-congratulates-korean-air-completion-asiana-integration-marking-new-chapter-delta-korean-air",
+      "publishedAt": "2026-12-15"
     }
   ]
 }
