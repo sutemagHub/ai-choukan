@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-20",
+  "issuedAt": "2026-12-20T05:46:39+09:00",
+  "overview": "けさはAIの「速さ」への歯止めが焦点です。AnthropicがClaudeにAIの事前学習研究を手伝わせない方針を打ち出し、DeepMindの安全性研究者は開発減速を訴えて退社しました。一方でMetaは高性能な公開モデルを出し、Perplexityはコーディング分野に参入、Anthropic株は時価総額2.1兆ドルに達しました。",
+  "items": [
+    {
+      "id": "anthropic-pretraining-safeguards",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Anthropic、次期OpusでAIの事前学習研究への協力を拒否へ",
+      "summary": "Anthropicは次の主力モデルOpusで、学習データやトークナイザー、モデル構造、最適化手法など大規模言語モデルの事前学習に関わる依頼を断る仕組みを導入すると明らかにした。次の大規模学習を少なくとも6週間遅らせ、新モデルを後継の開発に使う前に14日間待つ運用も試していると報じられた。",
+      "point": "AIがAI自体の開発を急加速させる「自己改良」への歯止めを、開発企業が自社製品で初めて具体化した形で、他社の追随や競争への影響が注目される。",
+      "source": "CNBC（Reuters報道）",
+      "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "meta-muse-glimmer-1-5",
+      "importance": 3,
+      "category": "モデル",
+      "title": "Meta、30Bの公開モデル「Muse Glimmer 1.5」をApache 2.0で",
+      "summary": "Metaは300億パラメータの公開重みモデル「Muse Glimmer 1.5」をApache 2.0ライセンスで公開した。画像・動画入力と約100万トークンの文脈に対応し、手元のMacや消費者向けGPU1枚で動かせる。第三者評価のArtificial Analysisは、40B未満の公開モデルで最高のスコアだとしている。",
+      "point": "商用利用しやすいライセンスで高性能な中型モデルが出たことで、ローカルで動くコーディング・エージェントの選択肢が広がる。",
+      "source": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "openai-research-oversight-study",
+      "importance": 2,
+      "category": "研究",
+      "title": "OpenAI調査、研究者はAIエージェントの判断を把握しきれず",
+      "summary": "OpenAIは、社内研究でCodexが下した実験設計上の判断を研究者がどこまで把握しているかを測った調査を公開した。94人への質問では、特に重要な判断についての正答率が約5割にとどまり、Codexが最終回答で明かした判断も半分弱だった。",
+      "point": "AIに研究を任せる比重が増すなか、人間が監督できている状態をどう保つかを数字で示した点で、安全性議論の基礎資料になる。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "perplexity-for-engineering",
+      "importance": 2,
+      "category": "開発者",
+      "title": "Perplexity、作業中にモデルを切り替えるコーディングAI",
+      "summary": "Perplexityはコーディング・エージェント「Perplexity for Engineering」をMacアプリとCLIで提供開始した。作業の途中で複数社のモデルを切り替えられ、手元のPC・リモートサーバー・クラウドのどこでも動く。レビュー役などを常駐させる「Teammates」機能も備える。",
+      "point": "検索の会社がClaude CodeやCodex、Cursorがひしめく開発者向け市場に本格参入し、競争がさらに激しくなる。",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "neel-nanda-leaves-deepmind",
+      "importance": 2,
+      "category": "安全性",
+      "title": "DeepMindの解釈可能性責任者が退社、開発減速を訴え",
+      "summary": "Google DeepMindで解釈可能性チームを率いたニール・ナンダ氏が退社し、AI評価の非営利団体METRに移ると表明した。安全性の研究が開発の速さに追いついていないとして、各国政府にAI開発を減速させる行動を求めた。Googleはコメントを控えている。",
+      "point": "大手研究所の安全性研究の中心人物が公に警鐘を鳴らして離れたことで、開発速度をめぐる議論が強まりそうだ。",
+      "source": "Gujarat Samachar",
+      "url": "https://english.gujaratsamachar.com/news/science-technology/indian-origin-ai-scientist-neel-nanda-quits-google-deepmind-warns-of-ai-chernobyl-45663571863",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "lutnick-deepseek-entity-list",
+      "importance": 2,
+      "category": "政策",
+      "title": "米商務長官、DeepSeekの禁輸リスト入りは通商チームが阻止と証言",
+      "summary": "ラトニック米商務長官は上院銀行委員会で、関係省庁の委員会がDeepSeekと中国の半導体メモリー大手CXMTをエンティティ・リストに加えるよう勧告したが、中国との交渉を進める通商チームが反対したため見送ったと述べた。委員長は責任転嫁だと批判し、追加の公聴会を開くとした。",
+      "point": "中国のAI企業への輸出規制が通商交渉と天秤にかけられている実態が表に出て、今後の規制の行方に影響しうる。",
+      "source": "U.S. News（Reuters）",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-17/lutnick-blames-trumps-trade-team-for-shelving-blacklisting-of-chinese-firms",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "anthropic-market-cap-2-1t",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "Anthropic株が急伸、時価総額は約2.1兆ドルに",
+      "summary": "Anthropicの株価は18日に12%超上昇して上場来高値で取引を終え、時価総額は約2.1兆ドルに達した。11月19日にナスダックへ上場した同社は、21日からナスダック100指数に組み入れられる予定で、指数連動資金の買いも見込まれている。",
+      "point": "上場1か月で時価総額が倍近くに膨らみ、AI企業への投資熱の強さを示す一方、収益化への懐疑も根強い。",
+      "source": "News.Az",
+      "url": "https://news.az/news/anthropic-shares-reach-new-high-as-valuation-tops-2-trillion",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "anthropic-reseller-japan",
+      "importance": 1,
+      "category": "国内",
+      "title": "Claudeの再販制度が日本で始動、NECや野村総研など5社",
+      "summary": "AnthropicはClaudeを販売代理店経由で提供する再販プログラムを日本と韓国で始めた。日本ではクラスメソッド、KDDIアイレット、NEC、野村総合研究所、サーバーワークスの5社が参加し、円建て・日本語での契約が可能になる。",
+      "point": "",
+      "source": "Channel Dive",
+      "url": "https://www.channeldive.com/news/anthropic-adds-resellers-to-claude-partner-network/885966/",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "amazon-vistra-smr",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "Amazon、原発敷地に小型炉12基を支援する計画と報道",
+      "summary": "Bloombergが確認した資料によると、Amazonは米ペンシルベニア州にあるVistraのビーバーバレー原発でX-energy製の小型モジュール炉12基（最大96万kW）を支援する計画だ。既存原発からの20年間の電力購入も求めているとされるが、正式な合意は発表されていない。",
+      "point": "",
+      "source": "POWER Magazine",
+      "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "meta-muse-realtime-voice-api",
+      "importance": 1,
+      "category": "開発者",
+      "title": "Meta、音声対話モデル「Muse Realtime Voice」を開発者に開放",
+      "summary": "MetaはMuseアシスタントの音声対話モデルを、Meta Model APIやLiveKit、Pipecat経由で開発者向けに提供し始めた。料金は1分あたり約0.02ドルで、200種類以上の声を選べる。性能ではGoogleのGemini Liveに及ばないが、価格の安さを打ち出している。",
+      "point": "",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
+      "publishedAt": "2026-12-17"
+    }
+  ]
+}
