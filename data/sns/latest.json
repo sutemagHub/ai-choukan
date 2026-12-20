@@ -1,147 +1,193 @@
 {
-  "date": "2026-12-19",
-  "issuedAt": "2026-12-19T11:21:48+09:00",
-  "overview": "『アベンジャーズ／ドゥームズデイ』が北米で前夜祭興収の記録を塗り替える一方、中国では評価が割れ、公開週の話題が世界のSNSを引き続き席巻しています。米国ではW杯放映権のNetflix独占に議論が広がり、中国では春節番組のマスコット、日本では「ちいかわ」コラボグッズの発売が話題になりました。",
+  "date": "2026-12-20",
+  "issuedAt": "2026-12-20T11:22:54+09:00",
+  "overview": "日本では18日夜の北海道東方沖地震と後発地震への備えが最大の話題で、台湾や韓国でも関心を集めています。海外では米国の保険大手幹部殺害事件の判決やフランスの物価高デモが注目され、今夜のM-1決勝、大手各社のAI新モデル、年末のミーム振り返りなども盛り上がっています。",
   "items": [
     {
-      "id": "doomsday-preview-record",
+      "id": "hokkaido-quake",
       "rank": 1,
       "importance": 3,
-      "category": "エンタメ",
-      "title": "『ドゥームズデイ』前夜祭で史上最高、中国では評価下落",
-      "summary": "18日に北米公開された『アベンジャーズ／ドゥームズデイ』は木曜夜の先行上映で7500万ドルを稼ぎ、前夜祭の記録を更新したと報じられました。初週末は3億6000万〜3億8000万ドルの予測です。一方、中国では初日以降に興収が大きく落ち、評価サイトの点数も下がったことがWeiboで話題になっています。",
-      "point": "記録的な興行と賛否の分かれる評価という対照的な反応が、国ごとに異なる形でSNSに表れています。",
-      "countries": ["米国", "中国"],
-      "services": ["X", "Weibo"],
-      "source": "Laughing Place（Deadline引用）、新浪",
-      "url": "https://www.laughingplace.com/disney-entertainment/avengers-doomsday-box-office/",
-      "publishedAt": "2026-12-18"
+      "category": "ニュース・社会",
+      "title": "北海道東方沖でM7.2の地震、1週間の警戒呼びかけ",
+      "summary": "18日午後9時55分ごろ北海道東方沖を震源とするM7.2の地震があり、別海町で震度5強を観測。津波の心配はないとされたが、気象庁などは19日未明に「後発地震注意情報」を出し、7道県182市町村に1週間程度の備えを呼びかけた。地震直後から揺れの報告や備えの確認が国内外のSNSで相次いでいる。",
+      "point": "同様の注意情報は今回で3回目。日本旅行の多い台湾や、隣国の韓国でも検索・話題の上位に入った。",
+      "countries": [
+        "日本",
+        "台湾",
+        "韓国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "中央通訊社（台湾）、ETtoday、韓国リアルタイム検索集計",
+      "url": "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "fifa-netflix-us-rights",
+      "id": "mangione-sentence",
       "rank": 2,
       "importance": 3,
-      "category": "スポーツ",
-      "title": "2030・34年W杯の米国放映権、Netflixが独占",
-      "summary": "FIFAは17日、2030年と2034年の男子W杯について、米国での英語・スペイン語の放映権をNetflixが独占すると発表しました。全104試合が配信の対象で、無料放送への再許諾は行わない方針と報じられています。米国では「有料の壁」をめぐる議論が広がり、議員らが代表戦や決勝の無料放送を求めています。",
-      "point": "世界最大のスポーツ大会が配信サービス中心になる転換点として、視聴のしやすさをめぐる議論を呼んでいます。",
-      "countries": ["米国"],
-      "services": ["X"],
-      "source": "Geo News",
-      "url": "https://www.geo.tv/latest/695628-fifa-sells-us-world-cup-rights-to-netflix-sparking-paywall-backlash",
-      "publishedAt": "2026-12-18"
+      "category": "ニュース・社会",
+      "title": "米保険大手幹部殺害事件、マンジョーネ被告に禁錮35年超",
+      "summary": "2024年にユナイテッドヘルスケアのブライアン・トンプソンさんがニューヨークで殺害された事件で、連邦裁判所は19日、ルイージ・マンジョーネ被告に35年を超える禁錮刑を言い渡した。事件当初から米国のSNSで大きな関心を集めてきた裁判で、判決を受けて反応が広がっている。",
+      "point": "医療保険制度をめぐる議論とも結び付けて語られてきた事件で、量刑の行方が注目されていた。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Euronews、ABC News",
+      "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "popmart-spring-gala-mascot",
+      "id": "france-cost-of-living-protest",
       "rank": 3,
       "importance": 2,
-      "category": "経済",
-      "title": "ポップマートの「星星人」が春節番組のマスコットに",
-      "summary": "中国中央テレビは17日、2027年の春節番組「春晩」のマスコット3体を発表し、そのうち1体がポップマートのキャラクター「星星人」でした。中国のデザイナートイが春晩のマスコットになるのは初めてです。関連ワードがWeiboのトレンド上位に入り、ブラインドボックスの転売価格が上がったとも報じられています。",
-      "point": "国民的番組と人気トイブランドの組み合わせが、ファンと投資的な関心の両方を集めています。",
-      "countries": ["中国"],
-      "services": ["Weibo"],
-      "source": "新浪",
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xgla.html",
-      "publishedAt": "2026-12-18"
+      "category": "ニュース・社会",
+      "title": "フランスで物価高への抗議、全国で7万3000人",
+      "summary": "19日、物価高に抗議する集会がフランス各地であり、政府発表で約7万3000人が参加、662人が拘束された。パリではデモ行進が禁止され、集会のみが認められた。参加の呼びかけはSNSを通じて広がり、当局は約7万人の警察官らを動員した。",
+      "point": "クリスマス直前の動員で、SNS発の呼びかけに当局が警戒を強めた点も注目された。",
+      "countries": [
+        "フランス"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "ICI（旧France Bleu）、Sortiraparis",
+      "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012",
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "baby-monkey-pablito",
+      "id": "m1-grandprix-2026",
       "rank": 4,
       "importance": 2,
-      "category": "ネット文化",
-      "title": "ぬいぐるみを抱く子ザル「パブリート」に注目",
-      "summary": "メキシコ・イラプアト動物園で11月に生まれたクモザルの赤ちゃん「パブリート」が、ぬいぐるみにしがみつく動画で話題になっています。動物園がInstagramに投稿したもので、今月亡くなった市川市動植物園のニホンザル「パンチ」を思い出すという声も多く寄せられています。",
-      "point": "世界中で愛されたパンチの記憶と重なり、国境を越えて共感が広がっています。",
-      "countries": ["メキシコ"],
-      "services": ["Instagram"],
-      "source": "Asianet Newsable",
-      "url": "https://newsable.asianetnews.com/world/mexico-baby-monkey-pablito-viral-video-punch-articleshow-telqxms",
-      "publishedAt": "2026-12-18"
+      "category": "エンタメ",
+      "title": "『M-1グランプリ2026』決勝がきょう、過去最多1万2663組",
+      "summary": "漫才日本一を決める『M-1グランプリ2026』の決勝が20日夜に放送される。エントリーは過去最多の1万2663組で、真空ジェシカ、ミキ、アインシュタインなど9組に敗者復活の1組を加えた10組が優勝賞金1000万円を争う。前日から予想や応援の投稿がXで盛り上がっている。",
+      "point": "年末恒例の大型お笑い番組で、出場組の顔ぶれや審査員をめぐる予想が飛び交っている。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "テルコさんブログ（番組情報まとめ）、ライブドアニュース",
+      "url": "https://terukosan.com/m1-grand-prix-2026-final-cast-20261220/",
+      "publishedAt": "2026-12-15"
     },
     {
-      "id": "chiikawa-seven-eleven-goods",
+      "id": "cfp-iowa-tennessee",
       "rank": 5,
       "importance": 2,
-      "category": "ネット文化",
-      "title": "セブン限定「ちいかわ」グッズ第2弾、完売報告相次ぐ",
-      "summary": "セブン‐イレブンで18日、「ちいかわ」コラボ雑貨の第2弾としてカフェカップ型ポーチや中華まん風ケース付きエコバッグが発売されました。通販は1人1点の制限付きで、Xでは店頭や通販での売り切れ報告や入手報告が相次ぎました。",
-      "point": "人気キャラクターの限定品として、発売日の争奪戦そのものが話題になっています。",
-      "countries": ["日本"],
-      "services": ["X"],
-      "source": "グルメ Watch、Yahoo!リアルタイム検索",
-      "url": "https://gourmet.watch.impress.co.jp/docs/news/2165386.html",
-      "publishedAt": "2026-12-17"
+      "category": "スポーツ",
+      "title": "大学アメフトPO、アイオワが1点差で番狂わせ　父子の場面に共感",
+      "summary": "米大学フットボールのプレーオフ1回戦で19日、11位アイオワが6位テネシーを25－24で破った。勝利を左右する場面でパスを落としたテネシーのブレイロン・ステイリー選手を、試合後に父親が抱きしめる映像が拡散。元NFLのロバート・グリフィン3世さんがXで共有し、励ましの声が広がった。",
+      "point": "勝敗を超えた親子の姿に、ライバル校のファンからも温かい反応が寄せられている。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/cfb/robert-griffin-iii-braylon-staley-tennessee-121926/",
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "epstein-files-veto-override",
+      "id": "ai-model-releases-week",
       "rank": 6,
       "importance": 2,
-      "category": "ニュース・社会",
-      "title": "米議会、エプスタイン文書法案で大統領の拒否権を覆す",
-      "summary": "米議会は、エプスタイン氏関連文書の公開を求める法案に対するトランプ大統領の拒否権を覆しました。上院の採決は98対1でした。米国のSNSで大きく取り上げられています。",
-      "point": "超党派の大差で拒否権が覆されたことが注目されています。",
-      "countries": ["米国"],
-      "services": ["X"],
-      "source": "Everything Briefing",
-      "url": "https://everythingbriefing.substack.com/p/ai-warnings-veto-override-and-todays",
-      "publishedAt": "2026-12-18"
+      "category": "テクノロジー",
+      "title": "Google・OpenAI・Metaが新AIモデルを相次ぎ発表",
+      "summary": "今週はGoogle、OpenAI、Metaが新しいAIモデルを続けて公開し、海外メディアは「ファウンデーション・フライデー」と呼んで紹介した。同じ週にはAI企業が安全性を重視して研究体制を見直す動きも中国メディアなどで大きく伝えられ、開発競争と安全性の両面に関心が集まっている。",
+      "point": "年末に大手の発表が集中し、性能比較や使い分けの投稿が相次いでいる。",
+      "countries": [
+        "米国",
+        "中国"
+      ],
+      "services": [
+        "X",
+        "Reddit"
+      ],
+      "source": "SiliconANGLE、CNET（AI News Digest経由）、新浪ニュース",
+      "url": "https://aienews.org/digest/2026-12-19/",
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "kpop-album-sales-100m",
+      "id": "cnn-memes-of-2026",
       "rank": 7,
       "importance": 2,
-      "category": "エンタメ",
-      "title": "2026年のK-POPアルバム販売、韓国で1億枚超え",
-      "summary": "韓国でのK-POPアルバム販売枚数が2026年に1億枚を超えたと報じられました。BTSのアルバム「Arirang」が押し上げたとされ、年末の総括としてファンの間で話題になっています。",
-      "point": "BTSの活動再開がもたらした効果を数字で示すニュースとして、ファンが成果を共有しています。",
-      "countries": ["韓国"],
-      "services": ["X"],
-      "source": "Korea Times（KoreaTalk 見出し集）",
-      "url": "https://www.koreatalk.net/issue/?mod=document&uid=2207",
-      "publishedAt": "2026-12-18"
+      "category": "ネット文化",
+      "title": "CNNが「今年のミーム23選」、英語とスペイン語で公開",
+      "summary": "CNNは19日、2026年にネットを沸かせたミームやバズった瞬間23件をまとめた年末企画を英語版とスペイン語版で公開し、米国各地の地方局サイトにも一斉に転載された。1年のネット文化を振り返る記事として各地で共有されている。",
+      "point": "1年のネット文化を振り返る企画で、米国と中南米のスペイン語圏の両方に届いている。",
+      "countries": [
+        "米国",
+        "中南米"
+      ],
+      "services": [
+        "X",
+        "TikTok"
+      ],
+      "source": "CNN（KVIA、KRDOなど転載）",
+      "url": "https://krdo.com/news/2026/12/19/23-memes-and-viral-moments-that-set-the-internet-on-fire-this-year/",
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "google-core-update-done",
+      "id": "beijing-humanoid-robots",
       "rank": 8,
       "importance": 2,
       "category": "テクノロジー",
-      "title": "Google検索の12月コアアップデートが完了",
-      "summary": "Googleは18日、12月の検索コアアップデートの展開が完了したと発表しました。全言語・全世界が対象で、長く複雑な検索への対応などが改善点とされています。サイト運営者の間では順位変動の報告が共有されています。",
-      "point": "検索順位は多くのサイトのアクセスに直結するため、運営者の関心が集まっています。",
-      "countries": ["世界各地"],
-      "services": ["X"],
-      "source": "Search Engine Roundtable",
-      "url": "https://seroundtable.com/google-december-2026-core-update-done-42784.html",
-      "publishedAt": "2026-12-18"
+      "title": "北京で人型ロボット会議、2027年ハーフマラソンも予告",
+      "summary": "北京市の亦荘で19日、人型ロボットの産業会議が開かれた。2027年4月18日に人型ロボットのハーフマラソンを開く計画も示され、工業情報化省など10部門は2028年までに主要標準を100件以上整える指針を出した。中国のネットのホットトピックに並んでいる。",
+      "point": "中国では人型ロボットの実用化や大会が身近な話題になっており、関連ニュースへの関心が高い。",
+      "countries": [
+        "中国"
+      ],
+      "services": [
+        "新浪"
+      ],
+      "source": "新浪ニュース「互聯網熱点小時報」",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xity.html",
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "2027-im-ready-trend",
+      "id": "good-partner-2-ep10",
       "rank": 9,
       "importance": 1,
-      "category": "ネット文化",
-      "title": "「2027、準備はできてる」来年の抱負を語る動画が流行",
-      "summary": "テイト・マクレーの曲「Housewife」に合わせて、来年かなえたいことを宣言する短い動画が広がっています。年末ならではの流行として、インドのSNSトレンドまとめでも取り上げられました。",
+      "category": "エンタメ",
+      "title": "韓国ドラマ『グッドパートナー2』第10話が検索1位に",
+      "summary": "韓国SBSの法廷ドラマ『グッドパートナー2』第10話が放送され、判決の行方や主人公チャ・ウンギョンの実の父親をめぐる展開が話題に。19日の韓国のリアルタイム検索で1位となり、10時間以上上位にとどまった。",
       "point": "",
-      "countries": ["インド"],
-      "services": ["Instagram"],
-      "source": "Social Ketchup",
-      "url": "https://www.socialketchup.in/whats-trending/trends-roundup-12921449",
-      "publishedAt": "2026-12-18"
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "韓国のリアルタイム検索"
+      ],
+      "source": "dima.tools（韓国リアルタイム検索の記録）",
+      "url": "https://dima.tools/trending/2026-12-19/",
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "krillion-trivia-game",
+      "id": "cat-christmas-tree-topper",
       "rank": 10,
       "importance": 1,
       "category": "ネット文化",
-      "title": "珍しい答えほど高得点、雑学ゲーム「Krillion」が人気",
-      "summary": "7ラウンドで構成される雑学ゲーム「Krillion Unlimited」が話題です。ほかの人が思いつかないような答えほど得点が高くなる仕組みで、遊んだ結果を紹介する投稿が増えています。",
+      "title": "ツリーのてっぺんに猫、Instagram動画が人気",
+      "summary": "飾り付けたクリスマスツリーを猫のルパートがよじ登り、頂上から枝をつたってずり落ちてくる動画がInstagramで人気に。「星の代わりに猫が乗っている」といったコメントが集まり、海外メディアの「きょうのバズ動画」にも選ばれた。",
       "point": "",
-      "countries": ["インド"],
-      "services": ["Instagram"],
-      "source": "Social Ketchup",
-      "url": "https://www.socialketchup.in/whats-trending/trends-roundup-12921449",
-      "publishedAt": "2026-12-18"
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "Instagram"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-19-2026-this-beautifully-decorated-christmas-tree-has-cat-tastic-topper-3544111",
+      "publishedAt": "2026-12-19"
     }
   ]
 }
