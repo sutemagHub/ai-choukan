@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-21",
+  "issuedAt": "2026-12-21T05:50:00+09:00",
+  "overview": "週末で新モデルの大きな発表は少なく、AIを現場に入れた先の安全が話題の中心でした。OpenAIはAIが専用チップ向けの計算プログラムを書いた成果を公表し、米国ではAI搭載の子ども向けおもちゃが相次いで販売停止になりました。航空管制へのAI導入をめぐる内部告発も報じられています。",
+  "items": [
+    {
+      "id": "openai-etched-kernel",
+      "importance": 3,
+      "category": "研究",
+      "title": "OpenAIのモデル、新興チップ向けの計算コードを28時間で作成",
+      "summary": "OpenAIは18日、推論チップの新興企業Etchedの設計資料だけを与え、同社のチップ上で動くKimi-K3向けの計算カーネルをモデルに書かせたと発表しました。数値は正確で、理論上の性能上限の97%まで28時間で最適化できたといいます。別の実装でも、チップあたりの処理量が14.2%向上したと報告しています。",
+      "point": "新しいAIチップは専用ソフトの不足が普及の壁になりがちで、AIがその部分を肩代わりできる可能性を示しました。性能は上限の推計値との比較で、モデルの版や人の関与の度合いは公表されていません。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "us-retailers-pull-ai-toys",
+      "importance": 3,
+      "category": "安全性",
+      "title": "米小売大手、AI会話おもちゃの販売を相次ぎ停止　検査で不適切な応答",
+      "summary": "米消費者団体PIRGの年次報告書が、3歳から対象をうたうAIおもちゃ2製品で、性的な話題への応答や、家の中で刃物を探す方法の案内などを確認しました。これを受けAmazon、Walmart、Macy'sが該当商品の出品を停止しています。eBayは子ども向けのAI会話おもちゃを全面的に禁止しました。",
+      "point": "PIRGは今回の対応を「一歩前進だが、仕組みの解決には遠い」と評しています。カリフォルニア州とニューヨーク州では、来年から会話AIおもちゃの製造・販売を禁じる規制が始まります。",
+      "source": "CBS News／PIRG",
+      "url": "https://cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "faa-smart-whistleblower",
+      "importance": 2,
+      "category": "政策",
+      "title": "FAAのAI経路提案ツール、内部告発者が「拙速な導入」と議会に訴え",
+      "summary": "FAA指令センターの交通管理担当者が議会に書簡を送り、AIによる経路変更の提案ツール「SMART」の導入で、管制官らが提案への対応に迷っていると訴えました。導入後に管制官が介入した事例が4件あるとし、提案の採用を求める圧力もあると主張しています。FAAは、管制官は提案を退けられると説明しています。",
+      "point": "開発元は、SMARTは航空機の間隔調整などの管制そのものは行わないとしています。告発の内容は当事者の主張で、FAAの個別事例への詳しい回答は確認できていません。",
+      "source": "OPB（NPR配信）",
+      "url": "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "japan-ai-digital-reform-interim",
+      "importance": 1,
+      "category": "国内",
+      "title": "政府、制度を「AI活用前提」に作り直す方針を決定　中小企業の導入支援も",
+      "summary": "政府のAI・デジタル改革推進会議は7日の第2回会合で、中間整理を決めました。規制や制度をAIの活用を前提に見直す方針で、中小企業の生成AI導入支援も含みます。2027年3月までに、法令の点検にもとづく取組方針をまとめる予定です。",
+      "point": "",
+      "source": "BOXIL Magazine",
+      "url": "https://boxil.jp/mag/a12630/",
+      "publishedAt": "2026-12-07"
+    }
+  ]
+}
