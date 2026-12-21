@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-21",
+  "issuedAt": "2026-12-21T11:17:59+09:00",
+  "overview": "スペースXはStarship第16回飛行を、発射台の推進剤設備の漏れと天候などを理由に延期しました。再挑戦は日本時間22日朝6時からで、23日朝も予備日です。AI部門ではマスク氏が新モデルGrok 4.8を今週公開すると予告しており、Xではタイムラインから「いいね」などの数字を消す方針が示されました。",
+  "items": [
+    {
+      "id": "starship-flight16-scrub",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "Starship第16回飛行、発射台の漏れで延期 22日朝に再挑戦",
+      "summary": "スペースXは米国時間20日に予定していたStarship第16回飛行を中止した。推進剤を約半分入れた段階で、地上の充填設備に大きな漏れが見つかった。マスク氏は天候や飛行経路近くの船舶も理由に挙げた。次は日本時間22日午前6時からの75分間で、23日朝が予備日となる。",
+      "point": "ブースターと機体を発射塔で両方捕まえる初の「完全回収」がかかった飛行です。23日朝までに飛べなければ、打ち上げは1月初めに持ち越されます。",
+      "source": "AP通信、ロイター通信",
+      "url": "https://ksat.com/news/texas/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "grok-48-next-week",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "マスク氏、Grok 4.8を今週公開へ「まだ首位ではない」",
+      "summary": "マスク氏は、スペースXのAI部門が新モデルGrok 4.8を公開すると明らかにした。前の4.7から大きく改善したものの、まだ業界トップの水準ではないと自ら認めた。より大きな新モデルの学習を12月24日に始め、Grok 4.9は3〜4週間後に出すとしている。",
+      "point": "AI部門はスペースXの売上の半分を占めるまでになっており、モデルの競争力が会社の評価に直結します。",
+      "source": "Yahoo!ファイナンス（TIKR）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-grok-4-8-175431641.html",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "spacex-arr-outlook",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "マスク氏、2027年末の年間経常収益を最大1兆ドルと予想",
+      "summary": "マスク氏は第3四半期決算の際、AI製品の伸びを背景に、スペースXの年間経常収益が2027年末までに5000億〜1兆ドルに達するとの見方を示していた。第3四半期のAI部門の売上は76億ドルで、達成には大幅な上積みが必要だと米モトリーフールは指摘している。",
+      "point": "",
+      "source": "モトリーフール",
+      "url": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "x-remove-engagement-metrics",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、Xのタイムラインから「いいね」数などを外す方針",
+      "summary": "マスク氏は20日、Xのメインのタイムラインから「いいね」や返信、リポストの数をすべて取り除く計画を明らかにした。画面を簡素にし、投稿そのものの中身に目を向けてもらう狙いだという。個々の投稿を開けば数字は見られる。開始時期は示していない。",
+      "point": "反応の数が見えるかどうかは、利用者の投稿の読み方や拡散のされ方を大きく変える可能性があります。",
+      "source": "シーキング・アルファ",
+      "url": "https://seekingalpha.com/news/4684879-musk-plans-to-remove-engagement-metrics-from-x-s-main-feed-in-design-overhaul",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "musk-starship-date-posts",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "マスク氏の投稿で打ち上げ日に混乱",
+      "summary": "マスク氏は19日、Starship第16回飛行を「月曜に準備中」とXに投稿し、その約1時間後には天候次第で翌日の可能性もあると書き込んだ。公式サイトは20日のままで、打ち上げ日がどちらなのか一時はっきりしなかった。結局20日は延期となった。",
+      "point": "",
+      "source": "Starlust",
+      "url": "https://starlust.org/is-starship-flight-16-launching-on-december-20-or-21-spacex-ceo-elon-musks-post-sparks-confusion",
+      "publishedAt": "2026-12-20"
+    }
+  ]
+}
