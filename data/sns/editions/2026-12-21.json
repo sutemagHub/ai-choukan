@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-21",
+  "issuedAt": "2026-12-21T11:20:58+09:00",
+  "overview": "日本では『M-1グランプリ2026』の決着と東京都心の初雪がSNSを埋め、世界ではアーセナル対マンUの名門対決や中南米・インドの新曲がYouTubeで勢いを見せた。TikTokでは年末らしいカップル動画やペットの雪遊び動画が広がっている。",
+  "items": [
+    {
+      "id": "m1-2026-gokai-captain",
+      "rank": 1,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "『M-1グランプリ2026』は豪快キャプテンが初優勝",
+      "summary": "12月20日に行われた漫才日本一決定戦『M-1グランプリ2026』で、結成8年目の豪快キャプテンが史上最多1万2663組の頂点に立ち、賞金1000万円を獲得した。最終決戦では真空ジェシカ、ちゃんぴおんずを抑えた。放送中からネタの言葉や出場者名が次々とXのトレンドに入った。",
+      "point": "年末恒例の大型お笑い番組で、視聴者がリアルタイムで感想を投稿し合うため、毎年Xを席巻する。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "WEBザテレビジョン、ライブドアニュース",
+      "url": "https://thetv.jp/news/detail/1469991/",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "arsenal-manutd-bottom",
+      "rank": 2,
+      "importance": 3,
+      "category": "スポーツ",
+      "title": "アーセナルがマンU下し首位固め、マンUは90年ぶり聖夜最下位",
+      "summary": "プレミアリーグ第16節でアーセナルが本拠地でマンチェスター・ユナイテッドに3－2で競り勝ち、首位の差を6に広げた。マンUはブルーノ・フェルナンデスの2得点で追い上げたが及ばず、クリスマスを最下位で迎えるのは約90年ぶりとなった。Xでは名門の低迷を嘆く投稿が相次いだ。",
+      "point": "首位と最下位の名門対決という構図に加え、歴史的な不振が世界中のサッカーファンの関心を集めた。",
+      "countries": [
+        "英国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/arsenal/result/first-beats-worst-as-arsenal-survive-huge-scare-in-man-utd-thriller_611566.html",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "kanto-first-snow",
+      "rank": 3,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "東京都心で初雪、関東は21日朝にかけ積雪に注意",
+      "summary": "南岸低気圧の影響で20日、東京都心や水戸、熊谷、前橋で初雪が観測された。21日夕方までの24時間に関東北部の山沿いなどで最大20センチ、東京23区でも最大5センチの降雪が予想され、交通への影響が懸念されている。SNSでは雪景色の写真や通勤・通学を心配する声が多く投稿された。",
+      "point": "都心の初雪は話題になりやすく、週明けの朝の通勤と重なったことで投稿が増えた。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X",
+        "Instagram"
+      ],
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/20/41708.html",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "latin-music-youtube",
+      "rank": 4,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "中南米の新曲がYouTube世界トレンド上位に",
+      "summary": "YouTubeの世界の音楽動画トレンドで、アヌエルAAの新曲が1位、ロメオ・サントスとプリンス・ロイスの「La Última Bachata」が2位となり、カロルGの「Si Antes Te Hubiera Conocido」も新たに3位に入った。上位はスペイン語の楽曲が大半を占め、メキシコやアルゼンチンなどで再生が伸びている。",
+      "point": "年末に人気アーティストの新作が相次ぎ、中南米のファンが一斉に視聴している。",
+      "countries": [
+        "メキシコ",
+        "アルゼンチン"
+      ],
+      "services": [
+        "YouTube"
+      ],
+      "source": "kworb（YouTube世界トレンド集計）",
+      "url": "https://kworb.net/youtube/trending.html",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "sidhu-moose-wala-phantom-ferrari",
+      "rank": 5,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "故シドゥ・ムース・ワラの「Phantom Ferrari」が世界トレンド入り",
+      "summary": "インドのパンジャーブ語歌手、故シドゥ・ムース・ワラの楽曲「Phantom Ferrari」が、YouTubeの世界の音楽動画トレンドで7位に新たに入った。生前に録音された曲の公開をめぐっては、遺族が反対し、デリー高裁が調停に付すなど議論が続いていた。",
+      "point": "亡くなった後も根強い人気があり、未発表曲の扱いをめぐる議論もファンの関心を高めている。",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "YouTube"
+      ],
+      "source": "kworb（YouTube世界トレンド集計）、Dynamite News",
+      "url": "https://www.dynamitenews.com/entertainment/sidhu-moose-walas-parents-oppose-phantom-ferrari-release-delhi-high-court-refers-dispute-to-mediation",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "falcons-commanders-comeback",
+      "rank": 6,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "NFLファルコンズが逆転勝利、決勝点は2度目のインターセプト",
+      "summary": "NFL第15週、ファルコンズが敵地でコマンダーズに22－21で逆転勝ちした。2点コンバージョンの成功で追いつく形を作り、守備のディマルコ・ヘラムズがこの日2度目のインターセプトで試合を決めた。米国のファンの間で終盤の攻防の映像が広く共有された。",
+      "point": "1点差の劇的な展開で、終盤のプレーが繰り返しシェアされた。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Yahoo Sports（Falcons Wire）",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-world-reacts-falcons-comeback-000509002.html",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "korea-students-rally",
+      "rank": 7,
+      "importance": 1,
+      "category": "ニュース・社会",
+      "title": "韓国の大学生が大法院長弾劾の動きに反対する集会を計画",
+      "summary": "韓国で、大法院長（最高裁長官）への弾劾訴追の動きに反対する大学生の集会が全国で計画されていると報じられた。主催側が実施した1万3803人の学生調査では、約95％が反対と答えたという。21日朝の主要ニュースとして取り上げられた。",
+      "point": "",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "SBS",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901911",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "china-mss-malicious-code",
+      "rank": 8,
+      "importance": 1,
+      "category": "テクノロジー",
+      "title": "中国国家安全省、178サイトに悪意あるコードと警告",
+      "summary": "中国の国家安全省がWeChatの公式アカウントで、HSBCやIKEA、BBC、CNN、Zoomなどを含む海外の178サイトに悪意あるコードが仕込まれていると警告した。香港メディアなどが伝え、利用者の間で対象サイトの一覧が共有された。",
+      "point": "",
+      "countries": [
+        "中国",
+        "香港"
+      ],
+      "services": [
+        "WeChat"
+      ],
+      "source": "The Standard（香港）",
+      "url": "https://www.thestandard.com.hk/news/article/351923/Morning-Recap-December-21-2026",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "my-moon-my-man-montage",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "カップル動画「My moon my man」が12月最多の流行に",
+      "summary": "恋人との写真や動画をつなぎ合わせる「My moon my man」というカップル向けモンタージュ動画が、TikTokとInstagramで12月に最も多く投稿された流行となっている。集計サイトによると関連動画は4000本を超え、年末の思い出をまとめる投稿として広がっている。",
+      "point": "",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "Virlo",
+      "url": "https://virlo.ai/trends/2026-12",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "cat-first-snow-tiktok",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "初めての雪に猫パンチ、茶トラ猫の動画が人気",
+      "summary": "リードを付けて初めて雪の上を散歩した茶トラ猫が、雪に向かって前足でパンチしたり後ろ足で蹴ったりする様子を撮ったTikTok動画が注目を集めている。米メディアが「きょうのバズ動画」として紹介し、愛らしいしぐさが共有されている。",
+      "point": "",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-20-2026-cats-reaction-to-snowy-walk-is-priceless-3544112",
+      "publishedAt": "2026-12-20"
+    }
+  ]
+}

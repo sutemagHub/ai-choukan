@@ -1,193 +1,192 @@
 {
-  "date": "2026-12-20",
-  "issuedAt": "2026-12-20T11:22:54+09:00",
-  "overview": "日本では18日夜の北海道東方沖地震と後発地震への備えが最大の話題で、台湾や韓国でも関心を集めています。海外では米国の保険大手幹部殺害事件の判決やフランスの物価高デモが注目され、今夜のM-1決勝、大手各社のAI新モデル、年末のミーム振り返りなども盛り上がっています。",
+  "date": "2026-12-21",
+  "issuedAt": "2026-12-21T11:20:58+09:00",
+  "overview": "日本では『M-1グランプリ2026』の決着と東京都心の初雪がSNSを埋め、世界ではアーセナル対マンUの名門対決や中南米・インドの新曲がYouTubeで勢いを見せた。TikTokでは年末らしいカップル動画やペットの雪遊び動画が広がっている。",
   "items": [
     {
-      "id": "hokkaido-quake",
+      "id": "m1-2026-gokai-captain",
       "rank": 1,
       "importance": 3,
-      "category": "ニュース・社会",
-      "title": "北海道東方沖でM7.2の地震、1週間の警戒呼びかけ",
-      "summary": "18日午後9時55分ごろ北海道東方沖を震源とするM7.2の地震があり、別海町で震度5強を観測。津波の心配はないとされたが、気象庁などは19日未明に「後発地震注意情報」を出し、7道県182市町村に1週間程度の備えを呼びかけた。地震直後から揺れの報告や備えの確認が国内外のSNSで相次いでいる。",
-      "point": "同様の注意情報は今回で3回目。日本旅行の多い台湾や、隣国の韓国でも検索・話題の上位に入った。",
-      "countries": [
-        "日本",
-        "台湾",
-        "韓国"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "中央通訊社（台湾）、ETtoday、韓国リアルタイム検索集計",
-      "url": "https://www.cna.com.tw/news/aopl/202612180347.aspx",
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "mangione-sentence",
-      "rank": 2,
-      "importance": 3,
-      "category": "ニュース・社会",
-      "title": "米保険大手幹部殺害事件、マンジョーネ被告に禁錮35年超",
-      "summary": "2024年にユナイテッドヘルスケアのブライアン・トンプソンさんがニューヨークで殺害された事件で、連邦裁判所は19日、ルイージ・マンジョーネ被告に35年を超える禁錮刑を言い渡した。事件当初から米国のSNSで大きな関心を集めてきた裁判で、判決を受けて反応が広がっている。",
-      "point": "医療保険制度をめぐる議論とも結び付けて語られてきた事件で、量刑の行方が注目されていた。",
-      "countries": [
-        "米国"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "Euronews、ABC News",
-      "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "france-cost-of-living-protest",
-      "rank": 3,
-      "importance": 2,
-      "category": "ニュース・社会",
-      "title": "フランスで物価高への抗議、全国で7万3000人",
-      "summary": "19日、物価高に抗議する集会がフランス各地であり、政府発表で約7万3000人が参加、662人が拘束された。パリではデモ行進が禁止され、集会のみが認められた。参加の呼びかけはSNSを通じて広がり、当局は約7万人の警察官らを動員した。",
-      "point": "クリスマス直前の動員で、SNS発の呼びかけに当局が警戒を強めた点も注目された。",
-      "countries": [
-        "フランス"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "ICI（旧France Bleu）、Sortiraparis",
-      "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012",
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "m1-grandprix-2026",
-      "rank": 4,
-      "importance": 2,
       "category": "エンタメ",
-      "title": "『M-1グランプリ2026』決勝がきょう、過去最多1万2663組",
-      "summary": "漫才日本一を決める『M-1グランプリ2026』の決勝が20日夜に放送される。エントリーは過去最多の1万2663組で、真空ジェシカ、ミキ、アインシュタインなど9組に敗者復活の1組を加えた10組が優勝賞金1000万円を争う。前日から予想や応援の投稿がXで盛り上がっている。",
-      "point": "年末恒例の大型お笑い番組で、出場組の顔ぶれや審査員をめぐる予想が飛び交っている。",
+      "title": "『M-1グランプリ2026』は豪快キャプテンが初優勝",
+      "summary": "12月20日に行われた漫才日本一決定戦『M-1グランプリ2026』で、結成8年目の豪快キャプテンが史上最多1万2663組の頂点に立ち、賞金1000万円を獲得した。最終決戦では真空ジェシカ、ちゃんぴおんずを抑えた。放送中からネタの言葉や出場者名が次々とXのトレンドに入った。",
+      "point": "年末恒例の大型お笑い番組で、視聴者がリアルタイムで感想を投稿し合うため、毎年Xを席巻する。",
       "countries": [
         "日本"
       ],
       "services": [
-        "X"
+        "X",
+        "YouTube"
       ],
-      "source": "テルコさんブログ（番組情報まとめ）、ライブドアニュース",
-      "url": "https://terukosan.com/m1-grand-prix-2026-final-cast-20261220/",
-      "publishedAt": "2026-12-15"
+      "source": "WEBザテレビジョン、ライブドアニュース",
+      "url": "https://thetv.jp/news/detail/1469991/",
+      "publishedAt": "2026-12-20"
     },
     {
-      "id": "cfp-iowa-tennessee",
+      "id": "arsenal-manutd-bottom",
+      "rank": 2,
+      "importance": 3,
+      "category": "スポーツ",
+      "title": "アーセナルがマンU下し首位固め、マンUは90年ぶり聖夜最下位",
+      "summary": "プレミアリーグ第16節でアーセナルが本拠地でマンチェスター・ユナイテッドに3－2で競り勝ち、首位の差を6に広げた。マンUはブルーノ・フェルナンデスの2得点で追い上げたが及ばず、クリスマスを最下位で迎えるのは約90年ぶりとなった。Xでは名門の低迷を嘆く投稿が相次いだ。",
+      "point": "首位と最下位の名門対決という構図に加え、歴史的な不振が世界中のサッカーファンの関心を集めた。",
+      "countries": [
+        "英国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Sports Mole",
+      "url": "https://www.sportsmole.co.uk/football/arsenal/result/first-beats-worst-as-arsenal-survive-huge-scare-in-man-utd-thriller_611566.html",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "kanto-first-snow",
+      "rank": 3,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "東京都心で初雪、関東は21日朝にかけ積雪に注意",
+      "summary": "南岸低気圧の影響で20日、東京都心や水戸、熊谷、前橋で初雪が観測された。21日夕方までの24時間に関東北部の山沿いなどで最大20センチ、東京23区でも最大5センチの降雪が予想され、交通への影響が懸念されている。SNSでは雪景色の写真や通勤・通学を心配する声が多く投稿された。",
+      "point": "都心の初雪は話題になりやすく、週明けの朝の通勤と重なったことで投稿が増えた。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X",
+        "Instagram"
+      ],
+      "source": "日本気象協会 tenki.jp",
+      "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/20/41708.html",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "latin-music-youtube",
+      "rank": 4,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "中南米の新曲がYouTube世界トレンド上位に",
+      "summary": "YouTubeの世界の音楽動画トレンドで、アヌエルAAの新曲が1位、ロメオ・サントスとプリンス・ロイスの「La Última Bachata」が2位となり、カロルGの「Si Antes Te Hubiera Conocido」も新たに3位に入った。上位はスペイン語の楽曲が大半を占め、メキシコやアルゼンチンなどで再生が伸びている。",
+      "point": "年末に人気アーティストの新作が相次ぎ、中南米のファンが一斉に視聴している。",
+      "countries": [
+        "メキシコ",
+        "アルゼンチン"
+      ],
+      "services": [
+        "YouTube"
+      ],
+      "source": "kworb（YouTube世界トレンド集計）",
+      "url": "https://kworb.net/youtube/trending.html",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "sidhu-moose-wala-phantom-ferrari",
       "rank": 5,
       "importance": 2,
+      "category": "エンタメ",
+      "title": "故シドゥ・ムース・ワラの「Phantom Ferrari」が世界トレンド入り",
+      "summary": "インドのパンジャーブ語歌手、故シドゥ・ムース・ワラの楽曲「Phantom Ferrari」が、YouTubeの世界の音楽動画トレンドで7位に新たに入った。生前に録音された曲の公開をめぐっては、遺族が反対し、デリー高裁が調停に付すなど議論が続いていた。",
+      "point": "亡くなった後も根強い人気があり、未発表曲の扱いをめぐる議論もファンの関心を高めている。",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "YouTube"
+      ],
+      "source": "kworb（YouTube世界トレンド集計）、Dynamite News",
+      "url": "https://www.dynamitenews.com/entertainment/sidhu-moose-walas-parents-oppose-phantom-ferrari-release-delhi-high-court-refers-dispute-to-mediation",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "falcons-commanders-comeback",
+      "rank": 6,
+      "importance": 2,
       "category": "スポーツ",
-      "title": "大学アメフトPO、アイオワが1点差で番狂わせ　父子の場面に共感",
-      "summary": "米大学フットボールのプレーオフ1回戦で19日、11位アイオワが6位テネシーを25－24で破った。勝利を左右する場面でパスを落としたテネシーのブレイロン・ステイリー選手を、試合後に父親が抱きしめる映像が拡散。元NFLのロバート・グリフィン3世さんがXで共有し、励ましの声が広がった。",
-      "point": "勝敗を超えた親子の姿に、ライバル校のファンからも温かい反応が寄せられている。",
+      "title": "NFLファルコンズが逆転勝利、決勝点は2度目のインターセプト",
+      "summary": "NFL第15週、ファルコンズが敵地でコマンダーズに22－21で逆転勝ちした。2点コンバージョンの成功で追いつく形を作り、守備のディマルコ・ヘラムズがこの日2度目のインターセプトで試合を決めた。米国のファンの間で終盤の攻防の映像が広く共有された。",
+      "point": "1点差の劇的な展開で、終盤のプレーが繰り返しシェアされた。",
       "countries": [
         "米国"
       ],
       "services": [
         "X"
       ],
-      "source": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/cfb/robert-griffin-iii-braylon-staley-tennessee-121926/",
-      "publishedAt": "2026-12-19"
+      "source": "Yahoo Sports（Falcons Wire）",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-world-reacts-falcons-comeback-000509002.html",
+      "publishedAt": "2026-12-21"
     },
     {
-      "id": "ai-model-releases-week",
-      "rank": 6,
-      "importance": 2,
-      "category": "テクノロジー",
-      "title": "Google・OpenAI・Metaが新AIモデルを相次ぎ発表",
-      "summary": "今週はGoogle、OpenAI、Metaが新しいAIモデルを続けて公開し、海外メディアは「ファウンデーション・フライデー」と呼んで紹介した。同じ週にはAI企業が安全性を重視して研究体制を見直す動きも中国メディアなどで大きく伝えられ、開発競争と安全性の両面に関心が集まっている。",
-      "point": "年末に大手の発表が集中し、性能比較や使い分けの投稿が相次いでいる。",
-      "countries": [
-        "米国",
-        "中国"
-      ],
-      "services": [
-        "X",
-        "Reddit"
-      ],
-      "source": "SiliconANGLE、CNET（AI News Digest経由）、新浪ニュース",
-      "url": "https://aienews.org/digest/2026-12-19/",
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "cnn-memes-of-2026",
+      "id": "korea-students-rally",
       "rank": 7,
-      "importance": 2,
-      "category": "ネット文化",
-      "title": "CNNが「今年のミーム23選」、英語とスペイン語で公開",
-      "summary": "CNNは19日、2026年にネットを沸かせたミームやバズった瞬間23件をまとめた年末企画を英語版とスペイン語版で公開し、米国各地の地方局サイトにも一斉に転載された。1年のネット文化を振り返る記事として各地で共有されている。",
-      "point": "1年のネット文化を振り返る企画で、米国と中南米のスペイン語圏の両方に届いている。",
-      "countries": [
-        "米国",
-        "中南米"
-      ],
-      "services": [
-        "X",
-        "TikTok"
-      ],
-      "source": "CNN（KVIA、KRDOなど転載）",
-      "url": "https://krdo.com/news/2026/12/19/23-memes-and-viral-moments-that-set-the-internet-on-fire-this-year/",
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "beijing-humanoid-robots",
-      "rank": 8,
-      "importance": 2,
-      "category": "テクノロジー",
-      "title": "北京で人型ロボット会議、2027年ハーフマラソンも予告",
-      "summary": "北京市の亦荘で19日、人型ロボットの産業会議が開かれた。2027年4月18日に人型ロボットのハーフマラソンを開く計画も示され、工業情報化省など10部門は2028年までに主要標準を100件以上整える指針を出した。中国のネットのホットトピックに並んでいる。",
-      "point": "中国では人型ロボットの実用化や大会が身近な話題になっており、関連ニュースへの関心が高い。",
-      "countries": [
-        "中国"
-      ],
-      "services": [
-        "新浪"
-      ],
-      "source": "新浪ニュース「互聯網熱点小時報」",
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xity.html",
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "good-partner-2-ep10",
-      "rank": 9,
       "importance": 1,
-      "category": "エンタメ",
-      "title": "韓国ドラマ『グッドパートナー2』第10話が検索1位に",
-      "summary": "韓国SBSの法廷ドラマ『グッドパートナー2』第10話が放送され、判決の行方や主人公チャ・ウンギョンの実の父親をめぐる展開が話題に。19日の韓国のリアルタイム検索で1位となり、10時間以上上位にとどまった。",
+      "category": "ニュース・社会",
+      "title": "韓国の大学生が大法院長弾劾の動きに反対する集会を計画",
+      "summary": "韓国で、大法院長（最高裁長官）への弾劾訴追の動きに反対する大学生の集会が全国で計画されていると報じられた。主催側が実施した1万3803人の学生調査では、約95％が反対と答えたという。21日朝の主要ニュースとして取り上げられた。",
       "point": "",
       "countries": [
         "韓国"
       ],
       "services": [
-        "韓国のリアルタイム検索"
+        "X"
       ],
-      "source": "dima.tools（韓国リアルタイム検索の記録）",
-      "url": "https://dima.tools/trending/2026-12-19/",
-      "publishedAt": "2026-12-19"
+      "source": "SBS",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008901911",
+      "publishedAt": "2026-12-21"
     },
     {
-      "id": "cat-christmas-tree-topper",
-      "rank": 10,
+      "id": "china-mss-malicious-code",
+      "rank": 8,
+      "importance": 1,
+      "category": "テクノロジー",
+      "title": "中国国家安全省、178サイトに悪意あるコードと警告",
+      "summary": "中国の国家安全省がWeChatの公式アカウントで、HSBCやIKEA、BBC、CNN、Zoomなどを含む海外の178サイトに悪意あるコードが仕込まれていると警告した。香港メディアなどが伝え、利用者の間で対象サイトの一覧が共有された。",
+      "point": "",
+      "countries": [
+        "中国",
+        "香港"
+      ],
+      "services": [
+        "WeChat"
+      ],
+      "source": "The Standard（香港）",
+      "url": "https://www.thestandard.com.hk/news/article/351923/Morning-Recap-December-21-2026",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "my-moon-my-man-montage",
+      "rank": 9,
       "importance": 1,
       "category": "ネット文化",
-      "title": "ツリーのてっぺんに猫、Instagram動画が人気",
-      "summary": "飾り付けたクリスマスツリーを猫のルパートがよじ登り、頂上から枝をつたってずり落ちてくる動画がInstagramで人気に。「星の代わりに猫が乗っている」といったコメントが集まり、海外メディアの「きょうのバズ動画」にも選ばれた。",
+      "title": "カップル動画「My moon my man」が12月最多の流行に",
+      "summary": "恋人との写真や動画をつなぎ合わせる「My moon my man」というカップル向けモンタージュ動画が、TikTokとInstagramで12月に最も多く投稿された流行となっている。集計サイトによると関連動画は4000本を超え、年末の思い出をまとめる投稿として広がっている。",
       "point": "",
       "countries": [
         "米国"
       ],
       "services": [
+        "TikTok",
         "Instagram"
       ],
+      "source": "Virlo",
+      "url": "https://virlo.ai/trends/2026-12",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "cat-first-snow-tiktok",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "初めての雪に猫パンチ、茶トラ猫の動画が人気",
+      "summary": "リードを付けて初めて雪の上を散歩した茶トラ猫が、雪に向かって前足でパンチしたり後ろ足で蹴ったりする様子を撮ったTikTok動画が注目を集めている。米メディアが「きょうのバズ動画」として紹介し、愛らしいしぐさが共有されている。",
+      "point": "",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok"
+      ],
       "source": "TAG24",
-      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-19-2026-this-beautifully-decorated-christmas-tree-has-cat-tastic-topper-3544111",
-      "publishedAt": "2026-12-19"
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-20-2026-cats-reaction-to-snowy-walk-is-priceless-3544112",
+      "publishedAt": "2026-12-20"
     }
   ]
 }
