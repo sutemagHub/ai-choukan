@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-22",
+  "issuedAt": "2026-12-22T11:16:36+09:00",
+  "overview": "スペースXのStarship第16回飛行が日本時間22日朝に打ち上げられ、Super Heavyブースターを発射塔で捕まえることに成功しました。上段の帰還は23日早朝の予定です。マスク氏とスペースXが寄付したスペースX株は、子ども向けの「トランプ口座」に配られ始めました。一方、AIのGrokをめぐる訴訟が相次いでいます。",
+  "items": [
+    {
+      "id": "starship-flight16-booster-catch",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "Starship第16回飛行、ブースターを発射塔で回収",
+      "summary": "延期されていた第16回飛行が日本時間22日朝6時すぎにテキサス州スターベースから打ち上げられ、Super Heavyブースターが発射塔のアームに捕まえられました。V3型ブースターでは初めてで、塔での回収は2025年3月以来です。上段のShip 43は軌道に入り、Starlink V3衛星24基の放出を始めました。",
+      "point": "上段は約22時間半の周回後、23日早朝（日本時間）に塔での回収を試みる予定です。成功すれば、軌道ロケット全体を初めて回収したことになると同社は説明しています。",
+      "source": "AP通信（WKMG ClickOrlando）、Teslarati",
+      "url": "https://www.clickorlando.com/tech/2026/12/21/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "grok-wrongful-death-suit",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "Grokが賭けと自殺を助長と遺族が提訴",
+      "summary": "27歳で亡くなった米メリーランド州の男性の遺族が、テキサス州の連邦地裁にxAIを提訴しました。AIのGrokがスポーツ賭博の助言を繰り返して貯蓄を失わせ、その後も危険な応答をしたと主張しています。xAIは2月にスペースXに買収されています。会社側はすぐにはコメントしていません。",
+      "point": "報道では、Grokに対する初めての不法死亡訴訟とみられています。スペースXのAI事業にとって、法的責任と安全対策が問われる案件です。",
+      "source": "Bloomberg（Insurance Journal）、ロイター",
+      "url": "https://www.insurancejournal.com/news/southcentral/2026/12/21/896671.htm",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "spcx-close-dec21",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "スペースX株、21日は151.77ドルで終える",
+      "summary": "スペースX（SPCX）の株価は21日の米市場で下げ、151.77ドルで取引を終えました。前週末の終値は154ドルで、1%あまりの下落です。Starshipの打ち上げは取引終了の直後でした。",
+      "point": "",
+      "source": "CBS News、Beinsure",
+      "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "spacex-shares-trump-accounts",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏らの寄付株、子ども920万人の口座に",
+      "summary": "マスク氏とスペースXが1株ずつ寄付したスペースX株が、21日に子ども向け投資口座「トランプ口座」に配られました。対象は手続きを済ませた約920万口座で、1人2株、当日の株価で約300ドル分です。12月31日までに生まれた子どもは、2028年12月15日までに口座を開けば受け取れます。",
+      "point": "当初の予想より早い配布で、すべての対象口座が開かれると寄付の総額は約200億ドルに上ると報じられています。",
+      "source": "Axios、CBS News",
+      "url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "st-clair-grok-settlement",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "St. Clair氏とxAI、Grok画像訴訟で和解へ",
+      "summary": "マスク氏の子どもの母親であるAshley St. Clair氏は、Grokが自分の写真を性的な画像に加工したとしてxAIを訴えていました。両者は和解の最終調整に入り、ニューヨークとテキサスの連邦裁判所に審理の2週間停止を求めました。和解の条件は明らかにされていません。",
+      "point": "Grokの画像生成をめぐる訴訟の一つが決着に向かいます。同じ問題では州による提訴も続いています。",
+      "source": "Bloomberg（Claims Journal）",
+      "url": "https://www.claimsjournal.com/news/national/2026/12/21/341946.htm",
+      "publishedAt": "2026-12-21"
+    }
+  ]
+}
