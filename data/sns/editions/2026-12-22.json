@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-22",
+  "issuedAt": "2026-12-22T11:22:11+09:00",
+  "overview": "世界ではジャンプフェスタで発表された『チェンソーマン』新作PVやBTSのサンパウロ特別編の予告、映画予告や口パクミームなど、エンタメ発の話題がYouTubeやTikTokで国境を越えて広がっています。日本では人気配信者IShowSpeedの盛岡訪問が注目され、中国では王菲の23年ぶりの新作が話題です。",
+  "items": [
+    {
+      "id": "chainsaw-man-assassins-pv",
+      "rank": 1,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "『チェンソーマン 刺客篇』新PV、YouTube世界66か国で急上昇",
+      "summary": "ジャンプフェスタ2027で、TVアニメ『チェンソーマン 刺客篇』の2027年夏放送と新キャストが発表され、ティザーPV第3弾が公開されました。PVはYouTubeの急上昇に66か国で入り、メキシコやトルコ、ブラジルでも上位です。",
+      "point": "劇場版レゼ篇の大ヒットに続く新シリーズで、海外ファンの期待が一気に集まっています。",
+      "countries": [
+        "日本",
+        "メキシコ",
+        "トルコ",
+        "ブラジル"
+      ],
+      "services": [
+        "YouTube",
+        "X"
+      ],
+      "source": "GIGAZINE、kworb（YouTube世界トレンド集計）",
+      "url": "https://gigazine.net/news/20261220-chainsaw-man-assassins-arc-trailer/",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "bts-run-bts-sao-paulo-kaka",
+      "rank": 2,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "BTS『Run BTS』サンパウロ編にカカが登場、予告が話題",
+      "summary": "BTSのバラエティ『Run BTS』サンパウロ特別編の予告が21日夜に公開され、ブラジルのサッカー界のレジェンド、カカの出演が明らかになりました。55秒の予告はYouTubeで公開から半日ほどで89万回以上再生され、公式Xでも拡散しています。",
+      "point": "南米公演を全て完売させたワールドツアーの舞台裏と、サッカーの英雄との共演に韓国と南米のファンが反応しています。",
+      "countries": [
+        "韓国",
+        "ブラジル"
+      ],
+      "services": [
+        "YouTube",
+        "X"
+      ],
+      "source": "KpopStarz",
+      "url": "https://www.kpopstarz.com/articles/323645/20261221/bts-run-bts-sao-paulo-kaka-special.htm",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "faye-wong-new-album",
+      "rank": 3,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "王菲が23年ぶり新アルバム、陳奕迅の「断られた」話も話題",
+      "summary": "中国の歌手、王菲（フェイ・ウォン）が23年ぶりのアルバム『是名王菲』を出し、全曲を張亜東がプロデュースしています。香港公演中の陳奕迅（イーソン・チャン）が、王菲に曲の再録を頼んで断られたと笑いを交えて明かし、中国のSNSで話題が重なりました。",
+      "point": "長く新作を待たれていた大物の復帰に、同世代の人気歌手の裏話が加わり注目が広がりました。",
+      "countries": [
+        "中国",
+        "香港"
+      ],
+      "services": [
+        "Weibo"
+      ],
+      "source": "新浪娯楽（熱点小時報）",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xn2y.html",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "bills-afc-east-james-cook",
+      "rank": 4,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "NFLビルズが地区優勝、祝勝写真にエース不在でファンが反応",
+      "summary": "NFLのビルズがベアーズに34対28で逆転勝ちし、AFC東地区の優勝を決めました。球団が公式SNSに載せたロッカールームの祝勝写真に主力RBのジェームズ・クックが写っておらず、Xで「なぜいないのか」とファンの声が広がりました。",
+      "point": "試合中にゴール前の判断を巡ってヘッドコーチと言い合う場面があり、写真の件と結びつけて受け止められています。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Yahoo Sports（College Sports Network）",
+      "url": "https://sports.yahoo.com/nfl/articles/y-did-james-cook-dirty-131918318.html",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "ishowspeed-morioka",
+      "rank": 5,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "人気配信者IShowSpeedが盛岡で街歩き配信",
+      "summary": "米国の人気配信者IShowSpeedがアジアツアーの一環で岩手県盛岡市を訪れ、YouTubeで街歩きを生配信しました。侍体験や馬とのふれあい、ファンとの交流などを見せ、地元でも「盛岡に来ていた」と話題になっています。",
+      "point": "大都市ではない地方都市が世界的な配信者の舞台になり、日本の地元と海外の視聴者の両方が反応しました。",
+      "countries": [
+        "日本",
+        "米国"
+      ],
+      "services": [
+        "YouTube",
+        "X"
+      ],
+      "source": "ドチャック（盛岡のローカルメディア）",
+      "url": "https://dochaku.com/morioka20261221",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "doomsday-interview-meme",
+      "rank": 6,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "映画『ドゥームズデイ』の取材映像で口パク、TikTokで急増",
+      "summary": "映画『アベンジャーズ／ドゥームズデイ』に関するロバート・ダウニー・Jrのインタビュー音声に合わせ、周りが興味を持たない趣味への熱中ぶりを表す口パク動画がTikTokで流行しています。投稿したクリエイターは1週間で700人を超え、前週から急増しました。",
+      "point": "公開直後の大作映画の話題が、自分の「推し」を語るネタとして使われ広がっています。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "Virlo（TikTokトレンド集計）",
+      "url": "https://virlo.ai/trends",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "hunt-for-gollum-teaser",
+      "rank": 7,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "『ロード・オブ・ザ・リング：ハント・フォー・ゴラム』予告が世界で上位",
+      "summary": "アンディ・サーキスが監督とゴラム役を務める新作映画の初予告が、公開から1週間たってもYouTubeの急上昇に56か国で入っています。イアン・マッケランやイライジャ・ウッドの再出演もあり、フィリピンやルーマニア、南アフリカで上位です。",
+      "point": "シリーズ旧作の俳優が戻ることへの懐かしさと期待が長く話題を支えています。",
+      "countries": [
+        "フィリピン",
+        "ルーマニア",
+        "南アフリカ"
+      ],
+      "services": [
+        "YouTube"
+      ],
+      "source": "IBTimes UK、kworb（YouTube世界トレンド集計）",
+      "url": "https://www.ibtimes.co.uk/lord-rings-hunt-gollum-teaser-cast-1838694",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "spam-musinsa-collab",
+      "rank": 8,
+      "importance": 1,
+      "category": "経済",
+      "title": "韓国でスパムの話題が急増、ムシンサとのTシャツ企画も",
+      "summary": "韓国でCJ第一製糖の缶詰「スパム」に関するネット投稿が12月1〜20日に前年より8割余り増えたと、調査会社データアンドリサーチが分析しました。衣料大手ムシンサ・スタンダードで缶やロゴ柄のTシャツを自作できる企画が人気で、Instagram投稿は5倍以上になっています。",
+      "point": "",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "Instagram",
+        "ブログ"
+      ],
+      "source": "ビッグデータニュース（データアンドリサーチ調べ）",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612211418102570d0a8833aad_23",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "peta-norad-reindeer",
+      "rank": 9,
+      "importance": 1,
+      "category": "その他",
+      "title": "PETAがサンタ追跡にトナカイをやめ電動ソリを、と要望",
+      "summary": "動物保護団体PETAが、クリスマスイブにサンタの位置を伝える北米航空宇宙防衛司令部（NORAD）に、トナカイではなく電動ソリのサンタを描くよう求める手紙を送りました。NORADは1955年から続く追跡を今年も続ける考えで、米国や日本のXで反響が出ています。",
+      "point": "",
+      "countries": [
+        "米国",
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "KPTV（Gray News）",
+      "url": "https://www.kptv.com/2026/12/19/peta-urging-norad-stop-showing-reindeer-its-annual-santa-tracker/",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "chain-sled-video",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "数珠つなぎのソリが大きく蛇行、Instagram動画が人気",
+      "summary": "何台ものソリを鎖のようにつないで雪山を滑り降りる動画がInstagramで人気です。列が左右に大きく振られ、後ろの人ほど激しく揺さぶられる様子に笑いが集まっています。",
+      "point": "",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "Instagram"
+      ],
+      "source": "TAG24（Viral Video of the Day）",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-21-2026-a-creative-way-to-sled-goes-south-3544113",
+      "publishedAt": "2026-12-21"
+    }
+  ]
+}
