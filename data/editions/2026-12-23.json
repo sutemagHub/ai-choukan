@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-23",
+  "issuedAt": "2026-12-23T05:45:51+09:00",
+  "overview": "米議会がAI半導体の輸出規制法案を可決し、Amazonは外部のAIエージェントに条件付きで門戸を開きました。サイバー防御向けモデルや次世代暗号への移行支援など、高性能AIに備える動きも続いています。",
+  "items": [
+    {
+      "id": "chip-export-bill-passes",
+      "importance": 3,
+      "category": "政策",
+      "title": "米議会、AI半導体の輸出規制法案を可決　大統領の署名が焦点",
+      "summary": "米下院は21日、AI半導体の輸出管理を強める法案を331対0で可決し、上院に続いて大統領に送った。輸出チップへの所在確認などの安全策を求め、違反への罰則も重くする。これまで規制強化に消極的だったトランプ大統領が署名するかは、まだ分かっていない。",
+      "point": "超党派の全会一致で議会を通過した一方、中国は対抗措置を示唆しており、米中関係とGPU供給に影響しうる。",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "amazon-instinct-deal",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "Amazon、外部AIエージェント締め出しを転換　Instinctと提携",
+      "summary": "AmazonはAIエージェント新興のInstinctと提携し、米国の利用者がAlexa for Shoppingの商品提案を受けられるようにした。接続にはMCPを使う。ただしInstinctが代わりに買うことはできず、購入手続きは引き続きAmazonのアプリやサイトで行う。",
+      "point": "MetaのMuseなどを遮断してきたAmazonが条件付きで門戸を開いた。AIエージェント時代の買い物の主導権争いを占う動きだ。",
+      "source": "CNBC",
+      "url": "https://cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "gpt-62-cyber",
+      "importance": 2,
+      "category": "安全性",
+      "title": "OpenAI、防御側向け「GPT-6.2 Cyber」を限定提供",
+      "summary": "OpenAIは審査済みのセキュリティー組織向けに、脆弱性の発見や修正、攻撃を模した検証に使う「GPT-6.2 Cyber」を公開した。招待制の枠の一部顧客から提供し、同じ枠の全顧客には「GPT-6.3 Astra」も、依頼を断る場面を減らした形で提供する。",
+      "point": "強力な攻撃的能力を、本人確認と接続元の制限を条件に防御側へ渡す方式が広がっている。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "ntt-pqc-migration",
+      "importance": 2,
+      "category": "国内",
+      "title": "NTTグループ、AI時代を見据え次世代暗号への移行を支援",
+      "summary": "NTT、NTTデータ、NTTドコモビジネスは、高性能AIで暗号解読の懸念が広がる中、AI時代の暗号システムの要件を提言し、耐量子計算機暗号への移行支援を打ち出した。一つの暗号が破られても別の暗号でデータを守れるよう、複数の方式を組み合わせる考え方を示した。",
+      "point": "AIの研究能力の向上が、量子計算機への備えと並んで暗号の見直しを急がせる要因になってきた。",
+      "source": "ITmedia NEWS",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "anthropic-alignment-reports",
+      "importance": 2,
+      "category": "研究",
+      "title": "Anthropic、Claudeの安全訓練と評価手法を公開　限界も明記",
+      "summary": "AnthropicはClaudeを意図どおりに振る舞わせる訓練と、その評価手法に関する技術報告2本を公開した。露骨な問題行動は減ったとする一方、まれで巧妙な失敗は評価で見逃す可能性があり、モデルがテストされていると気づく場合があることも課題に挙げた。",
+      "point": "開発元が自社の安全評価の弱点まで示した資料で、外部から手法を検討する手がかりになる。",
+      "source": "Anthropic",
+      "url": "https://alignment.anthropic.com/training/evaluations/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "meta-muse-network",
+      "importance": 2,
+      "category": "プロダクト",
+      "title": "Meta、AIエージェント同士が予定を調整する「Muse Network」",
+      "summary": "Metaは、利用者の「Muse」が信頼する相手のMuseと連携できる「Muse Network」を始めた。カレンダーをつないでいれば空き時間を探して調整でき、各自の個人的な情報はそれぞれのMuseが持つ。買い物リストや旅行計画を共有する場も作れる。",
+      "point": "個人の代理AI同士がやり取りする仕組みが、大規模な消費者向けサービスに入り始めた。",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/meta-muse-network-3748978/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "kimi-k32-flash",
+      "importance": 2,
+      "category": "モデル",
+      "title": "中国Moonshot、低価格の「Kimi K3.2 Flash」を公開",
+      "summary": "Moonshot AIは速さと安さを重視した「Kimi K3.2 Flash」を公開した。100万トークンの文脈と画像・動画入力に対応し、料金は100万トークンあたり入力0.30ドル、出力1.20ドル。まず自社のアプリや開発ツールで使えるようにし、APIと重みの公開は数週間内の予定。",
+      "point": "低価格帯モデルの競争が一段と激しくなっている。性能比較は同社の自己評価である点に注意が必要だ。",
+      "source": "Moonshot AI",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "google-deletes-clicks-post",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "Google、「AI回答で元サイトへの訪問が大幅減」の記述を削除",
+      "summary": "Google Cloudが、AIの回答では情報元をクリックする人がずっと少なくなると書いたブログ記事を削除した。同社は編集上の不手際だとして謝罪した。記事は訪問者数の具体的な数字を示しておらず、同社は指摘の当否には明確に答えていない。",
+      "point": "",
+      "source": "PPC Land",
+      "url": "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "deepseek-consumer-charging",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "DeepSeek、一般利用者への従量課金を計画と報道",
+      "summary": "中国メディアの報道によると、DeepSeekはウェブとアプリの一般利用者に初めて課金する計画だ。無料枠を使い切った人が希望すれば、使った分だけ支払う方式という。料金はAPIの価格に連動する見通し。同社はこの計画を確認しておらず、開始時期も分かっていない。",
+      "point": "",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report",
+      "publishedAt": "2026-12-21"
+    }
+  ]
+}
