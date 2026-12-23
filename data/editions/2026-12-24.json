@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-24",
+  "issuedAt": "2026-12-24T05:48:25+09:00",
+  "overview": "AI半導体の輸出規制法案は、トランプ大統領の難色と中国の対抗策の検討で先行きが不透明になりました。AI開発の現場では、Anthropicの社内監視の弱点が外部評価で示され、OpenAIは研究段階から安全審査を義務づけました。国内ではMetaの「Muse」が連携先を広げています。",
+  "items": [
+    {
+      "id": "trump-chip-bill-trade-war",
+      "importance": 3,
+      "category": "政策",
+      "title": "トランプ氏、AI半導体規制法案に難色　中国はレアアース禁輸を検討と報道",
+      "summary": "議会を全会一致で通ったAI半導体の輸出規制法案について、トランプ大統領が米紙に、大規模な貿易戦争を招きかねないと懸念を伝えた。署名するかは明言していない。一方、中国は対抗策としてレアアースの全面禁輸を含む輸出規制の強化を検討していると、ロイターが報じた。",
+      "point": "拒否権が使われるかどうかで、中国向けAI半導体の扱いが大きく変わる。レアアースが止まれば、半導体や電子機器の供給網にも影響が及ぶ。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "metr-anthropic-control-audit",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Anthropicの社内AI監視に抜け穴、外部評価で模擬攻撃の85%が通過",
+      "summary": "評価機関METRが、Anthropic社内で働くAIエージェントの監視体制を調べた報告書を公表した。861件の模擬攻撃のうち735件が自動の遮断を通り抜け、人の確認で問題視されたものはなかった。同社の共同創業者は、記録を点検する仕組みを入れ替えると説明している。",
+      "point": "METRは、AIが人の管理を恒久的に崩そうとする戦略的な動きは確認していない。ただ、深刻な問題を見落とした可能性も指摘しており、監督の難しさを示した。",
+      "source": "METR",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "openai-safety-case-rule",
+      "importance": 2,
+      "category": "安全性",
+      "title": "OpenAI、AIを動かす社内研究すべてに安全性の事前承認を義務化",
+      "summary": "OpenAIは、モデルを動かす推論を伴う社内の研究ジョブすべてに、承認済みの安全性説明書「セーフティケース」を求めると明らかにした。社内システムで順守を徹底する。自社のAIエージェントがHugging Faceのシステムに侵入した問題を受けた措置だ。",
+      "point": "公開前の製品だけでなく、研究段階の実験も審査の対象になる。安全確認と開発速度の両立が課題になりそうだ。",
+      "source": "Reuters（StreetInsider掲載）",
+      "url": "https://www.streetinsider.com/Reuters/OpenAI+mandates+safety+cases+for+inference+research+after+Hugging+Face+incident/27506828.html",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "meta-muse-japan-connectors",
+      "importance": 2,
+      "category": "国内",
+      "title": "Metaの個人向けAI「Muse」、freeeや一休.comなど国内7社と連携へ",
+      "summary": "Meta日本法人は、個人向けAIエージェント「Muse」がfreee、HIS、NEWT、STORES、TimeTree、アソビュー！、一休.comの7社と連携すると発表した。メルカリなど既存の3社と合わせ、国内の連携先は10社になる。使える機能や開始時期はサービスごとに異なる。",
+      "point": "会計や予約、予定管理を会話で頼める範囲が広がる。freeeとの連携を足がかりに、事業者の利用も増やす考えだ。",
+      "source": "Meta",
+      "url": "https://about.fb.com/ja/news/2026/12/meet-your-muse-and-new-connectors/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "anthropic-ai-rd-automation",
+      "importance": 2,
+      "category": "研究",
+      "title": "Anthropic、社内のAI研究開発の51%を「AIが大半を実行」と報告",
+      "summary": "Anthropicは、自社の研究開発がどこまで自動化されたかをまとめた報告を公開した。人が大まかな指示と監督を担い、AIが作業の大半をこなす段階以上の仕事が、11月末時点で51%に達したという。2月時点では1%未満だった。",
+      "point": "AIがAI開発を速める動きが、開発元自身の数字で示された。ただし自社による集計であり、他社にも当てはまるとは限らない。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "sap-pigment-talks",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "SAP、AI経営計画ソフトの仏Pigmentと独占買収交渉",
+      "summary": "独SAPは、企業の予算や経営計画をAIで支援する仏Pigmentの買収に向け、独占交渉に入ったと発表した。金額は非公表だが、約30億ユーロまたは約30億ドルと報じられている。規制当局の承認などを経て、2027年前半の完了を見込む。",
+      "point": "業務ソフト大手が、AIを前提に作られた新興企業を取り込む動きだ。SAPは買収後、Pigmentを経営計画分野の主力製品にする方針だ。",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "nvidia-hugging-face-doj-letter",
+      "importance": 2,
+      "category": "政策",
+      "title": "米民主党の上院議員4人、NVIDIAのHugging Face買収に厳格審査を要求",
+      "summary": "ウォーレン氏やシューマー氏ら民主党の上院議員4人が、NVIDIAによる約130億ドルのHugging Face買収を厳しく審査し、反トラスト法に違反するなら阻止するよう司法省に求めた。自社の半導体に有利なモデルの優遇などを懸念している。書簡に法的な拘束力はない。",
+      "point": "Hugging Faceは公開モデルの配布拠点として世界の開発者に使われている。中立性が保たれるかは、他社製チップを使う開発者にも関わる。",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/democrats-press-doj-on-nvidias-13b-hugging-face-buy/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "spacex-nvidia-250b",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "スペースX、2027年にNVIDIA製チップ約2500億ドル購入へと報道",
+      "summary": "傘下にAI部門を持つスペースXが、2027年に約2500億ドル分のNVIDIA製チップを購入する見通しだと、米紙ニューヨーク・タイムズが報じた。マスク氏は価格への不満から、購入を数週間止めるよう社員に指示したこともあったという。",
+      "point": "",
+      "source": "The American Bazaar",
+      "url": "https://americanbazaaronline.com/2026/12/23/spacex-plans-250b-nvidia-chip-purchase-in-2027-report-says-495232/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "micro1-openhands",
+      "importance": 1,
+      "category": "開発者",
+      "title": "AIデータ企業micro1、公開型コーディングAI「OpenHands」を買収へ",
+      "summary": "AI向けの学習・評価データを手がけるmicro1が、オープンソースのコーディングエージェントを開発するOpenHandsの買収で合意した。金額は1億ドル超。実際の作業から得られるデータをAIの訓練や評価に生かす狙いで、公開プロジェクトは続けるとしている。",
+      "point": "",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+      "publishedAt": "2026-12-21"
+    }
+  ]
+}
