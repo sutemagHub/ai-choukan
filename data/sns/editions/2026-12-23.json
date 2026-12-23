@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-23",
+  "issuedAt": "2026-12-23T11:22:10+09:00",
+  "overview": "世界では実写版『ゼルダの伝説』の初映像公開と、エヌビディア格下げによる半導体株の下落が大きな話題に。中国の微博では冬至の行列や婦人科検診の器具をめぐる投稿、インドでは雪の中を走る高速列車の動画が注目され、日本でもゼルダや半導体株の話題で盛り上がりました。",
+  "items": [
+    {
+      "id": "zelda-movie-direct",
+      "rank": 1,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "実写版『ゼルダの伝説』初映像、任天堂が特別配信で公開",
+      "summary": "任天堂は12月22日、実写映画『ゼルダの伝説』の特別なNintendo Directを配信し、リンクやゼルダの姿を含む初の本編映像を公開した。配信直後から日本や米国のファンが映像の感想を投稿し、キャラクターの見た目をめぐる議論も広がっている。",
+      "point": "世界的な人気ゲームの初の実写化で、宮本茂氏が事前に告知していたため注目が集中した。",
+      "countries": [
+        "日本",
+        "米国"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "GamesBeat、Game Informer、GosuGamers",
+      "url": "https://gamesbeat.com/nintendo-to-reveal-legend-of-zelda-movie-footage-during-december-22-livestream/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "nvidia-sp-downgrade",
+      "rank": 2,
+      "importance": 3,
+      "category": "経済",
+      "title": "S&Pがエヌビディアを格下げ、半導体株が軒並み下落",
+      "summary": "S&Pグローバルは22日、エヌビディアの長期信用格付けをAAからAA-に1段階引き下げ、見通しをネガティブとした。内部統制や輸出規制をめぐる議会調査への懸念が理由で、同社株は約5%下落し、AMDやSKハイニックスなども値を下げた。日本でもキオクシア株の急な値動きに個人投資家の投稿が相次いだ。",
+      "point": "AI相場の中心銘柄への格下げで、米国・韓国・日本の投資家が一斉に反応した。",
+      "countries": [
+        "米国",
+        "日本",
+        "韓国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Yahoo Finance、The National、Yahoo!リアルタイム検索",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "starship-flight16-delay",
+      "rank": 3,
+      "importance": 2,
+      "category": "テクノロジー",
+      "title": "スターシップ16回目の試験飛行、燃料漏れで延期",
+      "summary": "スペースXは米テキサス州で予定していた大型ロケット「スターシップ」の16回目の試験飛行を、打ち上げ約20分前に地上設備の推進剤漏れで中止した。予備日での再挑戦も見送られ、次の機会は1月以降になる可能性がある。日本のXでも中継を見守ったファンから残念がる声と次回への期待が寄せられた。",
+      "point": "毎回世界同時に中継を見る人が多く、延期の知らせもすぐに広がった。",
+      "countries": [
+        "米国",
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Euronews、Yahoo!リアルタイム検索",
+      "url": "https://euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "korea-students-rally",
+      "rank": 4,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "韓国の大学生、大法院長弾劾の動きに反対しきょう集会",
+      "summary": "ソウル大学など5大学の学生会が大法院長（最高裁長官）に対する弾劾訴追の動きを批判する声明を出し、約5000人の学生が23日夕方にソウル・新村で集会を開いた後、国会のある汝矣島まで行進する予定と報じられた。",
+      "point": "21日に計画が伝わった動きの続報で、参加規模が明らかになり改めて注目された。",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "SBS",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008905696",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "china-speculum-redesign",
+      "rank": 5,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "婦人科検診の器具「アヒルのくちばし」改良求める声、微博で上位に",
+      "summary": "中国のテレビドラマで、女性が婦人科検診を泣きながら受ける場面が放送されたことをきっかけに、検診に使う器具（通称「アヒルのくちばし」）の痛みや不安を語る投稿が増え、改良を求める話題が微博の上位に入った。",
+      "point": "多くの女性が抱えてきた身近な不安が、ドラマを通じて一気に共有された。",
+      "countries": [
+        "中国"
+      ],
+      "services": [
+        "Weibo"
+      ],
+      "source": "Trending on Weibo",
+      "url": "https://www.trendingonweibo.com/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "vande-bharat-kashmir-snow",
+      "rank": 6,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "雪のカシミールを走る高速列車、インドで動画が人気",
+      "summary": "インド北部カシミール地方のアナントナグで、大雪の中を走るスリナガル行き高速列車「ヴァンデ・バーラト」の動画が共有され、「ナルニアのよう」と景色をたたえる声が相次いだ。この路線は氷点下20度でも運行できる設計とされる。",
+      "point": "雪景色の美しさとインドの新しい鉄道網への誇りが重なって広がった。",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "SNS全般"
+      ],
+      "source": "India TV News",
+      "url": "https://www.indiatvnews.com/trending/offbeat/vande-bharat-viral-video-snowy-journey-through-kashmir-leaves-internet-spellbound-2026-12-22-1062529",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "beijing-dumpling-solstice",
+      "rank": 7,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "冬至に北京の餃子店で2万組待ち、行列の代行転売まで",
+      "summary": "冬至に餃子を食べる習慣がある中国で、北京の人気餃子店の待ち組数が2万組を超え、順番待ちの権利を転売する人まで現れたことが微博で話題になった。",
+      "point": "季節の風物詩が想像を超える規模になったことが驚きを呼んだ。",
+      "countries": [
+        "中国"
+      ],
+      "services": [
+        "Weibo"
+      ],
+      "source": "Trending on Weibo",
+      "url": "https://www.trendingonweibo.com/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "korea-seocheon-quake",
+      "rank": 8,
+      "importance": 1,
+      "category": "ニュース・社会",
+      "title": "韓国・忠清南道でM3.6、今年の朝鮮半島で最大の地震",
+      "summary": "韓国中西部の忠清南道舒川でマグニチュード3.6の地震があり、今年朝鮮半島で起きた地震として最大となった。行政安全省は地震の危機警報を「注意」段階で発令した。",
+      "point": "",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "SBS",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008905696",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "snow-face-print",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "雪に転んだ子の「顔の跡」がくっきり、TikTok動画が人気",
+      "summary": "雪の上で転んだ女の子の顔の形が、歯の跡まで雪にくっきり残った様子を父親が笑いながら撮影したTikTok動画が広がり、「超音波写真みたい」といったコメントが寄せられている。",
+      "point": "",
+      "countries": [
+        "英語圏"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-22-2026-kiddo-leaves-hilarious-imprint-after-taking-a-spill-in-the-snow-3544114",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "brazil-river-santa",
+      "rank": 10,
+      "importance": 1,
+      "category": "その他",
+      "title": "船で来るサンタ、アマゾン川沿いの子どもに贈り物",
+      "summary": "ブラジル・マナウス近郊で、サンタに扮した62歳の男性が船で川沿いの集落を回り、道路では行きにくい地域の子どもたちにおもちゃやボールを届けた。ボランティアによる取り組みで、その様子を伝える動画が共有されている。",
+      "point": "",
+      "countries": [
+        "ブラジル"
+      ],
+      "services": [
+        "SNS全般"
+      ],
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/22/santa-claus-brings-christmas-joy-to-remote-riverside-children-in-brazil",
+      "publishedAt": "2026-12-22"
+    }
+  ]
+}
