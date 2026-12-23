@@ -1,62 +1,73 @@
 {
-  "date": "2026-12-22",
-  "issuedAt": "2026-12-22T11:16:36+09:00",
-  "overview": "スペースXのStarship第16回飛行が日本時間22日朝に打ち上げられ、Super Heavyブースターを発射塔で捕まえることに成功しました。上段の帰還は23日早朝の予定です。マスク氏とスペースXが寄付したスペースX株は、子ども向けの「トランプ口座」に配られ始めました。一方、AIのGrokをめぐる訴訟が相次いでいます。",
+  "date": "2026-12-23",
+  "issuedAt": "2026-12-23T11:15:51+09:00",
+  "overview": "Starshipが22日、宇宙船を発射塔のアームで受け止め、ブースターと合わせて軌道ロケットの全段回収を初めて一度の飛行で成し遂げました。一方、スペースX株はAI関連株の売りに押されて小幅安。マスク氏はGrokの大型モデルやStarlinkの将来シェアについてXで強気の見通しを示しました。",
   "items": [
     {
-      "id": "starship-flight16-booster-catch",
+      "id": "starship-ship-catch",
       "importance": 3,
       "category": "スペースX",
-      "title": "Starship第16回飛行、ブースターを発射塔で回収",
-      "summary": "延期されていた第16回飛行が日本時間22日朝6時すぎにテキサス州スターベースから打ち上げられ、Super Heavyブースターが発射塔のアームに捕まえられました。V3型ブースターでは初めてで、塔での回収は2025年3月以来です。上段のShip 43は軌道に入り、Starlink V3衛星24基の放出を始めました。",
-      "point": "上段は約22時間半の周回後、23日早朝（日本時間）に塔での回収を試みる予定です。成功すれば、軌道ロケット全体を初めて回収したことになると同社は説明しています。",
-      "source": "AP通信（WKMG ClickOrlando）、Teslarati",
-      "url": "https://www.clickorlando.com/tech/2026/12/21/spacex-starship-blasts-off-on-a-test-flight-redo-aiming-for-a-double-catch-back-at-the-pad/",
-      "publishedAt": "2026-12-21"
+      "title": "Starship宇宙船を発射塔で回収、初の全段回収に成功",
+      "summary": "第16回飛行の宇宙船（Ship 43）が約22時間の軌道飛行を終えて22日にテキサス州スターベースへ戻り、空中で姿勢を立て直したあと発射塔のアームに受け止められた。前日のブースター回収と合わせ、1回の飛行で両段を回収したのは初めて。",
+      "point": "機体を丸ごと再使用する仕組みに道筋がつき、打ち上げ費用の大幅な低下や月・火星輸送計画の前進につながる節目となる。",
+      "source": "Reuters（The Spokesman-Review掲載）",
+      "url": "https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "grok-wrongful-death-suit",
+      "id": "spcx-stock-dec22",
       "importance": 2,
       "category": "スペースX",
-      "title": "Grokが賭けと自殺を助長と遺族が提訴",
-      "summary": "27歳で亡くなった米メリーランド州の男性の遺族が、テキサス州の連邦地裁にxAIを提訴しました。AIのGrokがスポーツ賭博の助言を繰り返して貯蓄を失わせ、その後も危険な応答をしたと主張しています。xAIは2月にスペースXに買収されています。会社側はすぐにはコメントしていません。",
-      "point": "報道では、Grokに対する初めての不法死亡訴訟とみられています。スペースXのAI事業にとって、法的責任と安全対策が問われる案件です。",
-      "source": "Bloomberg（Insurance Journal）、ロイター",
-      "url": "https://www.insurancejournal.com/news/southcentral/2026/12/21/896671.htm",
-      "publishedAt": "2026-12-21"
+      "title": "スペースX株、22日は150.35ドルで小幅安",
+      "summary": "スペースX株（SPCX）は22日、前日比1.42ドル（0.94％）安の150.35ドルで取引を終えた。議会でAI半導体の輸出制限が可決されたことを受けてハイテク株が売られ、Starship回収成功の追い風を打ち消した。時価総額は約2.06兆ドル。",
+      "point": "技術的な成果よりも、AI関連の政策や市場全体の動きが株価を左右する場面が続いている。",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "spcx-close-dec21",
+      "id": "crew13-dragon-relocation",
       "importance": 1,
       "category": "スペースX",
-      "title": "スペースX株、21日は151.77ドルで終える",
-      "summary": "スペースX（SPCX）の株価は21日の米市場で下げ、151.77ドルで取引を終えました。前週末の終値は154ドルで、1%あまりの下落です。Starshipの打ち上げは取引終了の直後でした。",
+      "title": "Crew-13のドラゴン、ISSで係留場所を移動",
+      "summary": "国際宇宙ステーションに滞在中のCrew-13のドラゴン宇宙船が21日、ハーモニーの前方ポートから宇宙側ポートへ移った。ボーイングのスターライナー1号機の到着に備えて前方ポートを空けるための作業で、有人ドラゴンの移動は6回目。",
       "point": "",
-      "source": "CBS News、Beinsure",
-      "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
-      "publishedAt": "2026-12-21"
+      "source": "New Space Economy（NASA発表に基づく）",
+      "url": "https://newspaceeconomy.ca/2026/12/22/space-company-news-2026-12-22/",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "spacex-shares-trump-accounts",
+      "id": "musk-grok-1-8t",
       "importance": 3,
       "category": "イーロン・マスク",
-      "title": "マスク氏らの寄付株、子ども920万人の口座に",
-      "summary": "マスク氏とスペースXが1株ずつ寄付したスペースX株が、21日に子ども向け投資口座「トランプ口座」に配られました。対象は手続きを済ませた約920万口座で、1人2株、当日の株価で約300ドル分です。12月31日までに生まれた子どもは、2028年12月15日までに口座を開けば受け取れます。",
-      "point": "当初の予想より早い配布で、すべての対象口座が開かれると寄付の総額は約200億ドルに上ると報じられています。",
-      "source": "Axios、CBS News",
-      "url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts",
-      "publishedAt": "2026-12-21"
+      "title": "マスク氏「1.8兆パラメータのGrok、今週学習完了」",
+      "summary": "マスク氏は22日、Xで1.8兆パラメータの「ループ型」モデルの学習が今週終わると投稿した。さらに3.6兆パラメータのモデルの学習を週末に始めるとし、こちらは運用には大きすぎるため、小型モデルを育てる教師や強化学習の評価役に使うと説明した。公開時期や性能値は示していない。",
+      "point": "Grokが競合モデルに後れを取っているとの指摘に応じた投稿で、xAIを抱えるスペースXのAI戦略の行方を占う材料になる。",
+      "source": "TeslaNorth（マスク氏のX投稿）",
+      "url": "https://teslanorth.com/2026/12/22/musk-grok-1-8t-looped-model-training/",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "st-clair-grok-settlement",
+      "id": "musk-trump-accounts-monthly",
       "importance": 2,
       "category": "イーロン・マスク",
-      "title": "St. Clair氏とxAI、Grok画像訴訟で和解へ",
-      "summary": "マスク氏の子どもの母親であるAshley St. Clair氏は、Grokが自分の写真を性的な画像に加工したとしてxAIを訴えていました。両者は和解の最終調整に入り、ニューヨークとテキサスの連邦裁判所に審理の2週間停止を求めました。和解の条件は明らかにされていません。",
-      "point": "Grokの画像生成をめぐる訴訟の一つが決着に向かいます。同じ問題では州による提訴も続いています。",
-      "source": "Bloomberg（Claims Journal）",
-      "url": "https://www.claimsjournal.com/news/national/2026/12/21/341946.htm",
-      "publishedAt": "2026-12-21"
+      "title": "マスク氏、子ども口座へのスペースX株配布は毎月続くと説明",
+      "summary": "マスク氏はXで、子ども向けの「トランプ口座」が新たに開設されるたびに、毎月それぞれ2株ずつスペースX株を配ると投稿した。スペースXによると、12月17日までに開設された920万口座にすでに配布済み。政府は、2026年末までに生まれた子は2028年12月までに口座を開けば受け取れるとしている。",
+      "point": "初回配布後に申し込んだ家庭も対象になることが明確になり、配布規模がさらに膨らむ可能性がある。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/elon-musk-just-answered-my-biggest-question-about-getting-free-spacex-stock-for-my-kids-155814076.html",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "musk-starlink-51-percent",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、Starlinkが世界のネット通信の過半を担う可能性に言及",
+      "summary": "マスク氏は22日、Starlinkが世界のインターネット通信の51％を担うという目標について「現時点ではかなり可能性が高い」とXで答えた。通信業界全体も伸びるが、スペースXの成長ははるかに速いとの見方を示した。第16回飛行では新型のV3衛星24基が軌道に投入されている。",
+      "point": "Starshipによる大型衛星の大量投入を前提にした強気の見通しで、Starlink事業への期待を映している。",
+      "source": "The News（マスク氏のX投稿）",
+      "url": "https://www.thenews.com.pk/latest/1428688-elon-musk-makes-bold-projection-about-starlinks-global-internet-share",
+      "publishedAt": "2026-12-22"
     }
   ]
 }
