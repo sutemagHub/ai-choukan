@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-23",
-  "issuedAt": "2026-12-23T11:15:51+09:00",
-  "overview": "Starshipが22日、宇宙船を発射塔のアームで受け止め、ブースターと合わせて軌道ロケットの全段回収を初めて一度の飛行で成し遂げました。一方、スペースX株はAI関連株の売りに押されて小幅安。マスク氏はGrokの大型モデルやStarlinkの将来シェアについてXで強気の見通しを示しました。",
+  "date": "2026-12-24",
+  "issuedAt": "2026-12-24T11:16:07+09:00",
+  "overview": "スペースXが2027年にNvidiaのAI半導体を約2500億ドル分購入する見通しだと米紙が報じ、23日の株価は3％高と反発しました。Starshipの全段回収を受け、マスク氏は機体を再び飛ばすと表明。米上院議員はマスク氏ら大手AI企業トップに内部告発者への報復をしないよう書簡を送りました。",
   "items": [
     {
-      "id": "starship-ship-catch",
+      "id": "nvidia-250b-chips",
       "importance": 3,
       "category": "スペースX",
-      "title": "Starship宇宙船を発射塔で回収、初の全段回収に成功",
-      "summary": "第16回飛行の宇宙船（Ship 43）が約22時間の軌道飛行を終えて22日にテキサス州スターベースへ戻り、空中で姿勢を立て直したあと発射塔のアームに受け止められた。前日のブースター回収と合わせ、1回の飛行で両段を回収したのは初めて。",
-      "point": "機体を丸ごと再使用する仕組みに道筋がつき、打ち上げ費用の大幅な低下や月・火星輸送計画の前進につながる節目となる。",
-      "source": "Reuters（The Spokesman-Review掲載）",
-      "url": "https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/",
-      "publishedAt": "2026-12-22"
+      "title": "スペースX、来年Nvidia製AI半導体を2500億ドル購入か",
+      "summary": "ニューヨーク・タイムズは、スペースXが2027年に約2500億ドル分のNvidia製AI半導体を購入する見通しだと報じた。実現すればNvidiaの年間売上高見通しの3分の1を超え、同社の最大の顧客となる。スペースXはすでに約200万個のNvidia製チップを運用しているとされる。両社はこの金額についてコメントしていない。",
+      "point": "xAIを統合したスペースXのAI投資の規模を示す報道で、計算能力を2027年末に13ギガワットへ広げる目標とも重なる。一方、特定顧客への依存を懸念するアナリストもいる。",
+      "source": "Techstrong.ai（ニューヨーク・タイムズ報道に基づく）",
+      "url": "https://techstrong.ai/articles/spacex-eyes-250-billion-nvidia-chip-order-report/",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "spcx-stock-dec22",
+      "id": "spcx-stock-dec23",
       "importance": 2,
       "category": "スペースX",
-      "title": "スペースX株、22日は150.35ドルで小幅安",
-      "summary": "スペースX株（SPCX）は22日、前日比1.42ドル（0.94％）安の150.35ドルで取引を終えた。議会でAI半導体の輸出制限が可決されたことを受けてハイテク株が売られ、Starship回収成功の追い風を打ち消した。時価総額は約2.06兆ドル。",
-      "point": "技術的な成果よりも、AI関連の政策や市場全体の動きが株価を左右する場面が続いている。",
+      "title": "スペースX株、23日は3％高の154.91ドル",
+      "summary": "スペースX株（SPCX）は23日、前日比4.56ドル（3.03％）高の154.91ドルで取引を終えた。Nvidiaとの半導体取引の報道に加え、Starshipの全段回収成功や証券会社による投資判断の引き上げが買い材料となった。Nvidia株も約4％上げた。",
+      "point": "前日のAI関連株安による下落を取り戻した。上場時の水準はなお下回っている。",
       "source": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/",
-      "publishedAt": "2026-12-22"
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "crew13-dragon-relocation",
+      "id": "grok-bot-imessage",
       "importance": 1,
       "category": "スペースX",
-      "title": "Crew-13のドラゴン、ISSで係留場所を移動",
-      "summary": "国際宇宙ステーションに滞在中のCrew-13のドラゴン宇宙船が21日、ハーモニーの前方ポートから宇宙側ポートへ移った。ボーイングのスターライナー1号機の到着に備えて前方ポートを空けるための作業で、有人ドラゴンの移動は6回目。",
+      "title": "Grok Bot、iPhoneのメッセージアプリに対応",
+      "summary": "スペースX傘下のAI「Grok Bot」が22日、アップルのiMessageで使えるようになった。iPhoneの利用者は直接メッセージを送ったり、既存のグループチャットに加えたりできる。iOS 18以降と対象のGrok有料プランが必要。",
       "point": "",
-      "source": "New Space Economy（NASA発表に基づく）",
-      "url": "https://newspaceeconomy.ca/2026/12/22/space-company-news-2026-12-22/",
-      "publishedAt": "2026-12-22"
+      "source": "TeslaNorth（Grok Bot公式アカウントの投稿）",
+      "url": "https://teslanorth.com/2026/12/23/grok-bot-imessage-group-chats",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "musk-grok-1-8t",
+      "id": "blumenthal-whistleblower-letter",
       "importance": 3,
       "category": "イーロン・マスク",
-      "title": "マスク氏「1.8兆パラメータのGrok、今週学習完了」",
-      "summary": "マスク氏は22日、Xで1.8兆パラメータの「ループ型」モデルの学習が今週終わると投稿した。さらに3.6兆パラメータのモデルの学習を週末に始めるとし、こちらは運用には大きすぎるため、小型モデルを育てる教師や強化学習の評価役に使うと説明した。公開時期や性能値は示していない。",
-      "point": "Grokが競合モデルに後れを取っているとの指摘に応じた投稿で、xAIを抱えるスペースXのAI戦略の行方を占う材料になる。",
-      "source": "TeslaNorth（マスク氏のX投稿）",
-      "url": "https://teslanorth.com/2026/12/22/musk-grok-1-8t-looped-model-training/",
-      "publishedAt": "2026-12-22"
+      "title": "上院議員、マスク氏らAI企業トップに内部告発者保護を要請",
+      "summary": "米上院常設調査小委員会のブルーメンソール筆頭理事は23日、マスク氏のほかメタ、OpenAI、グーグルの各トップに書簡を送り、内部告発者や調査に協力する人への報復をしないよう求めた。マスク氏宛ての書簡では、Grokの安全性を警告した後に解雇されたと主張する元xAI社員の訴訟に触れている。資料の提出要求や期限はない。",
+      "point": "Grokの安全性をめぐる訴訟が相次ぐなか、議会の監視がスペースXのAI事業にも及んでいることを示す。",
+      "source": "米上院国土安全保障・政府問題委員会（書簡）",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2026.12.23-Letters-from-Senator-Blumenthal-to-AI-Companies-on-Whistleblower-Retaliation.pdf",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "musk-trump-accounts-monthly",
+      "id": "musk-net-worth-930b",
       "importance": 2,
       "category": "イーロン・マスク",
-      "title": "マスク氏、子ども口座へのスペースX株配布は毎月続くと説明",
-      "summary": "マスク氏はXで、子ども向けの「トランプ口座」が新たに開設されるたびに、毎月それぞれ2株ずつスペースX株を配ると投稿した。スペースXによると、12月17日までに開設された920万口座にすでに配布済み。政府は、2026年末までに生まれた子は2028年12月までに口座を開けば受け取れるとしている。",
-      "point": "初回配布後に申し込んだ家庭も対象になることが明確になり、配布規模がさらに膨らむ可能性がある。",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/elon-musk-just-answered-my-biggest-question-about-getting-free-spacex-stock-for-my-kids-155814076.html",
-      "publishedAt": "2026-12-22"
+      "title": "マスク氏の資産、今年2030億ドル増の9300億ドル",
+      "summary": "米フォーブスの推計で、マスク氏の純資産は約9300億ドルとなり、2026年の1年間で過去最大の2030億ドル増えた。最大の要因は筆頭株主であるスペースXの6月の上場。世界一の富豪は4年連続となる。",
+      "point": "資産の大半がスペースX株で占められており、同社の株価がマスク氏の資産額を大きく左右する構図になっている。",
+      "source": "アルジャジーラ（フォーブス推計）",
+      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "musk-starlink-51-percent",
-      "importance": 2,
+      "id": "musk-starship-reflown",
+      "importance": 1,
       "category": "イーロン・マスク",
-      "title": "マスク氏、Starlinkが世界のネット通信の過半を担う可能性に言及",
-      "summary": "マスク氏は22日、Starlinkが世界のインターネット通信の51％を担うという目標について「現時点ではかなり可能性が高い」とXで答えた。通信業界全体も伸びるが、スペースXの成長ははるかに速いとの見方を示した。第16回飛行では新型のV3衛星24基が軌道に投入されている。",
-      "point": "Starshipによる大型衛星の大量投入を前提にした強気の見通しで、Starlink事業への期待を映している。",
-      "source": "The News（マスク氏のX投稿）",
-      "url": "https://www.thenews.com.pk/latest/1428688-elon-musk-makes-bold-projection-about-starlinks-global-internet-share",
-      "publishedAt": "2026-12-22"
+      "title": "マスク氏、回収したStarship両段は「再び飛ばす」",
+      "summary": "第16回飛行で発射塔に回収されたブースターと宇宙船について、マスク氏はXで、どちらも状態は良好で再飛行させると投稿した。NASAのアイザックマン長官もXで成功を祝った。",
+      "point": "",
+      "source": "Deseret News",
+      "url": "https://www.deseret.com/business/2026/12/23/spacex-nasa-starship-elon-musk-spaceship-recovery-booster-upper-stage-ipo-moon-mission-starlink-space-passenger-service/",
+      "publishedAt": "2026-12-23"
     }
   ]
 }
