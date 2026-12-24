@@ -1,56 +1,16 @@
 {
-  "date": "2026-12-23",
-  "issuedAt": "2026-12-23T11:22:10+09:00",
-  "overview": "世界では実写版『ゼルダの伝説』の初映像公開と、エヌビディア格下げによる半導体株の下落が大きな話題に。中国の微博では冬至の行列や婦人科検診の器具をめぐる投稿、インドでは雪の中を走る高速列車の動画が注目され、日本でもゼルダや半導体株の話題で盛り上がりました。",
+  "date": "2026-12-24",
+  "issuedAt": "2026-12-24T11:21:25+09:00",
+  "overview": "世界ではクリント・イーストウッドさんの訃報に追悼が集まり、クリスマスイブを前に「24/25/26」の日付ネタが英語圏で拡散しています。日本ではケンタッキーの大規模な会員情報流出の恐れとオリコン年間ランキングが大きな話題に、韓国ではSK会長の離婚訴訟の確定判決が注目されています。",
   "items": [
     {
-      "id": "zelda-movie-direct",
+      "id": "clint-eastwood-dies",
       "rank": 1,
       "importance": 3,
       "category": "エンタメ",
-      "title": "実写版『ゼルダの伝説』初映像、任天堂が特別配信で公開",
-      "summary": "任天堂は12月22日、実写映画『ゼルダの伝説』の特別なNintendo Directを配信し、リンクやゼルダの姿を含む初の本編映像を公開した。配信直後から日本や米国のファンが映像の感想を投稿し、キャラクターの見た目をめぐる議論も広がっている。",
-      "point": "世界的な人気ゲームの初の実写化で、宮本茂氏が事前に告知していたため注目が集中した。",
-      "countries": [
-        "日本",
-        "米国"
-      ],
-      "services": [
-        "X",
-        "YouTube"
-      ],
-      "source": "GamesBeat、Game Informer、GosuGamers",
-      "url": "https://gamesbeat.com/nintendo-to-reveal-legend-of-zelda-movie-footage-during-december-22-livestream/",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "nvidia-sp-downgrade",
-      "rank": 2,
-      "importance": 3,
-      "category": "経済",
-      "title": "S&Pがエヌビディアを格下げ、半導体株が軒並み下落",
-      "summary": "S&Pグローバルは22日、エヌビディアの長期信用格付けをAAからAA-に1段階引き下げ、見通しをネガティブとした。内部統制や輸出規制をめぐる議会調査への懸念が理由で、同社株は約5%下落し、AMDやSKハイニックスなども値を下げた。日本でもキオクシア株の急な値動きに個人投資家の投稿が相次いだ。",
-      "point": "AI相場の中心銘柄への格下げで、米国・韓国・日本の投資家が一斉に反応した。",
-      "countries": [
-        "米国",
-        "日本",
-        "韓国"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "Yahoo Finance、The National、Yahoo!リアルタイム検索",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "starship-flight16-delay",
-      "rank": 3,
-      "importance": 2,
-      "category": "テクノロジー",
-      "title": "スターシップ16回目の試験飛行、燃料漏れで延期",
-      "summary": "スペースXは米テキサス州で予定していた大型ロケット「スターシップ」の16回目の試験飛行を、打ち上げ約20分前に地上設備の推進剤漏れで中止した。予備日での再挑戦も見送られ、次の機会は1月以降になる可能性がある。日本のXでも中継を見守ったファンから残念がる声と次回への期待が寄せられた。",
-      "point": "毎回世界同時に中継を見る人が多く、延期の知らせもすぐに広がった。",
+      "title": "クリント・イーストウッドさん死去、96歳",
+      "summary": "俳優・映画監督のクリント・イーストウッドさんが22日（米国時間）、カリフォルニア州の自宅で亡くなりました。家族の広報担当が発表し、死因は老衰と説明。アカデミー賞を4度受賞した功績を振り返る投稿が世界で相次ぎ、日本でも代表作や影響を受けた作品を語る声が広がっています。",
+      "point": "西部劇から『許されざる者』『ミリオンダラー・ベイビー』まで、半世紀以上第一線に立った映画人の訃報で、世代を超えて追悼が集まっているため。",
       "countries": [
         "米国",
         "日本"
@@ -58,135 +18,172 @@
       "services": [
         "X"
       ],
-      "source": "Euronews、Yahoo!リアルタイム検索",
-      "url": "https://euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
-      "publishedAt": "2026-12-20"
+      "source": "CBS News、Yahoo!リアルタイム検索",
+      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "korea-students-rally",
+      "id": "kfc-japan-data-leak",
+      "rank": 2,
+      "importance": 3,
+      "category": "テクノロジー",
+      "title": "ケンタッキー、最大1745万人分の会員情報流出の恐れ",
+      "summary": "日本ケンタッキー・フライド・チキンは、外部のデータ分析サービスへの不正アクセスにより、アプリ会員最大約1745万人分の情報が流出した可能性があると発表しました。KFCカードの番号と暗証番号も対象に含まれ、一部機能を停止。クリスマス直前の発表で、Xでは関連語がトレンド入りしました。",
+      "point": "クリスマスに利用が集中する時期と重なり、自分のアカウントやカードの扱いを確かめる人が多いため。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "ITmedia NEWS、トレンドカレンダー",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "chey-roh-supreme-court",
+      "rank": 3,
+      "importance": 2,
+      "category": "経済",
+      "title": "SK会長の離婚訴訟、韓国大法院が9440億ウォン分与を確定",
+      "summary": "韓国の大法院は24日、SKグループの崔泰源会長が元妻の盧素英氏に財産分与として約9440億ウォンを支払うとした判決を確定させました。9年に及んだ法廷争いの決着として、韓国の主要メディアが速報で伝え、ネット上でも大きく取り上げられています。",
+      "point": "韓国の財閥トップをめぐる過去最大級の財産分与で、長く注目されてきた裁判の最終判断だったため。",
+      "countries": [
+        "韓国"
+      ],
+      "services": [],
+      "source": "京郷新聞、SBS",
+      "url": "https://www.khan.co.kr/article/202612241024001/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "christmas-eve-242526",
       "rank": 4,
       "importance": 2,
-      "category": "ニュース・社会",
-      "title": "韓国の大学生、大法院長弾劾の動きに反対しきょう集会",
-      "summary": "ソウル大学など5大学の学生会が大法院長（最高裁長官）に対する弾劾訴追の動きを批判する声明を出し、約5000人の学生が23日夕方にソウル・新村で集会を開いた後、国会のある汝矣島まで行進する予定と報じられた。",
-      "point": "21日に計画が伝わった動きの続報で、参加規模が明らかになり改めて注目された。",
+      "category": "ネット文化",
+      "title": "「24/25/26」は史上初？クリスマスの日付ネタが拡散",
+      "summary": "イブ（24日）、クリスマス（25日）、2026年を並べた「24/25/26」を「史上初」とする投稿が、XやThreadsから短尺動画へと広がっています。実際にはどの日付表記でもこの並びにはならず、同じ数字の並びは1926年にもあったとする解説記事も出ています。",
+      "point": "覚えやすい数字の並びと「史上初」という言い回しが、シェアと検証の両方を呼んでいるため。",
       "countries": [
-        "韓国"
+        "米国"
       ],
       "services": [
-        "ニュースサイト"
+        "X",
+        "Threads",
+        "TikTok"
       ],
-      "source": "SBS",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008905696",
+      "source": "TrendRundown、GSM Global News",
+      "url": "https://trendrundown.com/x/what-does-24-25-26-mean",
       "publishedAt": "2026-12-23"
     },
     {
-      "id": "china-speculum-redesign",
+      "id": "oricon-annual-2026",
       "rank": 5,
       "importance": 2,
-      "category": "ニュース・社会",
-      "title": "婦人科検診の器具「アヒルのくちばし」改良求める声、微博で上位に",
-      "summary": "中国のテレビドラマで、女性が婦人科検診を泣きながら受ける場面が放送されたことをきっかけに、検診に使う器具（通称「アヒルのくちばし」）の痛みや不安を語る投稿が増え、改良を求める話題が微博の上位に入った。",
-      "point": "多くの女性が抱えてきた身近な不安が、ドラマを通じて一気に共有された。",
+      "category": "エンタメ",
+      "title": "オリコン年間ランキング2026発表、米津玄師がデジタル3部門1位",
+      "summary": "オリコンが2026年の年間ランキングを発表しました。米津玄師さんがソロ歌手として初めて年間デジタル3部門で1位となったほか、M!LKやNumber_i、EBiDANなども各部門の年間1位に。Xでは「#オリコン2026」がトレンド上位に入り、ファンの祝福が続いています。",
+      "point": "1年の集大成となる発表で、各アーティストのコメントとあわせて多くのファンが反応しているため。",
       "countries": [
-        "中国"
+        "日本"
       ],
       "services": [
-        "Weibo"
+        "X"
       ],
-      "source": "Trending on Weibo",
-      "url": "https://www.trendingonweibo.com/",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "vande-bharat-kashmir-snow",
-      "rank": 6,
-      "importance": 2,
-      "category": "ネット文化",
-      "title": "雪のカシミールを走る高速列車、インドで動画が人気",
-      "summary": "インド北部カシミール地方のアナントナグで、大雪の中を走るスリナガル行き高速列車「ヴァンデ・バーラト」の動画が共有され、「ナルニアのよう」と景色をたたえる声が相次いだ。この路線は氷点下20度でも運行できる設計とされる。",
-      "point": "雪景色の美しさとインドの新しい鉄道網への誇りが重なって広がった。",
-      "countries": [
-        "インド"
-      ],
-      "services": [
-        "SNS全般"
-      ],
-      "source": "India TV News",
-      "url": "https://www.indiatvnews.com/trending/offbeat/vande-bharat-viral-video-snowy-journey-through-kashmir-leaves-internet-spellbound-2026-12-22-1062529",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "beijing-dumpling-solstice",
-      "rank": 7,
-      "importance": 2,
-      "category": "ネット文化",
-      "title": "冬至に北京の餃子店で2万組待ち、行列の代行転売まで",
-      "summary": "冬至に餃子を食べる習慣がある中国で、北京の人気餃子店の待ち組数が2万組を超え、順番待ちの権利を転売する人まで現れたことが微博で話題になった。",
-      "point": "季節の風物詩が想像を超える規模になったことが驚きを呼んだ。",
-      "countries": [
-        "中国"
-      ],
-      "services": [
-        "Weibo"
-      ],
-      "source": "Trending on Weibo",
-      "url": "https://www.trendingonweibo.com/",
-      "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "korea-seocheon-quake",
-      "rank": 8,
-      "importance": 1,
-      "category": "ニュース・社会",
-      "title": "韓国・忠清南道でM3.6、今年の朝鮮半島で最大の地震",
-      "summary": "韓国中西部の忠清南道舒川でマグニチュード3.6の地震があり、今年朝鮮半島で起きた地震として最大となった。行政安全省は地震の危機警報を「注意」段階で発令した。",
-      "point": "",
-      "countries": [
-        "韓国"
-      ],
-      "services": [
-        "ニュースサイト"
-      ],
-      "source": "SBS",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008905696",
+      "source": "ORICON NEWS、トレンドカレンダー",
+      "url": "https://www.oricon.co.jp/news/2501575/full/",
       "publishedAt": "2026-12-23"
     },
     {
-      "id": "snow-face-print",
+      "id": "patriots-beat-chiefs-x",
+      "rank": 6,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "ペイトリオッツがチーフス撃破、公式Xが予想外した解説者に反応",
+      "summary": "NFLのペイトリオッツは月曜夜の試合で敵地のチーフスに23－20で勝利。負傷したドレイク・メイに代わり先発したトミー・デヴィートが2タッチダウンを決めました。試合後、球団の公式Xがチーフス勝利を予想した解説者10人の名前を挙げて投稿し、ファンの間で賛否が飛び交っています。",
+      "point": "控えQBでの番狂わせに加え、球団公式アカウントの挑発的な投稿が議論を呼んだため。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/patriots-x-account-calls-out-analysts-chiefs-mnf-reactions/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "hungary-christmas-eve-holiday",
+      "rank": 7,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "ハンガリーで12月24日が初めての祝日に",
+      "summary": "ハンガリーでは今年から12月24日のクリスマスイブが公式の祝日になり、きょうが初めての適用日です。11月に国会が全会一致で法案を可決し、飲食店やホテルなどを除いて多くの店が休業します。SNSでは新しい休日の過ごし方を伝える投稿が見られます。",
+      "point": "家族で過ごす伝統のイブが正式な休日となる初めての年で、欧州の他国との違いにも関心が集まっているため。",
+      "countries": [
+        "ハンガリー"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Legit.ng",
+      "url": "https://www.legit.ng/world/europe/1739412-december-24-public-holiday-starting-year/",
+      "publishedAt": "2026-11-03"
+    },
+    {
+      "id": "cold-moon-christmas-eve",
+      "rank": 8,
+      "importance": 1,
+      "category": "その他",
+      "title": "年内最後の満月がイブに、「スーパームーン」がトレンド入り",
+      "summary": "クリスマスイブの24日、日本のXでは「スーパームーン」「コールドムーン」「最後の満月」が上位に並びました。年内最後の満月とイブが重なり、夜空の写真を投稿しようと呼びかける声が広がっています。",
+      "point": "",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "トレンドカレンダー",
+      "url": "https://jp.trend-calendar.com/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "maltipoo-snow-video",
       "rank": 9,
       "importance": 1,
       "category": "ネット文化",
-      "title": "雪に転んだ子の「顔の跡」がくっきり、TikTok動画が人気",
-      "summary": "雪の上で転んだ女の子の顔の形が、歯の跡まで雪にくっきり残った様子を父親が笑いながら撮影したTikTok動画が広がり、「超音波写真みたい」といったコメントが寄せられている。",
+      "title": "雪まみれの子犬が玄関で「入れて」、TikTok動画が人気",
+      "summary": "巻き毛のマルプー（マルチーズとプードルのミックス）が雪の中を走り回り、毛に雪の玉をたくさん付けたまま玄関の階段を上って家に入りたがる動画がTikTokで人気です。飼い主は「プードルの毛と雪は相性が悪いと知らなかった」と添えています。",
       "point": "",
       "countries": [
-        "英語圏"
+        "米国"
       ],
       "services": [
         "TikTok"
       ],
       "source": "TAG24",
-      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-22-2026-kiddo-leaves-hilarious-imprint-after-taking-a-spill-in-the-snow-3544114",
-      "publishedAt": "2026-12-22"
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-23-2026-curly-pup-is-adorably-covered-in-snow-after-eventful-winter-day-3544115",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "brazil-river-santa",
+      "id": "aiba-masaki-birthday",
       "rank": 10,
       "importance": 1,
-      "category": "その他",
-      "title": "船で来るサンタ、アマゾン川沿いの子どもに贈り物",
-      "summary": "ブラジル・マナウス近郊で、サンタに扮した62歳の男性が船で川沿いの集落を回り、道路では行きにくい地域の子どもたちにおもちゃやボールを届けた。ボランティアによる取り組みで、その様子を伝える動画が共有されている。",
+      "category": "エンタメ",
+      "title": "嵐・相葉雅紀さんの誕生日、祝福のハッシュタグが上位に",
+      "summary": "12月24日は嵐の相葉雅紀さんの誕生日で、日本のXでは「#相葉雅紀誕生祭2026」「相葉ちゃん」などが朝からトレンド上位に入りました。クリスマスイブと重なる誕生日を祝う投稿がファンの間で続いています。",
       "point": "",
       "countries": [
-        "ブラジル"
+        "日本"
       ],
       "services": [
-        "SNS全般"
+        "X"
       ],
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/22/santa-claus-brings-christmas-joy-to-remote-riverside-children-in-brazil",
-      "publishedAt": "2026-12-22"
+      "source": "トレンドカレンダー",
+      "url": "https://jp.trend-calendar.com/",
+      "publishedAt": "2026-12-24"
     }
   ]
 }

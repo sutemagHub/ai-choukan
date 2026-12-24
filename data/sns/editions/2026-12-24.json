@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-24",
+  "issuedAt": "2026-12-24T11:21:25+09:00",
+  "overview": "世界ではクリント・イーストウッドさんの訃報に追悼が集まり、クリスマスイブを前に「24/25/26」の日付ネタが英語圏で拡散しています。日本ではケンタッキーの大規模な会員情報流出の恐れとオリコン年間ランキングが大きな話題に、韓国ではSK会長の離婚訴訟の確定判決が注目されています。",
+  "items": [
+    {
+      "id": "clint-eastwood-dies",
+      "rank": 1,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "クリント・イーストウッドさん死去、96歳",
+      "summary": "俳優・映画監督のクリント・イーストウッドさんが22日（米国時間）、カリフォルニア州の自宅で亡くなりました。家族の広報担当が発表し、死因は老衰と説明。アカデミー賞を4度受賞した功績を振り返る投稿が世界で相次ぎ、日本でも代表作や影響を受けた作品を語る声が広がっています。",
+      "point": "西部劇から『許されざる者』『ミリオンダラー・ベイビー』まで、半世紀以上第一線に立った映画人の訃報で、世代を超えて追悼が集まっているため。",
+      "countries": [
+        "米国",
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "CBS News、Yahoo!リアルタイム検索",
+      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "kfc-japan-data-leak",
+      "rank": 2,
+      "importance": 3,
+      "category": "テクノロジー",
+      "title": "ケンタッキー、最大1745万人分の会員情報流出の恐れ",
+      "summary": "日本ケンタッキー・フライド・チキンは、外部のデータ分析サービスへの不正アクセスにより、アプリ会員最大約1745万人分の情報が流出した可能性があると発表しました。KFCカードの番号と暗証番号も対象に含まれ、一部機能を停止。クリスマス直前の発表で、Xでは関連語がトレンド入りしました。",
+      "point": "クリスマスに利用が集中する時期と重なり、自分のアカウントやカードの扱いを確かめる人が多いため。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "ITmedia NEWS、トレンドカレンダー",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "chey-roh-supreme-court",
+      "rank": 3,
+      "importance": 2,
+      "category": "経済",
+      "title": "SK会長の離婚訴訟、韓国大法院が9440億ウォン分与を確定",
+      "summary": "韓国の大法院は24日、SKグループの崔泰源会長が元妻の盧素英氏に財産分与として約9440億ウォンを支払うとした判決を確定させました。9年に及んだ法廷争いの決着として、韓国の主要メディアが速報で伝え、ネット上でも大きく取り上げられています。",
+      "point": "韓国の財閥トップをめぐる過去最大級の財産分与で、長く注目されてきた裁判の最終判断だったため。",
+      "countries": [
+        "韓国"
+      ],
+      "services": [],
+      "source": "京郷新聞、SBS",
+      "url": "https://www.khan.co.kr/article/202612241024001/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "christmas-eve-242526",
+      "rank": 4,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "「24/25/26」は史上初？クリスマスの日付ネタが拡散",
+      "summary": "イブ（24日）、クリスマス（25日）、2026年を並べた「24/25/26」を「史上初」とする投稿が、XやThreadsから短尺動画へと広がっています。実際にはどの日付表記でもこの並びにはならず、同じ数字の並びは1926年にもあったとする解説記事も出ています。",
+      "point": "覚えやすい数字の並びと「史上初」という言い回しが、シェアと検証の両方を呼んでいるため。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X",
+        "Threads",
+        "TikTok"
+      ],
+      "source": "TrendRundown、GSM Global News",
+      "url": "https://trendrundown.com/x/what-does-24-25-26-mean",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "oricon-annual-2026",
+      "rank": 5,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "オリコン年間ランキング2026発表、米津玄師がデジタル3部門1位",
+      "summary": "オリコンが2026年の年間ランキングを発表しました。米津玄師さんがソロ歌手として初めて年間デジタル3部門で1位となったほか、M!LKやNumber_i、EBiDANなども各部門の年間1位に。Xでは「#オリコン2026」がトレンド上位に入り、ファンの祝福が続いています。",
+      "point": "1年の集大成となる発表で、各アーティストのコメントとあわせて多くのファンが反応しているため。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "ORICON NEWS、トレンドカレンダー",
+      "url": "https://www.oricon.co.jp/news/2501575/full/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "patriots-beat-chiefs-x",
+      "rank": 6,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "ペイトリオッツがチーフス撃破、公式Xが予想外した解説者に反応",
+      "summary": "NFLのペイトリオッツは月曜夜の試合で敵地のチーフスに23－20で勝利。負傷したドレイク・メイに代わり先発したトミー・デヴィートが2タッチダウンを決めました。試合後、球団の公式Xがチーフス勝利を予想した解説者10人の名前を挙げて投稿し、ファンの間で賛否が飛び交っています。",
+      "point": "控えQBでの番狂わせに加え、球団公式アカウントの挑発的な投稿が議論を呼んだため。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/patriots-x-account-calls-out-analysts-chiefs-mnf-reactions/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "hungary-christmas-eve-holiday",
+      "rank": 7,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "ハンガリーで12月24日が初めての祝日に",
+      "summary": "ハンガリーでは今年から12月24日のクリスマスイブが公式の祝日になり、きょうが初めての適用日です。11月に国会が全会一致で法案を可決し、飲食店やホテルなどを除いて多くの店が休業します。SNSでは新しい休日の過ごし方を伝える投稿が見られます。",
+      "point": "家族で過ごす伝統のイブが正式な休日となる初めての年で、欧州の他国との違いにも関心が集まっているため。",
+      "countries": [
+        "ハンガリー"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Legit.ng",
+      "url": "https://www.legit.ng/world/europe/1739412-december-24-public-holiday-starting-year/",
+      "publishedAt": "2026-11-03"
+    },
+    {
+      "id": "cold-moon-christmas-eve",
+      "rank": 8,
+      "importance": 1,
+      "category": "その他",
+      "title": "年内最後の満月がイブに、「スーパームーン」がトレンド入り",
+      "summary": "クリスマスイブの24日、日本のXでは「スーパームーン」「コールドムーン」「最後の満月」が上位に並びました。年内最後の満月とイブが重なり、夜空の写真を投稿しようと呼びかける声が広がっています。",
+      "point": "",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "トレンドカレンダー",
+      "url": "https://jp.trend-calendar.com/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "maltipoo-snow-video",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "雪まみれの子犬が玄関で「入れて」、TikTok動画が人気",
+      "summary": "巻き毛のマルプー（マルチーズとプードルのミックス）が雪の中を走り回り、毛に雪の玉をたくさん付けたまま玄関の階段を上って家に入りたがる動画がTikTokで人気です。飼い主は「プードルの毛と雪は相性が悪いと知らなかった」と添えています。",
+      "point": "",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-23-2026-curly-pup-is-adorably-covered-in-snow-after-eventful-winter-day-3544115",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "aiba-masaki-birthday",
+      "rank": 10,
+      "importance": 1,
+      "category": "エンタメ",
+      "title": "嵐・相葉雅紀さんの誕生日、祝福のハッシュタグが上位に",
+      "summary": "12月24日は嵐の相葉雅紀さんの誕生日で、日本のXでは「#相葉雅紀誕生祭2026」「相葉ちゃん」などが朝からトレンド上位に入りました。クリスマスイブと重なる誕生日を祝う投稿がファンの間で続いています。",
+      "point": "",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "トレンドカレンダー",
+      "url": "https://jp.trend-calendar.com/",
+      "publishedAt": "2026-12-24"
+    }
+  ]
+}
