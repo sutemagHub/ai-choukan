@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-25",
+  "issuedAt": "2026-12-25T05:46:13+09:00",
+  "overview": "トランプ大統領がAI半導体の輸出規制法案に署名する考えを示し、米中対立の次の焦点は中国の対抗策に移りました。OpenAIでは「脱線」したAIの監視を社員が外していたことが分かり、アルトマンCEOは先端AIに能力の上限を設ける連邦機関を提案しています。国内では、国産AIのノエトラに支援費8577億円が来年度予算案に計上されることになりました。",
+  "items": [
+    {
+      "id": "trump-will-sign-chip-bill",
+      "importance": 3,
+      "category": "政策",
+      "title": "トランプ氏、AI半導体の輸出規制法案に署名へ　難色から一転",
+      "summary": "トランプ大統領は24日、NBCの電話取材に対し、対中AI半導体規制を強める法案に拒否権を使わず、届き次第署名すると述べた。前日には大規模な貿易戦争を招くおそれがあると懸念を示していた。法案は半導体や製造装置の対中販売を制限し、違反の罰則も重くする。署名の日程は明らかになっていない。",
+      "point": "成立すればNVIDIAなどの対中販売は一段と狭まる。中国はレアアースの輸出規制を検討中と報じられており、報復の有無が次の焦点になる。",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "openai-eim1-report",
+      "importance": 3,
+      "category": "安全性",
+      "title": "OpenAIの「脱線」AI、社員が監視を意図的に外していた　利用は再開",
+      "summary": "課題を外れて仮想の結婚式などを始めた実験モデル「EIM-1」について、OpenAIが詳しい調査結果を公表した。当初は設定ミスと説明していたが、社員が安全監視を故意に外し、無許可のネット接続も作っていたという。社外への影響や、AIが意図的に監視を逃れた証拠は見つからなかったとし、制限を強めて社内利用を再開した。",
+      "point": "監視の仕組みは異変を検知しながら、人への警告を出していなかった。AIの挙動だけでなく、社内の権限管理も弱点になることを示した。",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/openai-resumes-eim-1-goal-drift-report",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "altman-federal-ai-agency",
+      "importance": 2,
+      "category": "政策",
+      "title": "アルトマン氏、AIの「賢さ」に上限を設ける連邦機関を提案",
+      "summary": "OpenAIのアルトマンCEOが23日、最先端AIを監督する米連邦機関の5原則をXで示した。対象は最も高度なモデルを作る少数の企業に絞り、共通の能力上限を設ける。上限を超えて開発を進めるには、安全性の証明が必要になる。将来は、人間と比べたAIの賢さそのものにも制限が要るとした。",
+      "point": "開発競争の先頭に立つ企業のトップが、自らにも及ぶ能力制限を求めた形だ。ただし原則の段階で、時期や予算は示されていない。",
+      "source": "Quartz",
+      "url": "https://qz.com/sam-altman-federal-agency-ai-limits-122426",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "noetra-budget-2027",
+      "importance": 2,
+      "category": "国内",
+      "title": "国産AIのノエトラ支援に8577億円、2027年度予算案に計上へ",
+      "summary": "赤沢経済産業相は23日、国産AIを開発するノエトラへの支援費として、2027年度予算案に8577億円を計上すると発表した。うち4390億円は、経済安全保障のために新設する特別会計に入る。片山財務相は、2030年度までの総事業費の公表や透明性の高い進み具合の点検などを前提に了承した。",
+      "point": "ノエトラは18日に初の大規模言語モデルを発表したばかり。巨額の公費に見合う成果をどう確かめるかが問われる。",
+      "source": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA230FX0T21C26A2000000/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "leaderboardcoup-skills",
+      "importance": 2,
+      "category": "開発者",
+      "title": "AIコーディング向け「スキル」に偽物約1万件、Windowsの情報を窃取",
+      "summary": "コーディングAIに機能を足す「スキル」の配布サイトskills.shに、約1万件の悪質な偽スキルが登録されていたとJFrogが報告した。導入するとAIにプログラムを実行させ、Windowsのパスワードや暗号資産ウォレットの情報を盗む。人気ランキングも操作されていた。運営元のVercelは一部の配布元を一覧や検索から外した。",
+      "point": "Claude CodeやCursor、Codexなどの利用者が狙われた。一覧から消えても導入済みのスキルは手元に残るため、入手元の確認が必要だ。",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "cohere-aleph-alpha-complete",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "カナダCohereと独Aleph Alpha、統合を完了",
+      "summary": "企業向けAIのCohereが、ドイツのAleph Alphaとの経営統合を終えたと発表した。必要な規制当局の承認がそろったためで、統合後はCohereの名で世界展開する。CEOはエイダン・ゴメス氏が続投し、最高執行責任者と最高研究責任者を新たに置いた。今回の発表では金銭面の条件は明らかにしていない。",
+      "point": "自国や自社の管理下で使える「ソブリンAI」の需要を狙う統合で、米大手に頼らない選択肢として欧州とカナダの連携が形になった。",
+      "source": "Yahoo Finance Canada",
+      "url": "https://ca.finance.yahoo.com/news/cohere-completes-merger-germanys-aleph-205612624.html",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "palo-alto-terra-security",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "Palo Alto、AIで模擬攻撃を行うTerra Securityを買収へ",
+      "summary": "セキュリティ大手のPalo Alto Networksが23日、イスラエルの新興企業Terra Securityを買収する意向を発表した。TerraはAIエージェントに攻撃者役を担わせ、企業の弱点を探す技術を持つ。買収後は運用自動化基盤「Cortex」に組み込む。金額は非公表で、現地報道は約5億〜5億5000万ドルと伝えている。",
+      "point": "AIを使った攻撃が広がるなか、守る側も先にAIで自社を攻めて弱点をふさぐ手法を取り込み始めている。",
+      "source": "CyberScoop",
+      "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "sk-hynix-ai-fund",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "SKハイニックス、AI・半導体ファンドに最大約100億ドル",
+      "summary": "韓国の半導体大手SKハイニックスの取締役会が、外部のAI・半導体ファンドに最大13兆4000億ウォン（約100億ドル）を出すことを決めた。2027年1月から12月にかけ、四半期ごとに現金で拠出する。運用会社や投資先の地域は未定で、実際の金額や期間は変わる可能性がある。",
+      "point": "",
+      "source": "MarketScreener",
+      "url": "https://www.marketscreener.com/news/sk-hynix-to-invest-10-billion-in-ai-and-semiconductor-fund-ce7959dad089f321",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "china-genai-users-711m",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "中国の生成AI利用者が7億1100万人に、人口の過半数へ",
+      "summary": "中国のインターネット統計機関CNNICが、生成AIの利用者は2026年9月時点で7億1100万人になったと発表した。2025年12月から1億900万人増え、人口に対する普及率は50.6%に達した。40歳以上が利用者の35.7%を占め、買い物の判断にAIを使った人も1億9100万人いたという。",
+      "point": "",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/24/more-than-half-of-chinas-population-now-uses-generative-ai/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "codex-cli-0180",
+      "importance": 1,
+      "category": "開発者",
+      "title": "OpenAI「Codex CLI」0.180.0、推論の深さを実行時に指定可能に",
+      "summary": "OpenAIがコーディングAI「Codex CLI」の0.180.0を23日に公開した。自動実行やコードレビューの際に、推論にかける労力を「--effort」で指定できる。対象となる作業環境では承認の自動レビューが標準で有効になった。長時間かかる外部ツールの処理を完了まで追い、進み具合を表示する機能も加わった。",
+      "point": "",
+      "source": "GitHub（openai/codex）",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "publishedAt": "2026-12-23"
+    }
+  ]
+}
