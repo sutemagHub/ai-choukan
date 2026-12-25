@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-26",
+  "issuedAt": "2026-12-26T05:46:41+09:00",
+  "overview": "AI投資を支える資金の流れに、注意信号が相次ぎました。S&PがNVIDIAを格下げし、ソフトバンクグループは米データセンター子会社の上場を一時停止したと報じられています。国内では、AI・半導体・ロボットに2兆円を充てる2027年度予算案が閣議決定されました。",
+  "items": [
+    {
+      "id": "nvidia-sp-downgrade",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "S&P、NVIDIAを「AA-」に格下げ　追加の引き下げも視野",
+      "summary": "格付け大手S&Pが22日、NVIDIAの長期格付けを1段階下げてAA-とし、見通しも「弱含み」にした。主な理由は業績ではなく、輸出規制をめぐる調査が続くなかでの統治や内部管理への懸念。同社が取引先などのために引き受けた保証は最大1180億ドルに上るが、支払いが生じた例はないという。",
+      "point": "AI投資ブームでは、NVIDIAの信用力が他社の巨額の資金調達を支えている。その土台に注意信号がともった形だ。",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "sb-energy-ipo-pause",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "ソフトバンク、米データセンター子会社の上場を一時停止と報道",
+      "summary": "ソフトバンクグループが、米オハイオ州で総額5000億ドル規模のAIデータセンターを手がけるSB Energyの上場計画を止めたと、ブルームバーグが報じた。50億〜70億ドルを調達する予定だったとされる。会社側は上場計画についてコメントを控え、SB Energyは第1期を2028年までに整える予定に変わりはないとしている。",
+      "point": "NVIDIAによる最大1050億ドルの信用補完は、資金調達や建設の進み具合が条件とされる。巨大AI投資の資金繰りを占う案件だ。",
+      "source": "The Next Web（ブルームバーグの報道を引用）",
+      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "china-warns-chip-bill",
+      "importance": 2,
+      "category": "政策",
+      "title": "中国、米AI半導体法案に「供給網が混乱」と警告　貿易休戦は半年延長",
+      "summary": "トランプ大統領が署名の意向を示したAI半導体の輸出規制法案について、中国商務省は、施行されれば国際的な供給網が大きく混乱し、責任は米国にあると警告した。対抗措置も取る構えだ。一方で両国は、来年1月10日に期限を迎える貿易休戦を7月10日まで延ばすことで合意している。",
+      "point": "休戦を延ばした直後に新たな火種を抱えた形。法案には日本の半導体装置メーカーに影響しうる内容も含まれる。",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "japan-budget-ai-2027",
+      "importance": 2,
+      "category": "国内",
+      "title": "2027年度予算案を閣議決定　AI・半導体・ロボットに2兆円",
+      "summary": "政府は25日、総額151兆円台で過去最大となる2027年度予算案を閣議決定した。新設の成長投資枠は特別会計を含めて約13.1兆円で、TBSの報道によるとAI・半導体・ロボット分野に2兆円を充てる。すでに公表された国産AI「ノエトラ」への支援に続き、AI関連予算の全体像が見えてきた。",
+      "point": "国の支援を呼び水に、民間のAI投資を引き出す狙いがある。予算の成立には国会での審議が必要だ。",
+      "source": "産経新聞（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/6c2e064b3be040e99565b7f0a6b181f89624e89b",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "pentestcode-download-sites",
+      "importance": 2,
+      "category": "安全性",
+      "title": "AIエージェントで配布サイト5か所を乗っ取り、マルウェアに差し替え",
+      "summary": "米Censysは、ロシア語を使う攻撃者が公開型のAI侵入テストツール「PentestCode」を悪用し、ゲームやソフトの配布サイト5か所に侵入したと報告した。約38時間のうちに、配布ファイルをWindows用マルウェアへ差し替えていた。攻撃者のサーバーが無防備に公開されていたため、AIの作業記録から手口が判明した。",
+      "point": "短い指示だけで、AIがサイトごとに違う侵入口を探していた。20〜22日にVimm's Lairなどから入手したファイルは確認が必要だ。",
+      "source": "Cloud Security Alliance",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-agent-download-site-hijack-20261225-csa/",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "omni-cowork-benchmark",
+      "importance": 2,
+      "category": "研究",
+      "title": "会議の録画から資料を直すAI、最高でも成功率4%　アリババなど",
+      "summary": "アリババや大学の研究者が、会議の録画を見て決定事項をファイルの修正に反映できるかを測る評価「Omni-CoWork」を公開した。実際に人が収録した課題では、7種類のAIエージェントの最高でも成功率は4.0%だった。人工的に作った課題でも24.3%にとどまった。",
+      "point": "議事録の要約ができても、議論をくみ取って作業を終えるまでにはまだ距離がある。会議後の作業をAIに任せる際の目安になる。",
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.33997",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "komca-ai-assisted-music",
+      "importance": 1,
+      "category": "政策",
+      "title": "韓国の音楽著作権団体、AIを使った曲の登録を条件付きで解禁",
+      "summary": "韓国音楽著作権協会（KOMCA）が22日の理事会で、AIを補助に使った曲の登録規則を承認した。使用料の対象は人が創作した部分に限られ、使ったAIの申告も求める。指示文を入れただけの曲は対象外で、来年1月から始める。",
+      "point": "",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/entertainment/music/20261223/ai-assisted-songs-can-now-earn-royalties-in-korea-for-human-made-parts",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "baidu-xiaoda",
+      "importance": 1,
+      "category": "プロダクト",
+      "title": "百度、自分から仕事を進める職場向けAI「Xiaoda」を発表",
+      "summary": "中国の百度が、複数の仕事を並行して進める職場向けAIアシスタント「Xiaoda」を発表し、パソコン版ベータの申し込みを始めた。過去のやり取りを覚え、状況の変化を捉えて動くという。同社の企業向け基盤の利用は7000社を超えたとしている。",
+      "point": "",
+      "source": "crypto.news",
+      "url": "https://crypto.news/baidu-xiaoda-ai-assistant-dumate-7000-businesses/",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "amagasaki-ai-poster",
+      "importance": 1,
+      "category": "国内",
+      "title": "尼崎市議会、AI生成の選挙ポスターへの規制を国に求める意見書",
+      "summary": "兵庫県の尼崎市議会が、選挙ポスターに顔写真を載せる場合は候補者本人の写真とするよう、国に規制を求める意見書を可決した。11月の市議補欠選挙で、AIで作ったとみられる別人の顔のポスターが掲示され、議論になっていた。",
+      "point": "",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96292",
+      "publishedAt": "2026-12-23"
+    }
+  ]
+}
