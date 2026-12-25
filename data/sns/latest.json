@@ -1,188 +1,194 @@
 {
-  "date": "2026-12-24",
-  "issuedAt": "2026-12-24T11:21:25+09:00",
-  "overview": "世界ではクリント・イーストウッドさんの訃報に追悼が集まり、クリスマスイブを前に「24/25/26」の日付ネタが英語圏で拡散しています。日本ではケンタッキーの大規模な会員情報流出の恐れとオリコン年間ランキングが大きな話題に、韓国ではSK会長の離婚訴訟の確定判決が注目されています。",
+  "date": "2026-12-25",
+  "issuedAt": "2026-12-25T11:22:28+09:00",
+  "overview": "クリスマス当日の世界では、ローマ教皇のイブのミサでの呼びかけや、米中の貿易休戦延長が大きく共有されました。SNSではピンク色のクリスマス飾りなどの季節の流行が広がり、日本ではマクドナルドと『鬼滅の刃』の新コラボが話題です。",
   "items": [
     {
-      "id": "clint-eastwood-dies",
+      "id": "pope-leo-christmas-eve",
       "rank": 1,
       "importance": 3,
-      "category": "エンタメ",
-      "title": "クリント・イーストウッドさん死去、96歳",
-      "summary": "俳優・映画監督のクリント・イーストウッドさんが22日（米国時間）、カリフォルニア州の自宅で亡くなりました。家族の広報担当が発表し、死因は老衰と説明。アカデミー賞を4度受賞した功績を振り返る投稿が世界で相次ぎ、日本でも代表作や影響を受けた作品を語る声が広がっています。",
-      "point": "西部劇から『許されざる者』『ミリオンダラー・ベイビー』まで、半世紀以上第一線に立った映画人の訃報で、世代を超えて追悼が集まっているため。",
+      "category": "ニュース・社会",
+      "title": "ローマ教皇レオ14世、イブのミサで「分断の世界」に結束訴え",
+      "summary": "教皇レオ14世がバチカンのサンピエトロ大聖堂でクリスマスイブのミサを行い、もつれた国際情勢を1960年代の冷戦期になぞらえながら、他者と分かち合うことを暮らしの規範にしようと呼びかけました。広場の大型画面でも多くの人が見守り、各国のメディアやSNSで説教の内容が共有されています。",
+      "point": "米国出身として初の教皇が迎える2度目のクリスマスで、25日には恒例の「ウルビ・エト・オルビ」も予定されているため。",
       "countries": [
-        "米国",
-        "日本"
+        "バチカン",
+        "フィリピン"
       ],
       "services": [
-        "X"
+        "ニュースサイト"
       ],
-      "source": "CBS News、Yahoo!リアルタイム検索",
-      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-      "publishedAt": "2026-12-22"
+      "source": "Reuters（DZRH掲載）",
+      "url": "https://www.dzrh.com.ph/post/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
+      "publishedAt": "2026-12-25"
     },
     {
-      "id": "kfc-japan-data-leak",
+      "id": "us-china-truce-extended",
       "rank": 2,
       "importance": 3,
-      "category": "テクノロジー",
-      "title": "ケンタッキー、最大1745万人分の会員情報流出の恐れ",
-      "summary": "日本ケンタッキー・フライド・チキンは、外部のデータ分析サービスへの不正アクセスにより、アプリ会員最大約1745万人分の情報が流出した可能性があると発表しました。KFCカードの番号と暗証番号も対象に含まれ、一部機能を停止。クリスマス直前の発表で、Xでは関連語がトレンド入りしました。",
-      "point": "クリスマスに利用が集中する時期と重なり、自分のアカウントやカードの扱いを確かめる人が多いため。",
-      "countries": [
-        "日本"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "ITmedia NEWS、トレンドカレンダー",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
-      "publishedAt": "2026-12-24"
-    },
-    {
-      "id": "chey-roh-supreme-court",
-      "rank": 3,
-      "importance": 2,
       "category": "経済",
-      "title": "SK会長の離婚訴訟、韓国大法院が9440億ウォン分与を確定",
-      "summary": "韓国の大法院は24日、SKグループの崔泰源会長が元妻の盧素英氏に財産分与として約9440億ウォンを支払うとした判決を確定させました。9年に及んだ法廷争いの決着として、韓国の主要メディアが速報で伝え、ネット上でも大きく取り上げられています。",
-      "point": "韓国の財閥トップをめぐる過去最大級の財産分与で、長く注目されてきた裁判の最終判断だったため。",
+      "title": "米中の貿易休戦を6か月延長、2027年7月10日まで",
+      "summary": "米財務省によると、トランプ米大統領と習近平国家主席が貿易休戦を6か月延ばし、2027年7月10日までとすることで合意しました。米市場では中国以外のレアアース供給を担う企業の株が取引前に下落するなど反応が出ており、韓国の主要ニュースでも取り上げられています。",
+      "point": "関税や輸出規制の行方が世界の株式市場やサプライチェーンに直結するため。",
       "countries": [
+        "米国",
+        "中国",
         "韓国"
       ],
-      "services": [],
-      "source": "京郷新聞、SBS",
-      "url": "https://www.khan.co.kr/article/202612241024001/",
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "SBSニュース、Current Logic",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908408",
       "publishedAt": "2026-12-24"
     },
     {
-      "id": "christmas-eve-242526",
-      "rank": 4,
-      "importance": 2,
-      "category": "ネット文化",
-      "title": "「24/25/26」は史上初？クリスマスの日付ネタが拡散",
-      "summary": "イブ（24日）、クリスマス（25日）、2026年を並べた「24/25/26」を「史上初」とする投稿が、XやThreadsから短尺動画へと広がっています。実際にはどの日付表記でもこの並びにはならず、同じ数字の並びは1926年にもあったとする解説記事も出ています。",
-      "point": "覚えやすい数字の並びと「史上初」という言い回しが、シェアと検証の両方を呼んでいるため。",
-      "countries": [
-        "米国"
-      ],
-      "services": [
-        "X",
-        "Threads",
-        "TikTok"
-      ],
-      "source": "TrendRundown、GSM Global News",
-      "url": "https://trendrundown.com/x/what-does-24-25-26-mean",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "oricon-annual-2026",
-      "rank": 5,
+      "id": "mcdonalds-kimetsu-2",
+      "rank": 3,
       "importance": 2,
       "category": "エンタメ",
-      "title": "オリコン年間ランキング2026発表、米津玄師がデジタル3部門1位",
-      "summary": "オリコンが2026年の年間ランキングを発表しました。米津玄師さんがソロ歌手として初めて年間デジタル3部門で1位となったほか、M!LKやNumber_i、EBiDANなども各部門の年間1位に。Xでは「#オリコン2026」がトレンド上位に入り、ファンの祝福が続いています。",
-      "point": "1年の集大成となる発表で、各アーティストのコメントとあわせて多くのファンが反応しているため。",
+      "title": "マクドナルド×『鬼滅の刃』第2弾、堺雅人さんの新CMが公開",
+      "summary": "日本マクドナルドが『鬼滅の刃』コラボの第2弾を発表し、俳優の堺雅人さんが善逸の技や炭治郎のせりふを再現する新CMを公開しました。炭治郎・善逸・伊之助をイメージしたバーガーなどが2027年1月6日から販売されます。先に抽選販売が告知されたフィギュアセットに続く展開で、Xでは期待の声が広がっています。",
+      "point": "人気作品と国民的チェーンの大型コラボで、CMの意外な配役も注目を集めたため。",
       "countries": [
         "日本"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "ORICON NEWS、トレンドカレンダー",
-      "url": "https://www.oricon.co.jp/news/2501575/full/",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "patriots-beat-chiefs-x",
-      "rank": 6,
-      "importance": 2,
-      "category": "スポーツ",
-      "title": "ペイトリオッツがチーフス撃破、公式Xが予想外した解説者に反応",
-      "summary": "NFLのペイトリオッツは月曜夜の試合で敵地のチーフスに23－20で勝利。負傷したドレイク・メイに代わり先発したトミー・デヴィートが2タッチダウンを決めました。試合後、球団の公式Xがチーフス勝利を予想した解説者10人の名前を挙げて投稿し、ファンの間で賛否が飛び交っています。",
-      "point": "控えQBでの番狂わせに加え、球団公式アカウントの挑発的な投稿が議論を呼んだため。",
-      "countries": [
-        "米国"
       ],
       "services": [
         "X",
         "YouTube"
       ],
-      "source": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/patriots-x-account-calls-out-analysts-chiefs-mnf-reactions/",
-      "publishedAt": "2026-12-22"
+      "source": "MANTANWEB、グルメ Watch",
+      "url": "https://mantan-web.jp/article/20261224dog00m200044000a.html",
+      "publishedAt": "2026-12-25"
     },
     {
-      "id": "hungary-christmas-eve-holiday",
-      "rank": 7,
+      "id": "pinkmas-whimsy-christmas",
+      "rank": 4,
       "importance": 2,
-      "category": "ニュース・社会",
-      "title": "ハンガリーで12月24日が初めての祝日に",
-      "summary": "ハンガリーでは今年から12月24日のクリスマスイブが公式の祝日になり、きょうが初めての適用日です。11月に国会が全会一致で法案を可決し、飲食店やホテルなどを除いて多くの店が休業します。SNSでは新しい休日の過ごし方を伝える投稿が見られます。",
-      "point": "家族で過ごす伝統のイブが正式な休日となる初めての年で、欧州の他国との違いにも関心が集まっているため。",
+      "category": "ネット文化",
+      "title": "赤と緑からピンクへ、「ピンクマス」がTikTokで流行",
+      "summary": "ピンクのツリーやパステル調の飾りでクリスマスを彩る「ピンクマス」が広がっています。TikTokの年末トレンド報告では関連投稿が前月比210%以上増え、手作り感のある「ウィムジー・クリスマス」も人気です。韓国や中南米のメディアも相次いで紹介しています。",
+      "point": "若い世代ほど伝統色にとらわれない飾り付けを好む傾向が、SNSで可視化されたため。",
       "countries": [
-        "ハンガリー"
+        "米国",
+        "韓国",
+        "ペルー",
+        "メキシコ"
       ],
       "services": [
-        "X"
+        "TikTok"
       ],
-      "source": "Legit.ng",
-      "url": "https://www.legit.ng/world/europe/1739412-december-24-public-holiday-starting-year/",
-      "publishedAt": "2026-11-03"
-    },
-    {
-      "id": "cold-moon-christmas-eve",
-      "rank": 8,
-      "importance": 1,
-      "category": "その他",
-      "title": "年内最後の満月がイブに、「スーパームーン」がトレンド入り",
-      "summary": "クリスマスイブの24日、日本のXでは「スーパームーン」「コールドムーン」「最後の満月」が上位に並びました。年内最後の満月とイブが重なり、夜空の写真を投稿しようと呼びかける声が広がっています。",
-      "point": "",
-      "countries": [
-        "日本"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "トレンドカレンダー",
-      "url": "https://jp.trend-calendar.com/",
+      "source": "京郷新聞、Caretas",
+      "url": "https://caretas.pe/ellosellas/tendencias-navidenas-de-tiktok-que-se-volvieron-virales-en-2026",
       "publishedAt": "2026-12-24"
     },
     {
-      "id": "maltipoo-snow-video",
+      "id": "premier-league-boxing-day",
+      "rank": 5,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "プレミアリーグ、26日のボクシングデーに7試合",
+      "summary": "イングランド・プレミアリーグはクリスマス翌日の26日に7試合、27日に3試合を予定しています。ニューカッスル対マンチェスター・シティ、クリスタル・パレス対アーセナルなど注目カードが並び、各クラブは最長13日間で4試合をこなす過密日程です。",
+      "point": "昨季は1試合だけだったボクシングデー開催が大幅に戻り、ファンの関心が高まっているため。",
+      "countries": [
+        "英国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "eva-air-787-order",
+      "rank": 6,
+      "importance": 2,
+      "category": "経済",
+      "title": "台湾のエバー航空、ボーイング787-9を16機導入へ",
+      "summary": "台湾のエバー航空がボーイング787-9型機16機の導入を承認しました。総額は最大で約70億ドル規模とされ、米国の市場関係者の間でも話題になっています。",
+      "point": "アジアの航空需要の回復と、米台の経済関係を映す大型発注のため。",
+      "countries": [
+        "台湾",
+        "米国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "Current Logic",
+      "url": "https://currentlogic.substack.com/p/the-morning-brief-december-24-2026",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "amd-lux-supercomputer",
+      "rank": 7,
+      "importance": 2,
+      "category": "テクノロジー",
+      "title": "米オークリッジ研究所でAMDのスパコン「Lux」が稼働",
+      "summary": "米オークリッジ国立研究所で、AMDのGPU「MI355X」を4032基搭載したスーパーコンピューター「Lux」が稼働を始めました。性能は約220ペタフロップスで、世界ランキングTOP500の14位に入っています。AI関連のニュースレターやテック系コミュニティで取り上げられています。",
+      "point": "AI向け計算基盤の競争で、エヌビディア以外の選択肢として注目されるため。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "Rio Rundown（AIニュース）",
+      "url": "https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "korea-students-rally",
+      "rank": 8,
+      "importance": 1,
+      "category": "ニュース・社会",
+      "title": "韓国の大学生約8500人が国会前で集会",
+      "summary": "韓国の24大学の学生約8500人が23日夜、ソウル・汝矣島の国会前に集まり、曺喜大大法院長の弾劾を進める動きに反対する集会を開きました。事前に告知されていた集会が実際に開かれ、規模が伝えられたことで改めて関心が集まっています。",
+      "point": "",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "SBSニュース",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908408",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "24-25-26-27-mexico",
       "rank": 9,
       "importance": 1,
       "category": "ネット文化",
-      "title": "雪まみれの子犬が玄関で「入れて」、TikTok動画が人気",
-      "summary": "巻き毛のマルプー（マルチーズとプードルのミックス）が雪の中を走り回り、毛に雪の玉をたくさん付けたまま玄関の階段を上って家に入りたがる動画がTikTokで人気です。飼い主は「プードルの毛と雪は相性が悪いと知らなかった」と添えています。",
+      "title": "「24・25・26・27」の数字ネタ、中南米にも拡散",
+      "summary": "イブ（24日）、クリスマス（25日）、2026年、2027年が連番になるという日付ネタが、メキシコなどスペイン語圏のSNSでも広がっています。現地メディアは、天文や暦の特別な現象ではなく単なる数字の偶然だと説明しています。",
       "point": "",
       "countries": [
-        "米国"
+        "メキシコ"
+      ],
+      "services": [
+        "SNS全般"
+      ],
+      "source": "El Horizonte",
+      "url": "https://www.elhorizonte.mx/estilodevida/navidad-2026-la-secuencia-24-25-26-27-que-ocurre-cada-100-anos/5098868066",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ladder-lights-video",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "電飾の飾り付け中にはしごが倒れる、防犯カメラ映像が人気",
+      "summary": "家の外でクリスマスの電飾を取り付けていた男性の足元から、はしごが突然外れる様子を防犯カメラがとらえた動画がTikTokで広く見られています。投稿者は「病院代」をもじったクリスマスソング風の一言を添えています。",
+      "point": "",
+      "countries": [
+        "英語圏"
       ],
       "services": [
         "TikTok"
       ],
       "source": "TAG24",
-      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-23-2026-curly-pup-is-adorably-covered-in-snow-after-eventful-winter-day-3544115",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "aiba-masaki-birthday",
-      "rank": 10,
-      "importance": 1,
-      "category": "エンタメ",
-      "title": "嵐・相葉雅紀さんの誕生日、祝福のハッシュタグが上位に",
-      "summary": "12月24日は嵐の相葉雅紀さんの誕生日で、日本のXでは「#相葉雅紀誕生祭2026」「相葉ちゃん」などが朝からトレンド上位に入りました。クリスマスイブと重なる誕生日を祝う投稿がファンの間で続いています。",
-      "point": "",
-      "countries": [
-        "日本"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "トレンドカレンダー",
-      "url": "https://jp.trend-calendar.com/",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-24-2026-christmas-decorating-goes-wrong-3544116",
       "publishedAt": "2026-12-24"
     }
   ]

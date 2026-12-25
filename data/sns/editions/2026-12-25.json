@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-25",
+  "issuedAt": "2026-12-25T11:22:28+09:00",
+  "overview": "クリスマス当日の世界では、ローマ教皇のイブのミサでの呼びかけや、米中の貿易休戦延長が大きく共有されました。SNSではピンク色のクリスマス飾りなどの季節の流行が広がり、日本ではマクドナルドと『鬼滅の刃』の新コラボが話題です。",
+  "items": [
+    {
+      "id": "pope-leo-christmas-eve",
+      "rank": 1,
+      "importance": 3,
+      "category": "ニュース・社会",
+      "title": "ローマ教皇レオ14世、イブのミサで「分断の世界」に結束訴え",
+      "summary": "教皇レオ14世がバチカンのサンピエトロ大聖堂でクリスマスイブのミサを行い、もつれた国際情勢を1960年代の冷戦期になぞらえながら、他者と分かち合うことを暮らしの規範にしようと呼びかけました。広場の大型画面でも多くの人が見守り、各国のメディアやSNSで説教の内容が共有されています。",
+      "point": "米国出身として初の教皇が迎える2度目のクリスマスで、25日には恒例の「ウルビ・エト・オルビ」も予定されているため。",
+      "countries": [
+        "バチカン",
+        "フィリピン"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "Reuters（DZRH掲載）",
+      "url": "https://www.dzrh.com.ph/post/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "us-china-truce-extended",
+      "rank": 2,
+      "importance": 3,
+      "category": "経済",
+      "title": "米中の貿易休戦を6か月延長、2027年7月10日まで",
+      "summary": "米財務省によると、トランプ米大統領と習近平国家主席が貿易休戦を6か月延ばし、2027年7月10日までとすることで合意しました。米市場では中国以外のレアアース供給を担う企業の株が取引前に下落するなど反応が出ており、韓国の主要ニュースでも取り上げられています。",
+      "point": "関税や輸出規制の行方が世界の株式市場やサプライチェーンに直結するため。",
+      "countries": [
+        "米国",
+        "中国",
+        "韓国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "SBSニュース、Current Logic",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908408",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "mcdonalds-kimetsu-2",
+      "rank": 3,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "マクドナルド×『鬼滅の刃』第2弾、堺雅人さんの新CMが公開",
+      "summary": "日本マクドナルドが『鬼滅の刃』コラボの第2弾を発表し、俳優の堺雅人さんが善逸の技や炭治郎のせりふを再現する新CMを公開しました。炭治郎・善逸・伊之助をイメージしたバーガーなどが2027年1月6日から販売されます。先に抽選販売が告知されたフィギュアセットに続く展開で、Xでは期待の声が広がっています。",
+      "point": "人気作品と国民的チェーンの大型コラボで、CMの意外な配役も注目を集めたため。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "MANTANWEB、グルメ Watch",
+      "url": "https://mantan-web.jp/article/20261224dog00m200044000a.html",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "pinkmas-whimsy-christmas",
+      "rank": 4,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "赤と緑からピンクへ、「ピンクマス」がTikTokで流行",
+      "summary": "ピンクのツリーやパステル調の飾りでクリスマスを彩る「ピンクマス」が広がっています。TikTokの年末トレンド報告では関連投稿が前月比210%以上増え、手作り感のある「ウィムジー・クリスマス」も人気です。韓国や中南米のメディアも相次いで紹介しています。",
+      "point": "若い世代ほど伝統色にとらわれない飾り付けを好む傾向が、SNSで可視化されたため。",
+      "countries": [
+        "米国",
+        "韓国",
+        "ペルー",
+        "メキシコ"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "京郷新聞、Caretas",
+      "url": "https://caretas.pe/ellosellas/tendencias-navidenas-de-tiktok-que-se-volvieron-virales-en-2026",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "premier-league-boxing-day",
+      "rank": 5,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "プレミアリーグ、26日のボクシングデーに7試合",
+      "summary": "イングランド・プレミアリーグはクリスマス翌日の26日に7試合、27日に3試合を予定しています。ニューカッスル対マンチェスター・シティ、クリスタル・パレス対アーセナルなど注目カードが並び、各クラブは最長13日間で4試合をこなす過密日程です。",
+      "point": "昨季は1試合だけだったボクシングデー開催が大幅に戻り、ファンの関心が高まっているため。",
+      "countries": [
+        "英国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "eva-air-787-order",
+      "rank": 6,
+      "importance": 2,
+      "category": "経済",
+      "title": "台湾のエバー航空、ボーイング787-9を16機導入へ",
+      "summary": "台湾のエバー航空がボーイング787-9型機16機の導入を承認しました。総額は最大で約70億ドル規模とされ、米国の市場関係者の間でも話題になっています。",
+      "point": "アジアの航空需要の回復と、米台の経済関係を映す大型発注のため。",
+      "countries": [
+        "台湾",
+        "米国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "Current Logic",
+      "url": "https://currentlogic.substack.com/p/the-morning-brief-december-24-2026",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "amd-lux-supercomputer",
+      "rank": 7,
+      "importance": 2,
+      "category": "テクノロジー",
+      "title": "米オークリッジ研究所でAMDのスパコン「Lux」が稼働",
+      "summary": "米オークリッジ国立研究所で、AMDのGPU「MI355X」を4032基搭載したスーパーコンピューター「Lux」が稼働を始めました。性能は約220ペタフロップスで、世界ランキングTOP500の14位に入っています。AI関連のニュースレターやテック系コミュニティで取り上げられています。",
+      "point": "AI向け計算基盤の競争で、エヌビディア以外の選択肢として注目されるため。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "Rio Rundown（AIニュース）",
+      "url": "https://riorundown.substack.com/p/ai-news-dec-24-2026-ai-security-and",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "korea-students-rally",
+      "rank": 8,
+      "importance": 1,
+      "category": "ニュース・社会",
+      "title": "韓国の大学生約8500人が国会前で集会",
+      "summary": "韓国の24大学の学生約8500人が23日夜、ソウル・汝矣島の国会前に集まり、曺喜大大法院長の弾劾を進める動きに反対する集会を開きました。事前に告知されていた集会が実際に開かれ、規模が伝えられたことで改めて関心が集まっています。",
+      "point": "",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "ニュースサイト"
+      ],
+      "source": "SBSニュース",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908408",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "24-25-26-27-mexico",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "「24・25・26・27」の数字ネタ、中南米にも拡散",
+      "summary": "イブ（24日）、クリスマス（25日）、2026年、2027年が連番になるという日付ネタが、メキシコなどスペイン語圏のSNSでも広がっています。現地メディアは、天文や暦の特別な現象ではなく単なる数字の偶然だと説明しています。",
+      "point": "",
+      "countries": [
+        "メキシコ"
+      ],
+      "services": [
+        "SNS全般"
+      ],
+      "source": "El Horizonte",
+      "url": "https://www.elhorizonte.mx/estilodevida/navidad-2026-la-secuencia-24-25-26-27-que-ocurre-cada-100-anos/5098868066",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "ladder-lights-video",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "電飾の飾り付け中にはしごが倒れる、防犯カメラ映像が人気",
+      "summary": "家の外でクリスマスの電飾を取り付けていた男性の足元から、はしごが突然外れる様子を防犯カメラがとらえた動画がTikTokで広く見られています。投稿者は「病院代」をもじったクリスマスソング風の一言を添えています。",
+      "point": "",
+      "countries": [
+        "英語圏"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-24-2026-christmas-decorating-goes-wrong-3544116",
+      "publishedAt": "2026-12-24"
+    }
+  ]
+}
