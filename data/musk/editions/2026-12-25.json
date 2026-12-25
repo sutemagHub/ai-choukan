@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-25",
+  "issuedAt": "2026-12-25T11:19:02+09:00",
+  "overview": "スペースXがウクライナでのStarlink速度制限について初めて詳しく説明し、ウクライナ側の支配地域では制限を解除したと明らかにしました。AI部門は業界の安全団体フロンティア・モデル・フォーラムに加わり、株式市場では強気の評価が続いています。マスク氏が掲げてきたテスラの無人タクシー「Cybercab」は、個人客への初の納車を迎えました。",
+  "items": [
+    {
+      "id": "starlink-ukraine-speed-limit",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "スペースX、ウクライナのStarlink速度制限を説明",
+      "summary": "スペースXは23日、米空軍がウクライナ向けに契約した回線が無人機の誘導に使われていたとして、10月に時速約80マイル（約129km）の速度制限をかけたと認めた。ウクライナ側が支配する地域では制限を解除し、ロシアの占領地域では維持するとしている。",
+      "point": "制限を誰が決めたのかは米議会でも問われており、戦場での民間衛星通信の扱いをめぐる議論に影響しそうです。",
+      "source": "The Record（Recorded Future News）",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "spacexsi-frontier-model-forum",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "スペースXのAI部門、AI安全団体に加盟",
+      "summary": "スペースXのAI部門「SpaceXSI」と半導体大手エヌビディアが、AIの安全性を話し合う業界団体フロンティア・モデル・フォーラムに加わった。同団体にはアマゾン、Anthropic、グーグル、メタ、マイクロソフト、OpenAIが参加しており、加盟社は8社になる。",
+      "point": "xAIを取り込んだスペースXが、主要AI企業と並ぶ立場で安全性の枠組みづくりに関わることになります。",
+      "source": "Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "spcx-analyst-targets",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "スペースX株に強気評価、目標株価250ドルも",
+      "summary": "Wedbushのダン・アイブス氏が23日、スペースX株の目標株価を250ドルに引き上げた。William Blairも「買い」評価を維持し、Starship初の全段回収で衛星を増やすコストが下がる点を挙げた。24日の短縮取引では、株価は午前に155ドル台で推移した。",
+      "point": "Starshipの成果とAI向け投資への期待が、株価を支える材料になっています。",
+      "source": "24/7 Wall St.、GuruFocus",
+      "url": "https://247wallst.com/investing/2026/12/24/spacex-stock-is-up-17-in-a-month-as-dan-ives-raises-his-target-to-250-can-spcx-hit-200-before-the-end-of-2027/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "falcon9-starlink-15-21-delay",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "Starlink打ち上げ、26日に延期",
+      "summary": "カリフォルニア州バンデンバーグ基地からのStarlink 15-21の打ち上げは、23日に発射27秒前で中止された。発射区域に航空機が入ったためで、新たな予定は現地時間26日午前11時18分からとなった。",
+      "point": "",
+      "source": "Santa Maria Times",
+      "url": "https://santamariatimes.com/news/local/military/vandenberg/spacex-falcon-9-launch-rescheduled-for-dec-26/article_281e0438-55cf-4c68-a74a-1fae022e5a36.html",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "cybercab-first-customer-delivery",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏のCybercab、個人客へ初の納車",
+      "summary": "テスラは23日、ハンドルやペダルのない自動運転車「Cybercab」を初めて個人の購入者に引き渡した。車両価格は2万9990ドルで、購入者は月299ドルの自動運転サブスクリプションに加入する必要がある。",
+      "point": "マスク氏が長く約束してきた無人タクシー構想が、販売という形で一歩進みました。",
+      "source": "Reuters（MarketScreener経由）、Drive Tesla",
+      "url": "https://www.marketscreener.com/news/press-digest-financial-times-december-24-ce7959dad080f127",
+      "publishedAt": "2026-12-23"
+    }
+  ]
+}

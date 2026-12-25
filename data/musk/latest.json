@@ -1,72 +1,61 @@
 {
-  "date": "2026-12-24",
-  "issuedAt": "2026-12-24T11:16:07+09:00",
-  "overview": "スペースXが2027年にNvidiaのAI半導体を約2500億ドル分購入する見通しだと米紙が報じ、23日の株価は3％高と反発しました。Starshipの全段回収を受け、マスク氏は機体を再び飛ばすと表明。米上院議員はマスク氏ら大手AI企業トップに内部告発者への報復をしないよう書簡を送りました。",
+  "date": "2026-12-25",
+  "issuedAt": "2026-12-25T11:19:02+09:00",
+  "overview": "スペースXがウクライナでのStarlink速度制限について初めて詳しく説明し、ウクライナ側の支配地域では制限を解除したと明らかにしました。AI部門は業界の安全団体フロンティア・モデル・フォーラムに加わり、株式市場では強気の評価が続いています。マスク氏が掲げてきたテスラの無人タクシー「Cybercab」は、個人客への初の納車を迎えました。",
   "items": [
     {
-      "id": "nvidia-250b-chips",
+      "id": "starlink-ukraine-speed-limit",
       "importance": 3,
       "category": "スペースX",
-      "title": "スペースX、来年Nvidia製AI半導体を2500億ドル購入か",
-      "summary": "ニューヨーク・タイムズは、スペースXが2027年に約2500億ドル分のNvidia製AI半導体を購入する見通しだと報じた。実現すればNvidiaの年間売上高見通しの3分の1を超え、同社の最大の顧客となる。スペースXはすでに約200万個のNvidia製チップを運用しているとされる。両社はこの金額についてコメントしていない。",
-      "point": "xAIを統合したスペースXのAI投資の規模を示す報道で、計算能力を2027年末に13ギガワットへ広げる目標とも重なる。一方、特定顧客への依存を懸念するアナリストもいる。",
-      "source": "Techstrong.ai（ニューヨーク・タイムズ報道に基づく）",
-      "url": "https://techstrong.ai/articles/spacex-eyes-250-billion-nvidia-chip-order-report/",
-      "publishedAt": "2026-12-23"
+      "title": "スペースX、ウクライナのStarlink速度制限を説明",
+      "summary": "スペースXは23日、米空軍がウクライナ向けに契約した回線が無人機の誘導に使われていたとして、10月に時速約80マイル（約129km）の速度制限をかけたと認めた。ウクライナ側が支配する地域では制限を解除し、ロシアの占領地域では維持するとしている。",
+      "point": "制限を誰が決めたのかは米議会でも問われており、戦場での民間衛星通信の扱いをめぐる議論に影響しそうです。",
+      "source": "The Record（Recorded Future News）",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "publishedAt": "2026-12-24"
     },
     {
-      "id": "spcx-stock-dec23",
+      "id": "spacexsi-frontier-model-forum",
       "importance": 2,
       "category": "スペースX",
-      "title": "スペースX株、23日は3％高の154.91ドル",
-      "summary": "スペースX株（SPCX）は23日、前日比4.56ドル（3.03％）高の154.91ドルで取引を終えた。Nvidiaとの半導体取引の報道に加え、Starshipの全段回収成功や証券会社による投資判断の引き上げが買い材料となった。Nvidia株も約4％上げた。",
-      "point": "前日のAI関連株安による下落を取り戻した。上場時の水準はなお下回っている。",
-      "source": "The Motley Fool",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/",
-      "publishedAt": "2026-12-23"
+      "title": "スペースXのAI部門、AI安全団体に加盟",
+      "summary": "スペースXのAI部門「SpaceXSI」と半導体大手エヌビディアが、AIの安全性を話し合う業界団体フロンティア・モデル・フォーラムに加わった。同団体にはアマゾン、Anthropic、グーグル、メタ、マイクロソフト、OpenAIが参加しており、加盟社は8社になる。",
+      "point": "xAIを取り込んだスペースXが、主要AI企業と並ぶ立場で安全性の枠組みづくりに関わることになります。",
+      "source": "Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "publishedAt": "2026-12-21"
     },
     {
-      "id": "grok-bot-imessage",
+      "id": "spcx-analyst-targets",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "スペースX株に強気評価、目標株価250ドルも",
+      "summary": "Wedbushのダン・アイブス氏が23日、スペースX株の目標株価を250ドルに引き上げた。William Blairも「買い」評価を維持し、Starship初の全段回収で衛星を増やすコストが下がる点を挙げた。24日の短縮取引では、株価は午前に155ドル台で推移した。",
+      "point": "Starshipの成果とAI向け投資への期待が、株価を支える材料になっています。",
+      "source": "24/7 Wall St.、GuruFocus",
+      "url": "https://247wallst.com/investing/2026/12/24/spacex-stock-is-up-17-in-a-month-as-dan-ives-raises-his-target-to-250-can-spcx-hit-200-before-the-end-of-2027/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "falcon9-starlink-15-21-delay",
       "importance": 1,
       "category": "スペースX",
-      "title": "Grok Bot、iPhoneのメッセージアプリに対応",
-      "summary": "スペースX傘下のAI「Grok Bot」が22日、アップルのiMessageで使えるようになった。iPhoneの利用者は直接メッセージを送ったり、既存のグループチャットに加えたりできる。iOS 18以降と対象のGrok有料プランが必要。",
+      "title": "Starlink打ち上げ、26日に延期",
+      "summary": "カリフォルニア州バンデンバーグ基地からのStarlink 15-21の打ち上げは、23日に発射27秒前で中止された。発射区域に航空機が入ったためで、新たな予定は現地時間26日午前11時18分からとなった。",
       "point": "",
-      "source": "TeslaNorth（Grok Bot公式アカウントの投稿）",
-      "url": "https://teslanorth.com/2026/12/23/grok-bot-imessage-group-chats",
-      "publishedAt": "2026-12-23"
+      "source": "Santa Maria Times",
+      "url": "https://santamariatimes.com/news/local/military/vandenberg/spacex-falcon-9-launch-rescheduled-for-dec-26/article_281e0438-55cf-4c68-a74a-1fae022e5a36.html",
+      "publishedAt": "2026-12-24"
     },
     {
-      "id": "blumenthal-whistleblower-letter",
+      "id": "cybercab-first-customer-delivery",
       "importance": 3,
       "category": "イーロン・マスク",
-      "title": "上院議員、マスク氏らAI企業トップに内部告発者保護を要請",
-      "summary": "米上院常設調査小委員会のブルーメンソール筆頭理事は23日、マスク氏のほかメタ、OpenAI、グーグルの各トップに書簡を送り、内部告発者や調査に協力する人への報復をしないよう求めた。マスク氏宛ての書簡では、Grokの安全性を警告した後に解雇されたと主張する元xAI社員の訴訟に触れている。資料の提出要求や期限はない。",
-      "point": "Grokの安全性をめぐる訴訟が相次ぐなか、議会の監視がスペースXのAI事業にも及んでいることを示す。",
-      "source": "米上院国土安全保障・政府問題委員会（書簡）",
-      "url": "https://www.hsgac.senate.gov/wp-content/uploads/2026.12.23-Letters-from-Senator-Blumenthal-to-AI-Companies-on-Whistleblower-Retaliation.pdf",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "musk-net-worth-930b",
-      "importance": 2,
-      "category": "イーロン・マスク",
-      "title": "マスク氏の資産、今年2030億ドル増の9300億ドル",
-      "summary": "米フォーブスの推計で、マスク氏の純資産は約9300億ドルとなり、2026年の1年間で過去最大の2030億ドル増えた。最大の要因は筆頭株主であるスペースXの6月の上場。世界一の富豪は4年連続となる。",
-      "point": "資産の大半がスペースX株で占められており、同社の株価がマスク氏の資産額を大きく左右する構図になっている。",
-      "source": "アルジャジーラ（フォーブス推計）",
-      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026",
-      "publishedAt": "2026-12-23"
-    },
-    {
-      "id": "musk-starship-reflown",
-      "importance": 1,
-      "category": "イーロン・マスク",
-      "title": "マスク氏、回収したStarship両段は「再び飛ばす」",
-      "summary": "第16回飛行で発射塔に回収されたブースターと宇宙船について、マスク氏はXで、どちらも状態は良好で再飛行させると投稿した。NASAのアイザックマン長官もXで成功を祝った。",
-      "point": "",
-      "source": "Deseret News",
-      "url": "https://www.deseret.com/business/2026/12/23/spacex-nasa-starship-elon-musk-spaceship-recovery-booster-upper-stage-ipo-moon-mission-starlink-space-passenger-service/",
+      "title": "マスク氏のCybercab、個人客へ初の納車",
+      "summary": "テスラは23日、ハンドルやペダルのない自動運転車「Cybercab」を初めて個人の購入者に引き渡した。車両価格は2万9990ドルで、購入者は月299ドルの自動運転サブスクリプションに加入する必要がある。",
+      "point": "マスク氏が長く約束してきた無人タクシー構想が、販売という形で一歩進みました。",
+      "source": "Reuters（MarketScreener経由）、Drive Tesla",
+      "url": "https://www.marketscreener.com/news/press-digest-financial-times-december-24-ce7959dad080f127",
       "publishedAt": "2026-12-23"
     }
   ]
