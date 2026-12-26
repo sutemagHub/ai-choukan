@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "issuedAt": "2026-12-26T11:16:04+09:00",
+  "overview": "スペースX株はクリスマスイブに155ドル台で取引を終え、アナリストの目標株価の中央値は約56％高の水準にあります。ウクライナでのStarlink制限をめぐっては、マスク氏が調査を求めた下院議員を強い言葉で批判し、議会との対立が深まっています。",
+  "items": [
+    {
+      "id": "spcx-close-dec24",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "スペースX株、24日は155.15ドル　目標株価中央値は242.5ドル",
+      "summary": "スペースX株はクリスマスイブの24日、155.15ドルで取引を終え、12月7日からの上昇率は約21％となった。S&Pグローバルが集計したアナリスト43人の12カ月目標株価の中央値は242.50ドルで、現在値から約56％高い水準。",
+      "point": "Starlinkを中心とする通信部門が営業利益の大半を稼いでおり、その成長が株価評価の柱になっている。",
+      "source": "Yahoo Finance（BeInCrypto）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-predicts-56-210437751.html",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "spacex-launch-share-2026",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "スペースX、今年の世界の軌道打ち上げの約47％を担う",
+      "summary": "12月24日までに世界で成功した軌道打ち上げ295回のうち、138回がスペースXによるものだった。中国とロシアの合計を上回る。通信部門の営業利益は前年のほぼ2倍の23.7億ドルに達した一方、Starlink個人客1人当たりの月間収入は83ドルから69ドルに下がった。",
+      "point": "打ち上げ市場での圧倒的なシェアと、低価格化による加入者拡大という事業の現状が数字で示された。",
+      "source": "Yahoo Finance（BeInCrypto）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-predicts-56-210437751.html",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "starlink-vsfb-dec26",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "延期のStarlink打ち上げ、米国時間26日に実施予定",
+      "summary": "スペースXは米国時間26日、カリフォルニア州のバンデンバーグ宇宙軍基地からFalcon 9でStarlink衛星27基を打ち上げる予定。発射枠は4時間。第1段ブースターは10回目の飛行で、太平洋上のドローン船に着陸する計画。",
+      "point": "",
+      "source": "KSBY",
+      "url": "https://www.ksby.com/news/launch-tracker/spacex-targets-saturday-launch-of-27-starlink-satellites-from-vandenberg",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "musk-panetta-starlink-ukraine",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、Starlink制限の調査を求めた下院議員を「裏切り者」と批判",
+      "summary": "マスク氏は24日、ウクライナが民間向けのStarlinkを攻撃的な軍事作戦に使い、利用規約に意図的に違反したとXに投稿した。制限の責任を議会が調べるべきだと訴えたジミー・パネッタ下院議員（民主党）を「裏切り者」と呼んだ。軍事用途は国防総省が決める別系統のStarshieldの役割だとも説明した。",
+      "point": "下院民主党は制限に関わった衛星事業者への連邦資金や免許を止める法案を出しており、スペースXの周波数取得の審査にも影響が及ぶ可能性がある。",
+      "source": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/93912",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "musk-ceo-dependence-ranking",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "企業のトップ依存度ランキング、マスク氏が首位",
+      "summary": "Digitainが世界の大企業のCEO99人について、突然の退任時に見込まれる企業価値の損失などから依存度を試算し、マスク氏が首位となった。同氏はスペースX株の約38％と議決権の8割超を持つとされる。同社は数値を予測ではなく比較のための推計としている。",
+      "point": "",
+      "source": "財経新聞（International Business Times の翻訳）",
+      "url": "https://www.zaikei.co.jp/article/20261226/884513.html",
+      "publishedAt": "2026-12-26"
+    }
+  ]
+}
