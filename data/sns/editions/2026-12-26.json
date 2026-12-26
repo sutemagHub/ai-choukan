@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-26",
+  "issuedAt": "2026-12-26T11:22:20+09:00",
+  "overview": "クリスマス当日の世界のSNSでは、ジョージ・マイケル没後10年と重なった『ラスト・クリスマス』の英国1位や、米国のNBA・NFLのクリスマスゲームが大きな話題になりました。韓国では記録的な寒波、日本では恒例の「刀ピークリスマス」や年末らしい身近なネタが盛り上がっています。",
+  "items": [
+    {
+      "id": "wham-last-christmas-no1",
+      "rank": 1,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "ワム!『ラスト・クリスマス』が英国のクリスマス1位、ジョージ・マイケル没後10年の日に",
+      "summary": "英国の公式チャートで、ワム!の『ラスト・クリスマス』が2026年のクリスマス・ナンバーワンに決まりました。3年連続で同じ録音が1位になるのは初めてで、英国で最も再生されたクリスマス曲の座もマライア・キャリーから奪いました。発表がジョージ・マイケルの命日からちょうど10年の12月25日だったため、追悼の投稿や動画が広がっています。",
+      "point": "名曲の記録更新と没後10年の節目が同じ日に重なり、英米のファンが思い出を共有しています。",
+      "countries": [
+        "英国",
+        "米国"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram",
+        "X"
+      ],
+      "source": "PinkNews、Virlo",
+      "url": "https://www.thepinknews.com/2026/12/25/whams-last-christmas-is-christmas-number-one-10-years-to-the-day-since-george-michael-died/",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "nba-christmas-2026",
+      "rank": 2,
+      "importance": 3,
+      "category": "スポーツ",
+      "title": "NBAクリスマス、ウェンバンヤマ41得点でスパーズが接戦制す",
+      "summary": "米NBAのクリスマスゲームで、スパーズがニックスに93対91で競り勝ち、ウェンバンヤマ選手が41得点13リバウンドを記録しました。76ersはレイカーズに126対104で勝利し、レブロン・ジェームズ選手が息子ブロニー選手と敵として対戦した初の親子対決も注目を集めています。",
+      "point": "昨季ファイナルの再戦と史上初の親子対決が重なり、ハイライト動画が大きく拡散しました。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X",
+        "Instagram",
+        "YouTube"
+      ],
+      "source": "NBA.com",
+      "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "jake-paul-doumbe-ksi",
+      "rank": 3,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "ジェイク・ポールがドゥンベにKO負け、KSI戦は2027年に決定",
+      "summary": "ユーチューバー出身のボクサー、ジェイク・ポール選手がドバイでの試合で格闘家セドリック・ドゥンベ選手に6回KO負けし、2連続のKO負けとなりました。試合後、英国の人気ユーチューバーKSIさんがリングで対戦を呼びかけ、2027年の対戦契約に署名済みだと明かしました。",
+      "point": "KO場面の動画がTikTokで1時間あたりの再生数トップに立ち、因縁の対決決定も英国で話題です。",
+      "countries": [
+        "米国",
+        "英国"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram",
+        "YouTube"
+      ],
+      "source": "Bleacher Report、Virlo",
+      "url": "https://bleacherreport.com/articles/25548806-ksi-says-jake-paul-fight-contract-signed-boxers-scuffled-video-after-cedric-doumbes-ko-win",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "korea-christmas-cold-wave",
+      "rank": 4,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "韓国のクリスマスに記録的寒波、週末は氷点下16度の予報",
+      "summary": "韓国でクリスマスに強い寒波が襲い、政府は寒波の危機警報を「注意」に引き上げました。気象庁は全国の約9割の地域に寒波注意報や警報を出し、26日と27日の朝はソウルを含む各地で氷点下16度から4度まで冷え込む見通しです。寒さをぼやく投稿や防寒の話題が増えています。",
+      "point": "クリスマス休暇の外出と重なり、生活に直結する話題として広がっています。",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "X",
+        "Instagram"
+      ],
+      "source": "韓国経済新聞",
+      "url": "https://www.hankyung.com/article/2026122520767",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "netflix-nfl-christmas",
+      "rank": 5,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "NetflixのNFLクリスマス中継、画質に称賛も不満も",
+      "summary": "Netflixが独占配信したNFLのクリスマスゲームでは、ベアーズがパッカーズに21対19で勝ち、プレーオフ進出を決めました。中継については「画質がすばらしい」と評価する声がある一方、読み込みの遅さやリプレーの見せ方への不満も多く、SNS上で意見が分かれています。",
+      "point": "大型スポーツの配信中継が定着するかどうか、視聴者の評価が注目されています。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Pro Football Network（Yahoo Sports）",
+      "url": "https://sports.yahoo.com/nfl/articles/just-frustrating-picture-quality-awesome-015054008.html",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "tou-peak-christmas-2026",
+      "rank": 6,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "恒例「刀ピークリスマス」9回目、25日深夜に配信",
+      "summary": "VTuberのピーナッツくんと、にじさんじの剣持刀也さんによる毎年恒例のクリスマス配信「刀ピークリスマス」が、12月25日午後11時から剣持さんのYouTubeチャンネルで行われました。9回目となる今年の副題は「儚い、夜を」で、配信前からファンの期待の投稿がXで相次ぎました。",
+      "point": "2018年から続く年末の名物企画で、クリスマスの夜の定番として日本のファンに定着しています。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "YouTube",
+        "X"
+      ],
+      "source": "KAI-YOU、MoguLive",
+      "url": "https://kai-you.net/article/97505",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "alive-chicken-nugget",
+      "rank": 7,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "「生きているみたい」な恐竜ナゲット、TikTok動画が人気",
+      "summary": "揚げ物を調理する動画で、恐竜の形をしたチキンナゲットの中の気泡が動き、まるで息をしているように見える様子がTikTokで拡散しました。投稿者が「罪を犯した気分」と添えたことも笑いを誘っています。",
+      "point": "",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-25-2026-this-chicken-nugget-appears-to-be-alive-3544117",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "ishowspeed-bts-singapore",
+      "rank": 8,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "IShowSpeedがBTSのシンガポール公演に登場、たいまつとバク転で開幕",
+      "summary": "人気配信者のIShowSpeedさんが、12月22日にシンガポール国立競技場で行われたBTSのワールドツアー公演の冒頭に登場しました。たいまつを持って現れ、バク転を決めて会場を沸かせた様子を観客が撮影し、動画がTikTokやXで広がり続けています。",
+      "point": "ワールドカップ決勝で生まれた両者の交流の続きとして、東南アジアを中心に注目されています。",
+      "countries": [
+        "シンガポール",
+        "韓国"
+      ],
+      "services": [
+        "TikTok",
+        "X"
+      ],
+      "source": "The Korea Herald、Virlo",
+      "url": "https://www.koreaherald.com/article/10978426",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "snowman-car-video",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "雪だるまに車で突っ込んだら車がへこむ、動画が話題",
+      "summary": "雪だるまに車で突っ込んだところ、雪だるまではなく車の方がへこんでしまう様子を映した動画が、日本のXで拡散しました。「因果応報」といった反応が多く寄せられています。",
+      "point": "",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Yahoo!リアルタイム検索",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/001-ef29b1acee953a2a67327108",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "half-price-sticker-christmas",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "「半額シールが貼られた瞬間が本当のクリスマス」に共感",
+      "summary": "クリスマス当日の夜、スーパーのケーキや総菜に半額シールが貼られる瞬間こそが本当のクリスマスだ、という投稿が日本のXで広がり、値引き品の写真を投稿する人が相次ぎました。",
+      "point": "",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Yahoo!リアルタイム検索",
+      "url": "https://search.yahoo.co.jp/realtime/search/matome/post/002-a507987d707b369911a30cef",
+      "publishedAt": "2026-12-25"
+    }
+  ]
+}
