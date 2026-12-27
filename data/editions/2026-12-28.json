@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-28",
+  "issuedAt": "2026-12-28T05:46:20+09:00",
+  "overview": "AIを悪用した攻撃と、それに備えるルールづくりの話題が並びました。中国では決済会社50社超が狙われたと報じられ、GoogleはGeminiを暗号破りに使わせない制限を入れ始めています。国内では、サカナAIへの最大220億円の支援や、学校向け指針の改定素案が示されました。",
+  "items": [
+    {
+      "id": "china-payment-firms-ai-hack",
+      "importance": 3,
+      "category": "安全性",
+      "title": "中国の決済会社50社超にAI悪用の攻撃、口座から資金流出と報道",
+      "summary": "中国メディアの財新は、AIツールを使ったハッカーが24日夜、決済会社50社超の決済用口座に侵入したと報じた。少なくとも1社が数百万元を失ったという。被害企業の多くは金蝶や用友の業務ソフトを使っていた。中国人民銀行は金融機関に注意を促したとされる。",
+      "point": "企業と銀行を直接つなぐ仕組みが一斉に狙われた形だ。ただし業界関係者の話に基づく報道で、使われたAIの種類や、業務ソフトの欠陥が原因かどうかは分かっていない。",
+      "source": "Business Standard（財新の報道を引用）",
+      "url": "https://www.business-standard.com/amp/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "sk-hynix-hbm4e-mass-production",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "SKハイニックス、AI向け次世代メモリー「HBM4E」の量産を開始",
+      "summary": "韓国のSKハイニックスが、AI半導体に使う次世代メモリー「HBM4E」の量産を始めたと発表した。まず8層・32GB品からで、2027年初めの予定を前倒しした。速度は1ピンあたり毎秒16ギガビットを超え、電力効率は前世代のHBM4より20%以上高いという。12層・48GB品は今後となる。",
+      "point": "AI半導体の性能は、データを送り込むメモリーの速さに左右される。次世代品の供給競争で先手を打った形だが、量産開始がそのまま大量出荷を意味するわけではない。",
+      "source": "SK hynix",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "gemini-cryptanalysis-safeguards",
+      "importance": 2,
+      "category": "安全性",
+      "title": "Google、Geminiが暗号破りに使われるのを防ぐ制限を導入",
+      "summary": "Google DeepMindが、Geminiの新しいモデル「Carbon」と「Neon」に、広く使われる暗号の解読や弱体化を手伝わせない制限を入れ始めた。利用規約にも禁止を明記する方針だ。防御目的の作業や教育での利用は引き続き認める。無害な質問まで断る場合があることも認めており、改善を進めるという。",
+      "point": "暗号は通信や決済の土台だ。AnthropicやOpenAIも今月、同様の制限を打ち出したと報じられており、主要各社の足並みがそろいつつある。",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "sakana-ai-nedo-22-billion-yen",
+      "importance": 2,
+      "category": "国内",
+      "title": "サカナAIに最大220億円、経産省が国産AIの開発を支援",
+      "summary": "経済産業省が、サカナAIの研究開発に最大220億円を支援する。NEDOの補助事業を通じ、ロボットなどを動かす「フィジカルAI」に向けたモデル開発を後押しする。同社は言語モデルと、現実世界の動きを予測する世界モデルを、他社製に頼らず一から開発するとされる。",
+      "point": "防衛やサイバー防御での活用も想定されており、海外モデルへの依存を減らす政策の一環といえる。220億円は上限であり、支給が確定した額ではない。",
+      "source": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUA253O90V21C26A2000000/",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "frontier-model-forum-incident-reporting",
+      "importance": 2,
+      "category": "政策",
+      "title": "米AI大手、重大事故の報告制度を来年初めに開始へと報道",
+      "summary": "OpenAIやGoogleなどが加わる業界団体Frontier Model Forumが、AIの重大な不具合を分類して報告する仕組みを準備していると、The Informationが報じた。トランプ政権も後押しし、2027年初めの開始を見込む。団体にはNVIDIAとスペースXのAI部門も加わり、会員は8社になった。",
+      "point": "事故の情報を各社で共有する土台になりうる。ただし団体に強制力はなく、報告を拒んだ企業への対応や、内容を一般に公開するかは決まっていない。",
+      "source": "Futu News（The Informationの報道を引用）",
+      "url": "https://news.futunn.com/en/post/1008258275/nvidia-and-spacex-join-the-frontier-model-forum-as-the",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "mext-school-ai-guideline-draft",
+      "importance": 2,
+      "category": "国内",
+      "title": "学校の生成AI指針、文科省が改定素案　「依存」のリスクを明記",
+      "summary": "文部科学省が、小中高校向けの生成AIガイドラインの改定素案を中央教育審議会の会議に示した。便利さだけでなく、必要な学習の過程を飛ばしてしまうことや、AIへの依存といったリスクを明記した。授業で使う際の留意点も教科ごとに示す。今年度中の改定を目指す。",
+      "point": "使うかどうかだけでなく、学習の目的に応じて教員が使い方を決めることを重視する内容だ。まだ素案であり、正式なルールではない。",
+      "source": "時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=2026122300996&g=soc&m=rss",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "india-ai-agent-liability-consultation",
+      "importance": 2,
+      "category": "政策",
+      "title": "インド、AIエージェントの「責任の所在」を問う規制案で意見募集",
+      "summary": "インドの電子情報技術省が、AI規制の枠組みに関する協議文書を24日に公表した。AIエージェントが支払いや個人情報の共有をした場合に、誰が責任を負うのかを問う。身元の確認、権限の取り消し、重要な操作での人による承認、緊急停止の仕組みなども論点に挙げた。意見は2027年1月31日まで受け付ける。",
+      "point": "AIが利用者に代わってお金を動かす時代に向けた制度づくりだ。巨大市場インドの方針は、サービスを展開する各国企業の設計にも影響しうる。",
+      "source": "PPC Land",
+      "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "paribu-hack-report",
+      "importance": 1,
+      "category": "安全性",
+      "title": "トルコの暗号資産取引所、約1358万ドル流出でAI悪用の疑いを指摘",
+      "summary": "トルコの暗号資産取引所Paribuが、約1358万ドルの流出に関する暫定報告を公表した。外部のセキュリティ製品の欠陥が突かれ、約12分間に39回の不正出金があったという。攻撃の速さなどからAIツールが使われた疑いがあるとしているが、裏付けは示されていない。損失は全額を自社で補うとしている。",
+      "point": "",
+      "source": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "cambodia-national-ai-strategy",
+      "importance": 1,
+      "category": "政策",
+      "title": "カンボジア、2030年までの国家AI戦略を閣議で承認",
+      "summary": "カンボジア政府が25日の閣議で、2026〜2030年の国家AI戦略を承認した。国民の知識と技能の向上、行政のデジタル化、生産性の向上、AI産業への投資、リスク管理の5つを目標に掲げる。大型モデルを自ら作ることだけにこだわらず、既存のモデルを国内の需要に合わせて使うことを重視する。",
+      "point": "",
+      "source": "Khmer Times",
+      "url": "https://www.khmertimeskh.com/502079955/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy",
+      "publishedAt": "2026-12-25"
+    }
+  ]
+}
