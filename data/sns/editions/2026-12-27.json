@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-27",
+  "issuedAt": "2026-12-27T11:25:00+09:00",
+  "overview": "ボクシングデーのプレミアリーグでマンチェスター・シティがニューカッスルに競り勝ち、首位争いが欧州や中南米のSNSでも話題に。インドではシャー・ルク・カーン主演『KING』の好スタートが注目を集め、TikTokでは年末のダンスやペット動画が広がりました。日本ではLINEギフトの半額くじにアクセスが集中し、Xで大きな反響を呼んでいます。",
+  "items": [
+    {
+      "id": "city-newcastle-boxing-day",
+      "rank": 1,
+      "importance": 3,
+      "category": "スポーツ",
+      "title": "マンCがボクシングデーにニューカッスル撃破、首位と3差",
+      "summary": "プレミアリーグの12月26日の試合で、マンチェスター・シティが敵地でニューカッスルに2-1で勝ちました。ハーランドが先制し、同点にされた直後の前半終了間際にドクが決勝点。勝ち点34で首位アーセナルに3差と迫り、各国の放送局の投稿などで試合が広く話題になっています。",
+      "point": "7試合で行われる伝統のボクシングデーの中心カードで、優勝争いの行方に直結するためです。",
+      "countries": [
+        "英国",
+        "スペイン",
+        "アルゼンチン"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "マンチェスター・シティ公式、World Today News",
+      "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "srk-king-opening",
+      "rank": 2,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "シャー・ルク・カーン主演『KING』、初日興収が自身3番目",
+      "summary": "12月24日に公開されたインド映画『KING』は、集計サイトによると初日の国内純興収が約4.9億ルピー、世界総興収は約9.9億ルピーで、主演作として3番目の初日記録になりました。娘スハナ・カーンのデビュー作でもあり、評価は割れていて、上映時間を短くした版が出る予定も伝えられています。",
+      "point": "インド最大級のスターの年末大作で、興収の記録と賛否の両方がSNSで語られているためです。",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "Outlook India、Filmibeat",
+      "url": "https://www.outlookindia.com/art-entertainment/king-box-office-collection-day-1-shah-rukh-khan-opens-at-4925-crore-beats-happy-new-year",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "line-gift-akeome-kuji",
+      "rank": 3,
+      "importance": 2,
+      "category": "経済",
+      "title": "LINEギフトの「あけおめギフトくじ」にアクセス集中",
+      "summary": "LINEギフトが12月26日11時に、人気のeギフトを半額で友だちに送れる年末年始のくじを始めました。1人3枚まで、最大30人分を半額で贈れる仕組みで、開始直後はエラーや品切れが相次ぎ、昼ごろにはXのトレンドに入りました。つながりにくさへの不満や、贈り合う相手を探す投稿も目立ちます。",
+      "point": "身近なコーヒー券などが半額になる恒例企画で、多くの人が同時に参加したためです。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X",
+        "LINE"
+      ],
+      "source": "coki",
+      "url": "https://coki.jp/article/column/104582/",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "anacron-backdoor",
+      "rank": 4,
+      "importance": 2,
+      "category": "テクノロジー",
+      "title": "Linuxの定番部品「anacron」に1年潜んだバックドア",
+      "summary": "Googleの研究者が、Debianの定期実行ツールanacronのパッケージに、一般ユーザーが管理者権限を得られる仕掛けが紛れ込んでいたと公表しました。2025年12月に入り込み、Debianの開発版やUbuntu 26.10、Kali Linuxに影響。12月24日に修正版が出ており、技術者の間で更新と点検を呼びかける声が広がっています。",
+      "point": "多くの人が使う基本ソフトに長期間気づかれずに残っていたことが、ソフトの供給網の安全性への関心を高めています。",
+      "countries": [
+        "各国"
+      ],
+      "services": [
+        "メーリングリスト",
+        "技術系メディア"
+      ],
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "id": "tsundere-hmph-dance",
+      "rank": 5,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "「ツンデレ・フン！」ダンスがTikTokで世界に拡散",
+      "summary": "蹴る、足を踏み鳴らす、腕を組んでそっぽを向くという短い動きを、10秒ほどの音源に合わせて3回繰り返すダンスがTikTokで流行しています。ウサギの着ぐるみの動画などがきっかけとされ、街角の若者から聖職者まで、さまざまな人がまねた動画を投稿しています。",
+      "point": "誰でもすぐまねできる短さと、日本のアニメ由来の「ツンデレ」という言葉の分かりやすさが受けています。",
+      "countries": [
+        "各国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "Fast Company",
+      "url": "https://fastcompany.com/91655085/what-is-tsundere-hmph-inside-the-bizarre-trend-taking-over-tiktok",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "huss-huss-huss",
+      "rank": 6,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "「Huss Huss Huss」ダンス、投稿9千本超で再生21億回",
+      "summary": "フォンク調にリミックスした音源に合わせて息をそろえて踊る「Huss Huss Huss」の動画が、TikTokとInstagramで9千本以上投稿され、合計再生は約21億回に達しました。韓国では年末のSNSトレンドの1位に挙げられています。新規の投稿は前の週より減り、流行は落ち着き始めています。",
+      "point": "耳に残る音と簡単な振り付けで、秋から年末まで長く続いた流行だからです。",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "Virlo、yongdev",
+      "url": "https://virlo.ai/trends/huss-huss-huss-dance",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "equal-joy-rockstar-youtube",
+      "rank": 7,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "≒JOY「ロックスター様」の一発撮り歌唱、YouTube急上昇1位",
+      "summary": "アイドルグループ≒JOYが新曲「ロックスター様」を一発撮りで披露した動画が、12月26日のYouTube日本の急上昇で終日上位に入り、平均順位でも1位でした。同じ日の急上昇にはAdoの歌唱動画や、Suchmosと藤井風の共演ライブ映像なども並びました。",
+      "point": "11月に出たシングルの表題曲を生歌で見せる機会として、ファンが一斉に視聴・共有したためです。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "YouTube"
+      ],
+      "source": "Trendoday（YouTube JP 急上昇の記録）",
+      "url": "https://trendoday.com/youtube/jp/2026/12/26",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "dog-opens-presents",
+      "rank": 8,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "ツリーの下の贈り物を自分で開ける犬、55万いいね",
+      "summary": "クリスマスツリーの下に置かれたプレゼントを見つけた犬のコディが、待ちきれずに自分で包みを開けてしまう動画がTikTokで広がりました。いいねは55万件を超え、シェアも8万件以上。アルゼンチンのメディアでも紹介されています。",
+      "point": "",
+      "countries": [
+        "アルゼンチン"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "Canal 26",
+      "url": "https://www.canal26.com/tendencias/2026/12/26/un-perrito-encontro-los-regalos-debajo-del-arbol-de-navidad-y-no-soporto-la-emocion-el-video-viral-que-supero-los-555-mil-likes/",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "china-variety-xiangye",
+      "rank": 9,
+      "importance": 1,
+      "category": "エンタメ",
+      "title": "中国のバラエティ『向野的我們』、出演者のやりとりが微博で話題",
+      "summary": "中国の旅バラエティ番組『向野的我們』で、李宇春さんと辛芷蕾さんが連絡先を交換する場面や、李宇春さんが倪妮さんに日焼け止めを塗ってあげる場面が、26日の微博の芸能トレンドに相次いで入りました。出演者同士の自然な交流にファンが反応しています。",
+      "point": "",
+      "countries": [
+        "中国"
+      ],
+      "services": [
+        "Weibo"
+      ],
+      "source": "新浪娯楽（明星熱点小時報）",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xyd7.html",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "sledding-pole-video",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "急な雪の坂をそりで滑り、ポールに激突する動画",
+      "summary": "浮き輪型のそりで急斜面を下りた人が、撮影していた人のすぐ横を通り過ぎ、斜面の下に立っていたポールにぶつかる動画がTikTokで人気です。撮影者の驚いた声も含めて、年末の雪遊びの「ありがち」な失敗として共有されています。",
+      "point": "",
+      "countries": [
+        "英語圏"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-26-2026-steep-snowy-hill-leads-to-crazy-sledding-accident-3544118",
+      "publishedAt": "2026-12-26"
+    }
+  ]
+}
