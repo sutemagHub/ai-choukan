@@ -1,183 +1,177 @@
 {
-  "date": "2026-12-27",
-  "issuedAt": "2026-12-27T11:25:00+09:00",
-  "overview": "ボクシングデーのプレミアリーグでマンチェスター・シティがニューカッスルに競り勝ち、首位争いが欧州や中南米のSNSでも話題に。インドではシャー・ルク・カーン主演『KING』の好スタートが注目を集め、TikTokでは年末のダンスやペット動画が広がりました。日本ではLINEギフトの半額くじにアクセスが集中し、Xで大きな反響を呼んでいます。",
+  "date": "2026-12-28",
+  "issuedAt": "2026-12-28T11:21:00+09:00",
+  "overview": "日本では有馬記念の決着と文部科学相の辞任に反応が集まりました。海外ではNFLとプレミアリーグの年末の試合、中華圏の年越しライブ需要、TikTokの年越しや『呪術廻戦』のネタが目立ちます。",
   "items": [
     {
-      "id": "city-newcastle-boxing-day",
+      "id": "arima-kinen-croix-du-nord",
       "rank": 1,
       "importance": 3,
       "category": "スポーツ",
-      "title": "マンCがボクシングデーにニューカッスル撃破、首位と3差",
-      "summary": "プレミアリーグの12月26日の試合で、マンチェスター・シティが敵地でニューカッスルに2-1で勝ちました。ハーランドが先制し、同点にされた直後の前半終了間際にドクが決勝点。勝ち点34で首位アーセナルに3差と迫り、各国の放送局の投稿などで試合が広く話題になっています。",
-      "point": "7試合で行われる伝統のボクシングデーの中心カードで、優勝争いの行方に直結するためです。",
+      "title": "有馬記念、1番人気クロワデュノールが優勝",
+      "summary": "27日に中山競馬場で行われた第71回有馬記念は、C.デムーロ騎手騎乗の1番人気クロワデュノールが勝利した。2着は8番人気の3歳馬バステールがクビ差で続き、3着は2番人気ダノンデサイル。拡大生放送や予想、的中報告でXが大いに盛り上がった。",
+      "point": "年末の大一番で、上位人気の決着と伏兵の2着に予想が当たった人・外れた人の投稿が相次いだ。",
       "countries": [
-        "英国",
-        "スペイン",
-        "アルゼンチン"
+        "日本"
       ],
       "services": [
         "X"
       ],
-      "source": "マンチェスター・シティ公式、World Today News",
-      "url": "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
-      "publishedAt": "2026-12-26"
+      "source": "テレ東スポーツ、Yahoo!リアルタイム検索",
+      "url": "https://www.tv-tokyo.co.jp/sports/articles/2026/12/044717.html",
+      "publishedAt": "2026-12-27"
     },
     {
-      "id": "srk-king-opening",
+      "id": "jets-shutout-patriots",
       "rank": 2,
       "importance": 3,
-      "category": "エンタメ",
-      "title": "シャー・ルク・カーン主演『KING』、初日興収が自身3番目",
-      "summary": "12月24日に公開されたインド映画『KING』は、集計サイトによると初日の国内純興収が約4.9億ルピー、世界総興収は約9.9億ルピーで、主演作として3番目の初日記録になりました。娘スハナ・カーンのデビュー作でもあり、評価は割れていて、上映時間を短くした版が出る予定も伝えられています。",
-      "point": "インド最大級のスターの年末大作で、興収の記録と賛否の両方がSNSで語られているためです。",
+      "category": "スポーツ",
+      "title": "NFL、ジェッツがペイトリオッツに34-0の完封勝ち",
+      "summary": "NFL第17週の27日、ジェッツが本拠地でペイトリオッツを34-0で下した。ジェッツは全クオーターで得点を重ね、ペイトリオッツは無得点に終わった。ジェッツのQBジーノ・スミスは第1Qに左ひざを痛め、後半は欠場した。",
+      "point": "勝ち越していたペイトリオッツが同地区のジェッツに無得点で敗れる、予想外の大差となった。",
       "countries": [
-        "インド"
+        "米国"
       ],
       "services": [
-        "X",
-        "YouTube"
+        "X"
       ],
-      "source": "Outlook India、Filmibeat",
-      "url": "https://www.outlookindia.com/art-entertainment/king-box-office-collection-day-1-shah-rukh-khan-opens-at-4925-crore-beats-happy-new-year",
-      "publishedAt": "2026-12-25"
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/recap/_/gameId/401873151",
+      "publishedAt": "2026-12-27"
     },
     {
-      "id": "line-gift-akeome-kuji",
+      "id": "seki-education-minister-resigns",
       "rank": 3,
       "importance": 2,
-      "category": "経済",
-      "title": "LINEギフトの「あけおめギフトくじ」にアクセス集中",
-      "summary": "LINEギフトが12月26日11時に、人気のeギフトを半額で友だちに送れる年末年始のくじを始めました。1人3枚まで、最大30人分を半額で贈れる仕組みで、開始直後はエラーや品切れが相次ぎ、昼ごろにはXのトレンドに入りました。つながりにくさへの不満や、贈り合う相手を探す投稿も目立ちます。",
-      "point": "身近なコーヒー券などが半額になる恒例企画で、多くの人が同時に参加したためです。",
+      "category": "ニュース・社会",
+      "title": "関文部科学相が辞任、高市政権で2人目",
+      "summary": "関芳弘文部科学相が政治資金パーティーをめぐる問題の責任を取って辞任した。高市政権の閣僚の辞任は2人目で、後任には高階恵美子元厚生労働副大臣があてられる方向と報じられている。年末の閣僚交代としてXなどで関心を集めた。",
+      "point": "年の瀬の閣僚辞任で、ニュースへの反応が広がった。",
       "countries": [
         "日本"
       ],
       "services": [
-        "X",
-        "LINE"
+        "X"
       ],
-      "source": "coki",
-      "url": "https://coki.jp/article/column/104582/",
-      "publishedAt": "2026-12-26"
+      "source": "日本経済新聞、共同通信、時事通信",
+      "url": "https://www.nikkei.com/article/DGXZQOUA2227E0S6A221C2000000/",
+      "publishedAt": "2026-12-28"
     },
     {
-      "id": "anacron-backdoor",
+      "id": "palace-arsenal-draw",
       "rank": 4,
       "importance": 2,
-      "category": "テクノロジー",
-      "title": "Linuxの定番部品「anacron」に1年潜んだバックドア",
-      "summary": "Googleの研究者が、Debianの定期実行ツールanacronのパッケージに、一般ユーザーが管理者権限を得られる仕掛けが紛れ込んでいたと公表しました。2025年12月に入り込み、Debianの開発版やUbuntu 26.10、Kali Linuxに影響。12月24日に修正版が出ており、技術者の間で更新と点検を呼びかける声が広がっています。",
-      "point": "多くの人が使う基本ソフトに長期間気づかれずに残っていたことが、ソフトの供給網の安全性への関心を高めています。",
+      "category": "スポーツ",
+      "title": "首位アーセナル、パレスと1-1で勝ち点を落とす",
+      "summary": "プレミアリーグの27日、アーセナルは敵地でクリスタル・パレスと1-1で引き分けた。71分にハフェルツが先制したが、80分に鎌田大地のFKからディサシに頭で決められた。2位マンCとの差は4に縮まった。",
+      "point": "首位争いが接戦になったうえ、同点弾は日本代表の鎌田大地のFKから生まれた。",
       "countries": [
-        "各国"
+        "英国"
       ],
       "services": [
-        "メーリングリスト",
-        "技術系メディア"
+        "X"
       ],
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "publishedAt": "2026-12-25"
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401878735",
+      "publishedAt": "2026-12-27"
     },
     {
-      "id": "tsundere-hmph-dance",
+      "id": "andy-lau-jj-lin",
       "rank": 5,
       "importance": 2,
-      "category": "ネット文化",
-      "title": "「ツンデレ・フン！」ダンスがTikTokで世界に拡散",
-      "summary": "蹴る、足を踏み鳴らす、腕を組んでそっぽを向くという短い動きを、10秒ほどの音源に合わせて3回繰り返すダンスがTikTokで流行しています。ウサギの着ぐるみの動画などがきっかけとされ、街角の若者から聖職者まで、さまざまな人がまねた動画を投稿しています。",
-      "point": "誰でもすぐまねできる短さと、日本のアニメ由来の「ツンデレ」という言葉の分かりやすさが受けています。",
+      "category": "エンタメ",
+      "title": "劉徳華の香港公演に林俊傑がゲスト出演",
+      "summary": "26日、香港コロシアムで開かれたアンディ・ラウ（劉徳華）のツアー公演にJJ・リン（林俊傑）がゲストとして登場した。2人で『冰雨』を歌ったあと、林俊傑が自身の『修煉愛情』をソロで披露。劉徳華がこの曲は音域が高く自分には歌いきれないと話した場面も伝えられた。",
+      "point": "中華圏を代表する歌手2人の共演として、微博の芸能トレンドに上がった。",
       "countries": [
-        "各国"
+        "中国",
+        "香港"
       ],
       "services": [
-        "TikTok"
+        "Weibo"
       ],
-      "source": "Fast Company",
-      "url": "https://fastcompany.com/91655085/what-is-tsundere-hmph-inside-the-bizarre-trend-taking-over-tiktok",
-      "publishedAt": "2026-12-22"
+      "source": "新浪音楽",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908y0qx.html",
+      "publishedAt": "2026-12-27"
     },
     {
-      "id": "huss-huss-huss",
+      "id": "china-concert-hotel-bookings",
       "rank": 6,
       "importance": 2,
-      "category": "ネット文化",
-      "title": "「Huss Huss Huss」ダンス、投稿9千本超で再生21億回",
-      "summary": "フォンク調にリミックスした音源に合わせて息をそろえて踊る「Huss Huss Huss」の動画が、TikTokとInstagramで9千本以上投稿され、合計再生は約21億回に達しました。韓国では年末のSNSトレンドの1位に挙げられています。新規の投稿は前の週より減り、流行は落ち着き始めています。",
-      "point": "耳に残る音と簡単な振り付けで、秋から年末まで長く続いた流行だからです。",
-      "countries": [
-        "韓国"
-      ],
-      "services": [
-        "TikTok",
-        "Instagram"
-      ],
-      "source": "Virlo、yongdev",
-      "url": "https://virlo.ai/trends/huss-huss-huss-dance",
-      "publishedAt": "2026-12-26"
-    },
-    {
-      "id": "equal-joy-rockstar-youtube",
-      "rank": 7,
-      "importance": 2,
-      "category": "エンタメ",
-      "title": "≒JOY「ロックスター様」の一発撮り歌唱、YouTube急上昇1位",
-      "summary": "アイドルグループ≒JOYが新曲「ロックスター様」を一発撮りで披露した動画が、12月26日のYouTube日本の急上昇で終日上位に入り、平均順位でも1位でした。同じ日の急上昇にはAdoの歌唱動画や、Suchmosと藤井風の共演ライブ映像なども並びました。",
-      "point": "11月に出たシングルの表題曲を生歌で見せる機会として、ファンが一斉に視聴・共有したためです。",
-      "countries": [
-        "日本"
-      ],
-      "services": [
-        "YouTube"
-      ],
-      "source": "Trendoday（YouTube JP 急上昇の記録）",
-      "url": "https://trendoday.com/youtube/jp/2026/12/26",
-      "publishedAt": "2026-12-26"
-    },
-    {
-      "id": "dog-opens-presents",
-      "rank": 8,
-      "importance": 1,
-      "category": "ネット文化",
-      "title": "ツリーの下の贈り物を自分で開ける犬、55万いいね",
-      "summary": "クリスマスツリーの下に置かれたプレゼントを見つけた犬のコディが、待ちきれずに自分で包みを開けてしまう動画がTikTokで広がりました。いいねは55万件を超え、シェアも8万件以上。アルゼンチンのメディアでも紹介されています。",
-      "point": "",
-      "countries": [
-        "アルゼンチン"
-      ],
-      "services": [
-        "TikTok"
-      ],
-      "source": "Canal 26",
-      "url": "https://www.canal26.com/tendencias/2026/12/26/un-perrito-encontro-los-regalos-debajo-del-arbol-de-navidad-y-no-soporto-la-emocion-el-video-viral-que-supero-los-555-mil-likes/",
-      "publishedAt": "2026-12-26"
-    },
-    {
-      "id": "china-variety-xiangye",
-      "rank": 9,
-      "importance": 1,
-      "category": "エンタメ",
-      "title": "中国のバラエティ『向野的我們』、出演者のやりとりが微博で話題",
-      "summary": "中国の旅バラエティ番組『向野的我們』で、李宇春さんと辛芷蕾さんが連絡先を交換する場面や、李宇春さんが倪妮さんに日焼け止めを塗ってあげる場面が、26日の微博の芸能トレンドに相次いで入りました。出演者同士の自然な交流にファンが反応しています。",
-      "point": "",
+      "category": "経済",
+      "title": "年越しライブ需要で会場周辺のホテル予約が13倍超",
+      "summary": "中国で年末年始のコンサートが相次ぐなか、会場周辺のホテル予約が13倍以上に増えていると報じられた。北京のあるホテルは106室が1週間前に満室になり、チケットより先に部屋を押さえるファンもいるという。",
+      "point": "「推し活」が旅行・宿泊需要を押し上げる動きとして微博で注目された。",
       "countries": [
         "中国"
       ],
       "services": [
         "Weibo"
       ],
-      "source": "新浪娯楽（明星熱点小時報）",
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xyd7.html",
-      "publishedAt": "2026-12-26"
+      "source": "新浪音楽（中国経営報の微博投稿を引用）",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908y0qx.html",
+      "publishedAt": "2026-12-27"
     },
     {
-      "id": "sledding-pole-video",
+      "id": "gojo-hollow-purple-trend",
+      "rank": 7,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "『呪術廻戦』五条の「虚式・茈」をまねる動画が流行",
+      "summary": "『呪術廻戦』の五条悟が「茈」を放つ場面のせりふに合わせ、紫のエネルギー球が現れるフィルターを使って再現する動画がTikTokとInstagramで広がった。集計サイトVirloによると直近7日間の投稿者は約400人で、関連動画の総再生は約1億7800万回。",
+      "point": "自分の場所や動きを入れて作れる手軽さから、日本のアニメ発の型が海外で広まった。",
+      "countries": [
+        "英語圏"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "Virlo",
+      "url": "https://virlo.ai/trends/gojo-hollow-purple-imaginary-mass",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "korea-heavy-snow-black-ice",
+      "rank": 8,
+      "importance": 1,
+      "category": "ニュース・社会",
+      "title": "韓国中部に大雪、路面凍結で事故も",
+      "summary": "韓国の中部地方で夜間に大雪が降り、各地で路面の凍結が起きた。京畿道華城では車が村の給水施設に突っ込み、100世帯以上が断水したと報じられた。",
+      "point": "",
+      "countries": [
+        "韓国"
+      ],
+      "services": [],
+      "source": "SBS",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911685",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "wish-for-2027-trend",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "「2027年の願いは？」と問いかける投稿が急増",
+      "summary": "年明けを前に、2027年の願いごとを語ったり問いかけたりする形式の動画がTikTokで新たに流行している。Virloの集計では1週間で200人以上が投稿した。",
+      "point": "",
+      "countries": [
+        "英語圏"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "Virlo",
+      "url": "https://virlo.ai/trends",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "scheming-seal-video",
       "rank": 10,
       "importance": 1,
       "category": "ネット文化",
-      "title": "急な雪の坂をそりで滑り、ポールに激突する動画",
-      "summary": "浮き輪型のそりで急斜面を下りた人が、撮影していた人のすぐ横を通り過ぎ、斜面の下に立っていたポールにぶつかる動画がTikTokで人気です。撮影者の驚いた声も含めて、年末の雪遊びの「ありがち」な失敗として共有されています。",
+      "title": "「何かたくらんでいる」ようなアザラシの動画",
+      "summary": "目を細めて前ひれをこすり合わせるアザラシの動画がTikTokで人気になった。悪だくみをしているようだとして、見た人が冗談のコメントを寄せている。",
       "point": "",
       "countries": [
         "英語圏"
@@ -186,8 +180,8 @@
         "TikTok"
       ],
       "source": "TAG24",
-      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-26-2026-steep-snowy-hill-leads-to-crazy-sledding-accident-3544118",
-      "publishedAt": "2026-12-26"
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-27-2026-mischievous-seal-looks-like-its-scheming-3544119",
+      "publishedAt": "2026-12-27"
     }
   ]
 }
