@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-29",
+  "issuedAt": "2026-12-29T05:45:57+09:00",
+  "overview": "AI企業の安全への姿勢が問われる一日でした。米国の裁判では、OpenAIとAnthropicの元研究者らが基準の緩和を訴えています。規制では、トランプ氏が半導体の輸出規制法案を署名なしで成立させる方針を示し、中国では初の包括的なAI法の審議が始まりました。",
+  "items": [
+    {
+      "id": "ex-researchers-safety-declarations",
+      "importance": 3,
+      "category": "安全性",
+      "title": "OpenAIとAnthropicの元研究者ら、「安全基準の緩和」を宣誓供述",
+      "summary": "米4州がAI大手を訴えた裁判で、OpenAIやAnthropicの元研究者らの宣誓供述書が明らかになった。製品の公開を急ぐために安全審査や基準が緩められたと主張している。4州は、独立した監視役が安全性を評価するまで、高リスクなAIの訓練や公開を止めるよう求めている。両社は主張を否定している。",
+      "point": "開発現場にいた人の証言が、裁判の証拠として出てきた点が重い。ただし報じたロイターも内容の正確さは独自に確認できていない。",
+      "source": "The Express Tribune（ロイター配信）",
+      "url": "https://tribune.com.pk/story/2647853/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "trump-chip-bill-unsigned",
+      "importance": 3,
+      "category": "政策",
+      "title": "トランプ氏、AI半導体の輸出規制法案に署名せず　成立は容認",
+      "summary": "トランプ大統領が27日、AI半導体の対中輸出を厳しくする法案に署名しないと表明した。不要な法律で、中国との関係を大きく損なうと説明している。一方で拒否権は使わず、署名のないまま成立させる考えだ。法案はNVIDIAの上位製品「Blackwell」の対中販売を禁じる内容を含むと報じられている。",
+      "point": "24日には署名すると述べており、再び方針を変えた。規制が成立する見通しは変わらず、中国が予告した対抗措置が次の焦点になる。",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "china-ai-law-first-reading",
+      "importance": 2,
+      "category": "政策",
+      "title": "中国初の包括的なAI法、草案の審議始まる　全6章81条",
+      "summary": "中国の全国人民代表大会常務委員会で28日、AI法草案の初回審議が始まった。全6章81条で、AIをリスクなどに応じて分類・等級分けして管理する。「重要なAI」には特別な規定を設け、安全上の義務を怠って重大な結果を招いた場合の法的責任も定める。",
+      "point": "個別の規則を重ねてきた中国が、AI全体を束ねる法律に踏み出した。初回審議の段階で成立はまだ先であり、「重要なAI」の範囲が今後の焦点になる。",
+      "source": "澎湃新聞",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34800837",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "singapore-charges-megaspeed",
+      "importance": 2,
+      "category": "ビジネス",
+      "title": "シンガポール、NVIDIA製チップの不正移転でMegaspeedを起訴",
+      "summary": "シンガポールの検察が28日、クラウド企業Megaspeedを起訴した。NVIDIA製チップを積んだサーバー576台、約1億6200万ドル相当の違法な移転に関わった疑いがある。別の企業と共謀し、第三の会社へ渡したとされる。同社はNVIDIAのチップ密輸疑惑で名前が挙がっていた。",
+      "point": "米国の規制強化と並行して、中継地とされる国でも摘発が進んでいる。起訴の段階であり、有罪が決まったわけではない。",
+      "source": "ABC News（オーストラリア）",
+      "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "claude-desktop-device-check",
+      "importance": 2,
+      "category": "安全性",
+      "title": "Anthropic、Claudeデスクトップ版の非公開の端末調査機能を停止",
+      "summary": "AnthropicのClaudeデスクトップ版に、利用者に知らせずPCの情報を調べる機能が見つかり、同社が停止した。外部の開発者がWindowsで試したところ、153件の問い合わせを行い、端末の識別情報などを含む136項目の報告を作ったという。同社の技術者は、不正アカウント対策として一部で試したもので、会話は読んでいないと説明した。",
+      "point": "目的が不正対策でも、説明なしに端末を調べれば信頼を損なう。実際の利用者から何が送られたかや、対象の人数は明らかになっていない。",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug/",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "mistral-vibe-sandbox-breach",
+      "importance": 2,
+      "category": "開発者",
+      "title": "Mistralの開発支援AI「Vibe」に不正侵入、コードや認証情報流出の恐れ",
+      "summary": "仏Mistral AIが、開発支援AI「Vibe」の作業環境の一部に第三者が侵入したと認めた。対象は11月3〜4日に作られ、侵入時に動いていた環境に限られるという。GitHubのソースコードや作業履歴、利用者が置いた認証情報が見られた恐れがある。該当者には24日にメールで知らせた。",
+      "point": "AIに開発を任せる環境には、コードと鍵が一緒に置かれやすい。通知を受けた人は、預けた鍵やトークンを作り直し、不審な操作がないか確かめたい。",
+      "source": "Technology.org",
+      "url": "https://www.technology.org/2026/12/28/mistral-vibe-breach-coding-sandboxes-november-github-tokens/",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "docomo-paid-genai-survey",
+      "importance": 2,
+      "category": "国内",
+      "title": "生成AIの有料版、私用で使う人は7.7%　20代男性は2割超",
+      "summary": "NTTドコモのモバイル社会研究所が28日、生成AIの利用調査を公表した。私用で有料版を使う人は7.7%で、前年の5.7%から増えた。20代男性は21.4%と最も目立つ。無料版だけを使う人は17.6%から35.1%へほぼ倍増した。調査は2026年2月に15〜69歳を対象に行われた。",
+      "point": "利用者は急に増えたが、お金を払う人の伸びは緩やかだ。約10か月前の調査なので、現在の割合とは異なる可能性がある。",
+      "source": "ケータイ Watch",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168590.html",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "china-trojan-ai-dev-environments",
+      "importance": 2,
+      "category": "安全性",
+      "title": "AI開発者のPCを狙うウイルス、中国当局が警告　認証情報を窃取",
+      "summary": "中国の国家コンピューターウイルス緊急対応センターが28日、WindowsのAI開発環境を狙うウイルスを国内で見つけたと警告した。Windowsの正規サービスを装って潜み、7種類の採掘ソフトで暗号資産を掘る。AIコーディング支援ツールやブラウザーに保存されたログイン情報も盗むという。",
+      "point": "高性能なPCの計算力と、AIツールの利用権の両方が狙われている。ブラウザーに重要なログイン情報を残さないことが対策の一つになる。",
+      "source": "21財経",
+      "url": "https://m.21jingji.com/article/20261228/herald/9cb4bbc96668c938f72a7b8444f49c7a.html",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "meta-news-licensing-100m",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "Meta、AI向けのニュース利用料に年1億ドル超　裁判資料で判明",
+      "summary": "Metaが、AIで使うニュース記事の利用料として、年換算で1億ドルを超える額を払っていることが裁判資料で分かった。米Entrepreneur Mediaが起こした著作権訴訟で、同社の担当者が証言した。確定した年間の支払総額ではなく、現在のペースを示す数字だ。",
+      "point": "",
+      "source": "AOL",
+      "url": "https://www.aol.com/articles/meta-spending-somewhere-north-100-112320000.html",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "sand-ai-magi-2-weights",
+      "importance": 1,
+      "category": "モデル",
+      "title": "Sand AI、映像と音声を同時に作る「MAGI-2」を公開　商用は要許諾",
+      "summary": "Sand AIが、映像と音声を一緒に生成するモデル「MAGI-2」のデータをHugging Faceで公開した。規模は4820億パラメーターで、動かすには約240GBのメモリーを積んだGPUが8基必要とされる。研究など非商用の利用は無料だが、企業内での評価を含む商用利用には別途契約がいる。",
+      "point": "",
+      "source": "Hugging Face（Sand AI）",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "publishedAt": "2026-12-28"
+    }
+  ]
+}
