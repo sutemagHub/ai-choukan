@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-29",
+  "issuedAt": "2026-12-29T11:16:00+09:00",
+  "overview": "子ども向け「トランプ口座」へのスペースX株の追加配布が30日に決まり、約400万口座が新たに対象になります。AI部門の次期モデルGrok 4.8は当面は社内と提携先だけのベータ版にとどまり、マスク氏本人をめぐっては2018年の「非公開化ツイート」を発端とするSEC基金の手続きが終わりました。",
+  "items": [
+    {
+      "id": "trump-accounts-dec30-deposit",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "トランプ口座の追加配布、30日に約400万口座へ",
+      "summary": "ベッセント財務長官は米国時間28日、新たに申請された約400万の「トランプ口座」に、30日にスペースX株を2株ずつ入れると明らかにした。21日の初回は約920万口座が対象で、合わせて約1300万口座になる。28日終値の154.47ドルで換算すると1口座あたり約309ドル。申請は1日で過去最多の約100万件に達したと報じられている。",
+      "point": "27日にマスク氏が「できるだけ早く」とした追加配布の日付と規模が固まった。2009年生まれの子は年内に入金されるかが焦点になる。",
+      "source": "Tesla North／Quartz",
+      "url": "https://teslanorth.com/2026/12/28/spacex-musk-trump-accounts-four-million-kids-december-30/",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "grok-4-8-beta-internal-only",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "Grok 4.8のベータ版、当面は社内と提携先のみ",
+      "summary": "マスク氏は28日のX投稿で、スペースXのAI部門が開発するGrok 4.8のベータ版は、スペースX・テスラと「信頼できる提携先」の中だけで試すと述べた。提携先の名前や一般公開の時期は示していない。一般向けには9月公開のGrok 4.7が引き続き使われている。性能の数字はマスク氏が示した図表によるもので、外部の確認はない。",
+      "point": "「クリスマス後まもなく」とした公開が一般向けではなかったことになり、他社モデルとの比較はまだできない。",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "spacex-stock-jefferies-buy",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "スペースX株は154ドル台　ジェフリーズが「買い」で調査開始",
+      "summary": "スペースX株は28日、前営業日の155.15ドルからわずかに下げ、154.47ドルで取引を終えた。12月の上昇率は1割を超えるが、6月の上場直後につけた終値の最高値211.39ドルを2割以上下回る。米ジェフリーズは24日に投資判断「買い」、目標株価210ドルで調査を始めた。",
+      "point": "年末を前に株価は155ドル前後で落ち着いており、大手証券の新たな評価が年明けの値動きの材料になる。",
+      "source": "FinanceFeeds",
+      "url": "https://financefeeds.com/spacex-spcx-stock-155-monday-jefferies-starts-at-210-bull-160-bear-147/",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "musk-starship-breakthroughs",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "マスク氏「Starshipが宇宙の理解に飛躍をもたらす」",
+      "summary": "マスク氏は28日のX投稿で、Starshipが宇宙の理解に大きな進展をもたらすと述べ、3〜4年後には1日で地球のほかの全打ち上げの1年分を上回る量を軌道に運ぶとの見通しも示した。米モルガン・スタンレーは、Starshipの打ち上げが2026年の5回から2027年に42回へ増えると予想している。",
+      "point": "",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "sec-fair-fund-closed",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "「非公開化ツイート」のSEC基金、裁判所が閉鎖を承認",
+      "summary": "ニューヨーク・マンハッタンの連邦地裁は米国時間28日、マスク氏の2018年の「テスラ非公開化」ツイートをめぐるSECとの和解で設けられた投資家補償基金の閉鎖を承認した。基金はマスク氏とテスラが2000万ドルずつ支払った制裁金の計4000万ドルが元手で、SECは11月に投資家への支払いを終えていた。",
+      "point": "8年続いた民事執行案件が、投資家への補償まで含めて正式に区切りを迎えた。",
+      "source": "智通財経（Longbridge掲載）",
+      "url": "https://longbridge.com/en/news/309915267",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "electrek-musk-predictions-scorecard",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "テスラに関するマスク氏の予言、実現は28件中7件",
+      "summary": "米Electrekは、マスク氏が2025〜26年を期限として語ったテスラ関連の予言28件を検証し、実現は7件（25％）だったとまとめた。自動運転・ロボタクシーは18件中3件、人型ロボットOptimusとAI半導体は5件中1件、車両は5件中3件。ロボタクシーの展開は約束を大きく下回ったとしている。",
+      "point": "本人の見通しと実績の差が数字で示され、2027年の完全自動運転の約束をどう受け止めるかの材料になる。",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "musk-top-x-account-similarweb",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "Xのアカウント閲覧数、マスク氏が首位",
+      "summary": "調査会社Similarwebの11月のランキングで、Xのアカウントページへのアクセスの割合はマスク氏が首位だった。トランプ大統領は12位、7月にXを始めたエヌビディアのジェンスン・フアンCEOは15位。フォロワー数ではなくページへの訪問を測った指標。",
+      "point": "",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64457429/elon-musk-top-x-accounts-jensen-huang",
+      "publishedAt": "2026-12-28"
+    }
+  ]
+}
