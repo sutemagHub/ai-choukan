@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-29",
+  "issuedAt": "2026-12-29T11:21:00+09:00",
+  "overview": "世界では米軍によるキューバへの攻撃が最大の話題となり、各国のSNSで反応が広がりました。年末年始の休暇の中、HBO版『ハリー・ポッター』やフランク・オーシャンさんの新曲など娯楽の話題も盛り上がり、日本では28日夜に各地で見えた火球がXで注目を集めました。",
+  "items": [
+    {
+      "id": "us-strike-cuba",
+      "rank": 1,
+      "importance": 3,
+      "category": "ニュース・社会",
+      "title": "米軍がキューバを「精密攻撃」、トランプ氏が発表",
+      "summary": "米軍が28日、キューバの首都ハバナにある海軍造船所などを攻撃したとトランプ大統領が発表しました。米国によるキューバへの軍事作戦はピッグス湾事件以来とされ、キューバ側は抗議しています。発表直後から各国のSNSで解説や反応の動画が大量に投稿されています。",
+      "point": "米国の対キューバ軍事行動は約65年ぶりとされ、今後の展開をめぐって世界的に関心が集まっています。",
+      "countries": [
+        "米国",
+        "キューバ",
+        "英国"
+      ],
+      "services": [
+        "X",
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "ABC News、Virlo",
+      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "hbo-harry-potter",
+      "rank": 2,
+      "importance": 3,
+      "category": "エンタメ",
+      "title": "HBO版『ハリー・ポッター』が配信開始、初回2話に反響",
+      "summary": "HBOのドラマ版『ハリー・ポッター』が25日に2話同時で配信を始めました。原作に忠実な作りを評価する声が多く、子役たちの演技や映画版との比較をめぐる投稿がSNSで広がっています。来年1月からは毎週1話ずつ配信され、全8話の予定です。",
+      "point": "世界的な人気シリーズの初のドラマ化で、年末年始の話題作として注目を集めています。",
+      "countries": [
+        "米国",
+        "英国"
+      ],
+      "services": [
+        "TikTok",
+        "Instagram",
+        "X"
+      ],
+      "source": "Forbes、Variety、Virlo",
+      "url": "https://www.forbes.com/sites/erikkain/2026/12/27/i-watched-hbos-harry-potter-premiere-twice-and-fell-in-love/",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "japan-fireball",
+      "rank": 3,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "28日夜に明るい火球、全国で目撃相次ぐ",
+      "summary": "28日午後8時前、夜空を明るく横切る火球が各地で目撃され、仙台市のドライブレコーダーにも映りました。国立天文台の専門家は、明るい流れ星とみられ地上に届く前に燃え尽きるため危険はないと説明しています。Xでは「人生で初めて見た」といった投稿や動画が相次ぎました。",
+      "point": "流星群の時期ではない中で各地から映像が集まり、トレンド入りしました。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "KHB東日本放送、X",
+      "url": "https://www.khb-tv.co.jp/news/14851131",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "frank-ocean-new-song",
+      "rank": 4,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "フランク・オーシャン、インスタで突然の新曲公開",
+      "summary": "米歌手フランク・オーシャンさんが27日、自身のInstagramで約6分のアコースティック曲を予告なしに公開しました。配信サービスには出しておらず、コメント欄は閉じたまま歌詞をキャプションに載せています。数年ぶりの新曲にファンが沸き、聴き方や曲名をめぐる投稿が広がっています。",
+      "point": "長く新作を出していなかった人気歌手の、SNSだけでの異例の発表方法が話題を呼んでいます。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "Instagram",
+        "X",
+        "TikTok"
+      ],
+      "source": "The FADER、Consequence",
+      "url": "https://consequence.net/2026/12/frank-ocean-new-song-my-letter/",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "premier-league-dec27",
+      "rank": 5,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "マンUが最下位脱出、チェルシーはペドロが3得点も負傷",
+      "summary": "プレミアリーグで27日、マンチェスター・ユナイテッドがノッティンガム・フォレストに2-0で勝ち、最下位と降格圏を抜け出しました。チェルシーはジョアン・ペドロのハットトリックでコベントリーに3-1で勝ちましたが、ペドロは膝を痛めて途中交代しています。",
+      "point": "名門マンUの不振脱出の兆しと、好調ペドロのけがの程度に注目が集まっています。",
+      "countries": [
+        "英国",
+        "シンガポール",
+        "ブラジル"
+      ],
+      "services": [
+        "X",
+        "TikTok"
+      ],
+      "source": "AP通信",
+      "url": "https://www.clickondetroit.com/sports/2026/12/27/premier-league-joao-pedro-goes-from-joy-of-hat-trick-to-pain-of-injury-in-chelseas-win-at-coventry/",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "id": "north-korea-ski-resort",
+      "rank": 6,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "北朝鮮・三池淵にスキー場、金正恩氏の娘が滑る姿",
+      "summary": "北朝鮮の朝鮮中央通信は、金正恩総書記が妻と娘のジュエさんとともに三池淵のスキーリゾートの開業式に出席したと伝えました。娘がスキーをする写真も公開され、各国のメディアやSNSで画像が繰り返し共有されています。",
+      "point": "後継者とも目される娘の公の場での姿が、改めて関心を集めています。",
+      "countries": [
+        "韓国",
+        "日本",
+        "米国"
+      ],
+      "services": [
+        "X",
+        "TikTok"
+      ],
+      "source": "Al Jazeera（AFP・ロイター・朝鮮中央通信）",
+      "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "lebron-bronny-matchup",
+      "rank": 7,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "NBA史上初の父子対決、ブロニーがレブロンを止める",
+      "summary": "NBAのクリスマスゲームで、76ersのレブロン・ジェームズ選手とレイカーズの息子ブロニー選手が初めて敵同士でコートに立ちました。重なった時間は約1分でしたが、ブロニー選手が父のシュートを守り切る場面があり、試合は76ersが126-104で勝ちました。その場面の動画が繰り返し共有されています。",
+      "point": "親子が同じ試合で対戦するのはNBAで初めてで、記録的な場面として拡散が続いています。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X",
+        "TikTok",
+        "Instagram"
+      ],
+      "source": "ESPN",
+      "url": "https://www.espn.co.uk/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "id": "ai-character-battles",
+      "rank": 8,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "アインシュタイン対ニュートン、AIの「対決動画」が流行",
+      "summary": "歴史上の人物やアニメのキャラクター同士をAIで戦わせる短い動画がインドのSNSで流行しています。アインシュタインとニュートン、ドラえもんとワンパンマンといった組み合わせが作られ、再生数百万回規模の投稿も出ています。",
+      "point": "手軽に作れるAI動画の新しい遊び方として広がる一方、質の低いAI動画への批判も出ています。",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "Instagram",
+        "YouTube"
+      ],
+      "source": "Social Ketchup",
+      "url": "https://www.socialketchup.in/whats-trending/social-media-this-week-12944348",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "cat-meow-carolers",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "窓辺の猫に「ニャー」だけで聖歌を歌う動画",
+      "summary": "建物の窓からのぞく猫に向けて、聖歌隊が『きよしこの夜』の歌詞をすべて「ニャー」に替えて歌う動画がTikTokで550万回以上再生されました。真剣な歌声と猫のきょとんとした様子の対比が笑いを誘っています。",
+      "point": "",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-28-2026-cat-gets-serenaded-by-carolers-in-hilarious-way-3544120",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "travel-wrapped-2026",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "1年の旅を振り返る「2026 Travel Wrapped」",
+      "summary": "2026年に訪れた場所の写真や動画をスライドショーにまとめて振り返る投稿がTikTokで増えています。集計サイトによると、投稿したクリエイターの数は前週の2倍以上に増えました。",
+      "point": "",
+      "countries": [
+        "米国",
+        "英国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "Virlo",
+      "url": "https://virlo.ai/trends",
+      "publishedAt": "2026-12-29"
+    }
+  ]
+}
