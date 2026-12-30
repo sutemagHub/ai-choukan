@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-30",
+  "issuedAt": "2026-12-30T11:17:34+09:00",
+  "overview": "スペースXが月を囲む605基の衛星網「Lunarlink」をFCCに申請し、Starshipの月面計画を通信面から支える構想を示しました。マスク氏はエヌビディアからの優遇調達報道を否定。米下院では来年2月9日、マスク氏を含むAI大手5社のCEOを証人とする公聴会が予定されています。",
+  "items": [
+    {
+      "id": "lunarlink-fcc",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "月の通信網「Lunarlink」、605基の衛星をFCCに申請",
+      "summary": "スペースXは28日、月周回軌道に288基、地球と月の間の空間に317基、計605基の衛星を置く通信網「Lunarlink」の許可を米連邦通信委員会（FCC）に申請した。データは主にレーザー通信でStarlinkに中継し、月周回の衛星には高解像度撮影用も最大10基含む。29日の株価は2％余り上昇した。",
+      "point": "有人月着陸を目指すStarshipの運用を支える通信基盤で、Starlinkを地球の外へ広げる初の本格的な計画になる。",
+      "source": "Quartz／Investing.com（Yahoo Finance掲載）",
+      "url": "https://qz.com/spacex-fcc-lunarlink-moon-satellite-network-122926",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "nvidia-same-price",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "マスク氏、エヌビディア製チップの優遇調達を否定",
+      "summary": "スペースXが来年エヌビディア製チップに約2500億ドルを投じる見通しで、値引きや優先供給を受けているとした米紙報道について、マスク氏はXで、自身の知る限り他社と同じ価格で購入していると反論した。エヌビディアとは「Starmind」版の開発で協力していることは公表済みだとも述べた。",
+      "point": "AI部門への巨額投資がスペースXの財務と株価を左右しており、調達条件は投資家の関心が高い論点になっている。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "ussf-494-scheduled",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "宇宙軍のデータ網衛星USSF-494、日本時間30日朝に打ち上げ予定",
+      "summary": "米宇宙軍の宇宙データネットワーク基幹網向け衛星を載せたファルコン9が、カリフォルニア州ヴァンデンバーグから日本時間30日10時28分に打ち上げ予定だった。ブースターは16回目の飛行。本号作成時点で結果は確認できていない。",
+      "point": "",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "house-ai-hearing-feb9",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "米下院、2月9日のAI公聴会にマスク氏ら5人のCEOを証人に",
+      "summary": "米下院エネルギー・商業委員会の次期委員長パローン議員（民主党）は29日、来年2月9日にAI大手のCEOを招く公聴会を開くと発表した。証人はマスク氏（スペースX）、アルトマン氏、アモデイ氏、ピチャイ氏、ザッカーバーグ氏の5人。先端AIのリスクや安全策、労働者・消費者への影響が議題になる。",
+      "point": "AI規制の議論にマスク氏が議会で直接臨む場となる見込み。本人の出席表明は現時点で報じられていない。",
+      "source": "米下院エネルギー・商業委員会（民主党）／Axios",
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "lecun-papers-spat",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「学術界は無意味な論文だらけ」、ルカン氏が反論",
+      "summary": "マスク氏はXで、学術界は取るに足らない論文が大半で、ときに不正もあると投稿した。AI研究者のヤン・ルカン氏は、採用時に候補者の論文実績を見ないと約束できるのかと応じ、技術革新は何年も前に発表された基礎研究の上に成り立つと反論した。",
+      "point": "両氏は以前から科学のあり方をめぐって対立しており、AI人材や研究の評価をめぐる考え方の違いが改めて表れた。",
+      "source": "鳳凰網科技",
+      "url": "https://tech.ifeng.com/c/8zFAgrbqHNa",
+      "publishedAt": "2026-12-29"
+    }
+  ]
+}
