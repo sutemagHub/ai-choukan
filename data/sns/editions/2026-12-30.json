@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-30",
+  "issuedAt": "2026-12-30T11:21:37+09:00",
+  "overview": "米軍のキューバ攻撃は断交と国連安保理の緊急会合へと発展し、世界の話題の中心が続いています。テクノロジーではAI企業の情報管理をめぐる話題が相次ぎ、日本では冬コミ開幕、中国では年越し・春節番組の話題が目立ちました。",
+  "items": [
+    {
+      "id": "cuba-severs-ties",
+      "rank": 1,
+      "importance": 3,
+      "category": "ニュース・社会",
+      "title": "キューバが米国と断交、国連安保理は緊急会合",
+      "summary": "米軍によるキューバへの攻撃を受け、キューバ政府は米国との外交関係を断つと表明した。トランプ大統領は攻撃を「第1段階」と位置づけ、報復があれば強く反撃すると述べた。中国とロシアの要請で国連安全保障理事会が緊急会合を開き、各国で関連の投稿が続いている。",
+      "point": "前日の攻撃発表から事態が一段進み、外交・国際機関を巻き込む展開になったため。",
+      "countries": [
+        "米国",
+        "キューバ"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "SBS News、Euronews",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914312",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "claude-umber-finch",
+      "rank": 2,
+      "importance": 3,
+      "category": "テクノロジー",
+      "title": "Claudeのデスクトップ版に非公表の端末チェック、撤去へ",
+      "summary": "AnthropicのClaudeデスクトップアプリで、端末情報を調べる非公表のテスト機能「Umber Finch」が見つかった。開発者がGitHubで報告して広まり、同社は不正アカウント対策のテストだったと説明し、機能を外して収集データを削除するとした。開発者らから解約を表明する声が相次いだ。",
+      "point": "利用者に知らせずに端末情報を集めていた点が、AIサービスへの信頼の問題として議論を呼んでいるため。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X",
+        "GitHub"
+      ],
+      "source": "Axios、Android Authority",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "google-gemini-test-breach",
+      "rank": 3,
+      "importance": 2,
+      "category": "テクノロジー",
+      "title": "Google、Geminiの試験環境に不正侵入と公表",
+      "summary": "Googleは、AIモデルGeminiを置いた試験環境に12月24日と25日に不正な侵入があり、従業員の認証情報の弱点を突かれてモデルのコードの複製が持ち出されたと公表した。モデルの改ざんや顧客データへの影響は見つかっていないとしている。",
+      "point": "大手AI企業のモデルそのものが持ち出された事案として、技術者の間で注目されているため。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "着物オヤジ（Google公式ブログの発表を紹介）",
+      "url": "https://kimono-oyaji.com/news-digest-2026-12-29/",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "comiket-c109",
+      "rank": 4,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "冬コミ開幕、3日間で45万人の来場見込み",
+      "summary": "東京で年末恒例のコミックマーケット（C109）が始まり、会場には長い列ができた。主催側は3日間で約45万人の来場を見込んでいる。参加者による会場の様子や購入品の報告が相次いでいる。",
+      "point": "年末の同人誌即売会は毎年ネット上で大きく盛り上がる恒例行事のため。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "bridgerton-s5-trailer",
+      "rank": 5,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "『ブリジャートン家』シーズン5の初予告が公開",
+      "summary": "Netflixの人気ドラマ『ブリジャートン家』シーズン5の最初の予告編が公開された。女性2人の恋愛を軸にした内容で、中国の微博でも芸能の話題として上位に入った。",
+      "point": "世界的な人気シリーズの新シーズンで、物語の新たな方向性に関心が集まっているため。",
+      "countries": [
+        "中国"
+      ],
+      "services": [
+        "微博",
+        "Netflix"
+      ],
+      "source": "新浪娯楽",
+      "url": "https://k.sina.cn/article_7857201856_1d45362c001908y52k.html",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "cctv-gala-2027",
+      "rank": 6,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "2027年の春節番組、地方会場と劉謙の出演準備が話題",
+      "summary": "中国中央テレビは、2027年の春節特番「春晩」の地方会場を太原、南昌、広州、敦煌の4か所と発表した。マジシャンの劉謙が準備に加わったと伝えられ、8回目の出演の可能性に関心が寄せられている。",
+      "point": "中国で最も視聴される年越し番組の発表で、毎年微博の話題の上位に入るため。",
+      "countries": [
+        "中国"
+      ],
+      "services": [
+        "微博"
+      ],
+      "source": "新浪娯楽",
+      "url": "https://k.sina.cn/article_7857201856_1d45362c001908y52k.html",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "korea-chief-justice-impeachment",
+      "rank": 7,
+      "importance": 2,
+      "category": "ニュース・社会",
+      "title": "韓国、最高裁長官の弾劾審判が準備手続きへ",
+      "summary": "韓国の憲法裁判所で、曺喜大（チョ・ヒデ）最高裁長官の弾劾審判の最初の準備期日が29日午後に開かれることになった。利害関係が指摘された裁判官を除かずに審理を進めるとしている。",
+      "point": "司法のトップをめぐる異例の手続きとして、韓国国内で関心が高いため。",
+      "countries": [
+        "韓国"
+      ],
+      "services": [],
+      "source": "SBS News",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914312",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "pet-diet-lipsync",
+      "rank": 8,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "ぽっちゃりペットの「ダイエット」口パク動画が流行",
+      "summary": "太って見えるペットに、自分は太っていないと言い張る音声を合わせて口パクさせる動画がTikTokで新たに流行している。今週だけで200人を超える投稿者が参加し、急増中の流行として集計された。",
+      "point": "年末年始の食べ過ぎネタと重なり、ペット動画として気軽に参加できるため。",
+      "countries": [
+        "英語圏"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "Virlo",
+      "url": "https://virlo.ai/trends/mommy-say-me-fat-me-no-fat-me",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "emily-in-paris-finale",
+      "rank": 9,
+      "importance": 1,
+      "category": "エンタメ",
+      "title": "『エミリー、パリへ行く』シーズン6が完結",
+      "summary": "Netflixのドラマ『エミリー、パリへ行く』シーズン6の最終話が公開され、フランスでの反応が話題になった。マクロン大統領が撮影をフランスにとどめるよう取り組むと述べたことも伝えられた。",
+      "point": "",
+      "countries": [
+        "フランス",
+        "中国"
+      ],
+      "services": [
+        "微博",
+        "Netflix"
+      ],
+      "source": "新浪娯楽",
+      "url": "https://k.sina.cn/article_7857201856_1d45362c001908y52k.html",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "grandma-writing-table",
+      "rank": 10,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "子どもの頃からの夢の机を贈られた祖母の動画",
+      "summary": "幼い頃から欲しかった書き物机をクリスマスに贈られ、涙ぐむ祖母の様子を撮った動画がTikTokで広がった。映画『ミー・ビフォア・ユー』の一場面を思わせる贈り物として紹介された。",
+      "point": "",
+      "countries": [],
+      "services": [
+        "TikTok"
+      ],
+      "source": "TAG24",
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-29-2026-grandma-gets-the-christmas-surprise-of-a-lifetime-3544121",
+      "publishedAt": "2026-12-29"
+    }
+  ]
+}
