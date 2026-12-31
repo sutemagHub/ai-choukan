@@ -1,188 +1,194 @@
 {
-  "date": "2026-12-30",
-  "issuedAt": "2026-12-30T11:21:37+09:00",
-  "overview": "米軍のキューバ攻撃は断交と国連安保理の緊急会合へと発展し、世界の話題の中心が続いています。テクノロジーではAI企業の情報管理をめぐる話題が相次ぎ、日本では冬コミ開幕、中国では年越し・春節番組の話題が目立ちました。",
+  "date": "2026-12-31",
+  "issuedAt": "2026-12-31T11:22:47+09:00",
+  "overview": "世界では、メタのAI責任者の流出発言と謝罪がAIと雇用をめぐる議論を呼び、NBAウォリアーズの大型トレードが米中で話題に。中国と韓国では年越し特番や年末の授賞式、日本では今夜の紅白歌合戦に関心が集まっています。",
   "items": [
     {
-      "id": "cuba-severs-ties",
+      "id": "meta-wang-apology",
       "rank": 1,
       "importance": 3,
-      "category": "ニュース・社会",
-      "title": "キューバが米国と断交、国連安保理は緊急会合",
-      "summary": "米軍によるキューバへの攻撃を受け、キューバ政府は米国との外交関係を断つと表明した。トランプ大統領は攻撃を「第1段階」と位置づけ、報復があれば強く反撃すると述べた。中国とロシアの要請で国連安全保障理事会が緊急会合を開き、各国で関連の投稿が続いている。",
-      "point": "前日の攻撃発表から事態が一段進み、外交・国際機関を巻き込む展開になったため。",
+      "category": "テクノロジー",
+      "title": "メタのAI責任者ワン氏、流出音声の発言で謝罪",
+      "summary": "メタでAI部門を率いるアレクサンダー・ワン氏が、昨夏の非公開イベントで人間を見下し差別的な言葉を使った音声をニューヨーク・タイムズが報じた。ワン氏は29日にXで「愚かで間違っていた」と謝罪し、一部は文脈を欠くとも説明。AIと雇用をめぐる議論とともに各国で広く拡散している。",
+      "point": "AI開発を主導する立場の人物が、AIが人の仕事を奪う未来を語っていたことに関心が集まった。",
       "countries": [
-        "米国",
-        "キューバ"
+        "米国"
       ],
       "services": [
         "X"
       ],
-      "source": "SBS News、Euronews",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914312",
-      "publishedAt": "2026-12-29"
+      "source": "MacRumors、AI News digest",
+      "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "claude-umber-finch",
+      "id": "warriors-anthony-davis",
       "rank": 2,
       "importance": 3,
-      "category": "テクノロジー",
-      "title": "Claudeのデスクトップ版に非公表の端末チェック、撤去へ",
-      "summary": "AnthropicのClaudeデスクトップアプリで、端末情報を調べる非公表のテスト機能「Umber Finch」が見つかった。開発者がGitHubで報告して広まり、同社は不正アカウント対策のテストだったと説明し、機能を外して収集データを削除するとした。開発者らから解約を表明する声が相次いだ。",
-      "point": "利用者に知らせずに端末情報を集めていた点が、AIサービスへの信頼の問題として議論を呼んでいるため。",
+      "category": "スポーツ",
+      "title": "ウォリアーズがA・デービス獲得へ、グリーンは14年で放出",
+      "summary": "NBAのウォリアーズがウィザーズからアンソニー・デービスを獲得し、ドレイモンド・グリーン、ポルジンギスらを送る大型トレードが複数の報道で伝えられた。グリーンは14年間ウォリアーズ一筋で優勝4回。米国のXだけでなく、中国の抖音でも関連語が上位に並んだ。",
+      "point": "カリー、トンプソンと黄金期を築いた中心選手の移籍で、一時代の区切りと受け止められている。",
       "countries": [
-        "米国"
+        "米国",
+        "中国"
       ],
       "services": [
         "X",
-        "GitHub"
+        "抖音"
       ],
-      "source": "Axios、Android Authority",
-      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-      "publishedAt": "2026-12-29"
+      "source": "NBA.com、silklinedata（抖音ホット検索）",
+      "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "google-gemini-test-breach",
+      "id": "kohaku-2026",
       "rank": 3,
       "importance": 2,
-      "category": "テクノロジー",
-      "title": "Google、Geminiの試験環境に不正侵入と公表",
-      "summary": "Googleは、AIモデルGeminiを置いた試験環境に12月24日と25日に不正な侵入があり、従業員の認証情報の弱点を突かれてモデルのコードの複製が持ち出されたと公表した。モデルの改ざんや顧客データへの影響は見つかっていないとしている。",
-      "point": "大手AI企業のモデルそのものが持ち出された事案として、技術者の間で注目されているため。",
-      "countries": [
-        "米国"
-      ],
-      "services": [
-        "X"
-      ],
-      "source": "着物オヤジ（Google公式ブログの発表を紹介）",
-      "url": "https://kimono-oyaji.com/news-digest-2026-12-29/",
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "comiket-c109",
-      "rank": 4,
-      "importance": 2,
-      "category": "ネット文化",
-      "title": "冬コミ開幕、3日間で45万人の来場見込み",
-      "summary": "東京で年末恒例のコミックマーケット（C109）が始まり、会場には長い列ができた。主催側は3日間で約45万人の来場を見込んでいる。参加者による会場の様子や購入品の報告が相次いでいる。",
-      "point": "年末の同人誌即売会は毎年ネット上で大きく盛り上がる恒例行事のため。",
+      "category": "エンタメ",
+      "title": "第77回紅白きょう放送、森山良子が21年ぶり出場",
+      "summary": "NHK紅白歌合戦が31日午後7時20分から放送される。リハーサルでは21年ぶり出場の森山良子が『涙そうそう』を歌い、紅組で歴代最年長となることも話題に。坂本冬美の新編成『夜桜お七』、2年連続『天城越え』の石川さゆりなど、見どころを語る投稿がXで増えている。",
+      "point": "大みそか恒例の番組で、久しぶりの出場者や演出の情報が出るたびに反応が広がっている。",
       "countries": [
         "日本"
       ],
       "services": [
         "X"
       ],
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
-      "publishedAt": "2026-12-29"
+      "source": "うたびと",
+      "url": "https://www.utabito.jp/news/27188/",
+      "publishedAt": "2026-12-28"
     },
     {
-      "id": "bridgerton-s5-trailer",
-      "rank": 5,
+      "id": "china-newyear-galas",
+      "rank": 4,
       "importance": 2,
       "category": "エンタメ",
-      "title": "『ブリジャートン家』シーズン5の初予告が公開",
-      "summary": "Netflixの人気ドラマ『ブリジャートン家』シーズン5の最初の予告編が公開された。女性2人の恋愛を軸にした内容で、中国の微博でも芸能の話題として上位に入った。",
-      "point": "世界的な人気シリーズの新シーズンで、物語の新たな方向性に関心が集まっているため。",
+      "title": "中国の年越し特番、中央テレビの出演者発表に注目",
+      "summary": "中国中央テレビ（CCTV）が年越し番組の出演者を公式発表し、微博や快手、抖音のホット検索で上位に入った。湖南テレビなど各地の衛星テレビも31日夜に特番を組み、誰がどの局に出るかを比べる投稿が相次いでいる。台湾の芸能人の出演も台湾で報じられた。",
+      "point": "大みそか夜の視聴先を選ぶ材料として、毎年出演者情報が大きな関心を集める。",
       "countries": [
-        "中国"
+        "中国",
+        "台湾"
       ],
       "services": [
         "微博",
-        "Netflix"
+        "抖音",
+        "快手"
       ],
-      "source": "新浪娯楽",
-      "url": "https://k.sina.cn/article_7857201856_1d45362c001908y52k.html",
-      "publishedAt": "2026-12-29"
+      "source": "xtikapi（微博ホット検索）、silklinedata、三立新聞網",
+      "url": "https://www.setn.com/news/1960178",
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "cctv-gala-2027",
-      "rank": 6,
+      "id": "xiaomi-robot-laundry",
+      "rank": 5,
       "importance": 2,
-      "category": "エンタメ",
-      "title": "2027年の春節番組、地方会場と劉謙の出演準備が話題",
-      "summary": "中国中央テレビは、2027年の春節特番「春晩」の地方会場を太原、南昌、広州、敦煌の4か所と発表した。マジシャンの劉謙が準備に加わったと伝えられ、8回目の出演の可能性に関心が寄せられている。",
-      "point": "中国で最も視聴される年越し番組の発表で、毎年微博の話題の上位に入るため。",
+      "category": "テクノロジー",
+      "title": "シャオミのロボット、洗濯から畳むまで25分間自律で",
+      "summary": "シャオミが公開した映像で、ロボットがソファの衣類を洗濯機に入れ、洗い終えた服を畳んだり掛けたりする作業を人の手を借りず25分以上続けた。工場では人型ロボット2台が20時間連続で箱を畳む様子も示され、基盤モデルの公開予定も伝えられた。微博で「遅いが任せられるなら十分」などの声が出ている。",
+      "point": "家事ロボットの実用性を示す長時間の映像として、速さと自律性の評価が分かれている。",
       "countries": [
         "中国"
       ],
       "services": [
         "微博"
       ],
-      "source": "新浪娯楽",
-      "url": "https://k.sina.cn/article_7857201856_1d45362c001908y52k.html",
-      "publishedAt": "2026-12-29"
+      "source": "新浪、silklinedata（微博ホット検索）",
+      "url": "https://www.sina.cn/news/detail/5381919164598912.html",
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "korea-chief-justice-impeachment",
-      "rank": 7,
+      "id": "sbs-yoo-jaesuk",
+      "rank": 6,
       "importance": 2,
-      "category": "ニュース・社会",
-      "title": "韓国、最高裁長官の弾劾審判が準備手続きへ",
-      "summary": "韓国の憲法裁判所で、曺喜大（チョ・ヒデ）最高裁長官の弾劾審判の最初の準備期日が29日午後に開かれることになった。利害関係が指摘された裁判官を除かずに審理を進めるとしている。",
-      "point": "司法のトップをめぐる異例の手続きとして、韓国国内で関心が高いため。",
+      "category": "エンタメ",
+      "title": "SBS芸能大賞はユ・ジェソク、同局で9度目の大賞",
+      "summary": "30日に生放送された韓国SBSの芸能大賞で、『ランニングマン』などに出演するユ・ジェソクが大賞を受けた。SBSで9度目、地上波3局で通算20度目となる。新人賞のムン・グニョン、最優秀賞のチャ・テヒョンの涙も話題になっている。",
+      "point": "長年トップを走る司会者の記録更新に、祝福の声が集まった。",
       "countries": [
         "韓国"
       ],
-      "services": [],
-      "source": "SBS News",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914312",
-      "publishedAt": "2026-12-29"
+      "services": [
+        "X"
+      ],
+      "source": "スターニュース",
+      "url": "https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123101394818359",
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "pet-diet-lipsync",
-      "rank": 8,
+      "id": "china-trade-in-2027",
+      "rank": 7,
       "importance": 2,
-      "category": "ネット文化",
-      "title": "ぽっちゃりペットの「ダイエット」口パク動画が流行",
-      "summary": "太って見えるペットに、自分は太っていないと言い張る音声を合わせて口パクさせる動画がTikTokで新たに流行している。今週だけで200人を超える投稿者が参加し、急増中の流行として集計された。",
-      "point": "年末年始の食べ過ぎネタと重なり、ペット動画として気軽に参加できるため。",
+      "category": "経済",
+      "title": "中国の買い替え補助「国補」、2027年も継続",
+      "summary": "中国で家電やスマートフォンの買い替えを支える補助金「国補」が2027年も続くことになり、第1弾として890億元が配分された。「明年国補継続」が抖音のホット検索で上位に入り、駆け込み購入や対象品目の変化をめぐる投稿が広がっている。",
+      "point": "消費者の買い物の時期に直結する制度で、年末の購入判断に影響すると関心を集めた。",
       "countries": [
-        "英語圏"
+        "中国"
+      ],
+      "services": [
+        "抖音"
+      ],
+      "source": "科技日報、silklinedata（抖音ホット検索）",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638448.html",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "argentina-quake",
+      "rank": 8,
+      "importance": 1,
+      "category": "ニュース・社会",
+      "title": "アルゼンチン北西部でM6.0の深発地震",
+      "summary": "30日午前（現地時間）、アルゼンチン北西部のアンデス山中、深さ約190キロでマグニチュード6.0の地震があった。サルタ州やフフイ州などで揺れを感じたが、大きな被害は伝えられていない。中国の快手でも話題の上位に入った。",
+      "point": "",
+      "countries": [
+        "アルゼンチン",
+        "チリ"
+      ],
+      "services": [
+        "X",
+        "快手"
+      ],
+      "source": "The Watchers（USGS）、silklinedata",
+      "url": "https://watchers.news/2026/12/30/strong-m6-0-earthquake-northwestern-argentina/",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "feliz-navi-dollars",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "「Feliz Navi Dollars」の音源でほしい物を答える動画",
+      "summary": "クリスマスソングを替え歌にした「Feliz Navi Dollars」の音源を使い、本当にほしいのは現金だと答える動画がTikTokで今週広がった。集計サイトでは1週間で170人超のクリエイターが使用している。",
+      "point": "",
+      "countries": [
+        "米国"
       ],
       "services": [
         "TikTok"
       ],
       "source": "Virlo",
-      "url": "https://virlo.ai/trends/mommy-say-me-fat-me-no-fat-me",
-      "publishedAt": "2026-12-29"
+      "url": "https://virlo.ai/trends",
+      "publishedAt": "2026-12-30"
     },
     {
-      "id": "emily-in-paris-finale",
-      "rank": 9,
-      "importance": 1,
-      "category": "エンタメ",
-      "title": "『エミリー、パリへ行く』シーズン6が完結",
-      "summary": "Netflixのドラマ『エミリー、パリへ行く』シーズン6の最終話が公開され、フランスでの反応が話題になった。マクロン大統領が撮影をフランスにとどめるよう取り組むと述べたことも伝えられた。",
-      "point": "",
-      "countries": [
-        "フランス",
-        "中国"
-      ],
-      "services": [
-        "微博",
-        "Netflix"
-      ],
-      "source": "新浪娯楽",
-      "url": "https://k.sina.cn/article_7857201856_1d45362c001908y52k.html",
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "grandma-writing-table",
+      "id": "chili-pot-video",
       "rank": 10,
       "importance": 1,
       "category": "ネット文化",
-      "title": "子どもの頃からの夢の机を贈られた祖母の動画",
-      "summary": "幼い頃から欲しかった書き物机をクリスマスに贈られ、涙ぐむ祖母の様子を撮った動画がTikTokで広がった。映画『ミー・ビフォア・ユー』の一場面を思わせる贈り物として紹介された。",
+      "title": "鍋を火にかけたまま外出、急いで帰宅した男性の動画",
+      "summary": "コンロにチリの鍋をかけたまま何時間も外出したと気づいた男性が、急いで帰宅して扉を開けるまでを撮ったTikTok動画が注目された。部屋も鍋も無事で、本人は運が良かったと話している。",
       "point": "",
-      "countries": [],
+      "countries": [
+        "米国"
+      ],
       "services": [
         "TikTok"
       ],
       "source": "TAG24",
-      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-29-2026-grandma-gets-the-christmas-surprise-of-a-lifetime-3544121",
-      "publishedAt": "2026-12-29"
+      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-30-2026-man-returns-home-to-find-he-left-pot-simmering-unattended-for-hours-3544122",
+      "publishedAt": "2026-12-30"
     }
   ]
 }
