@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-01",
+  "issuedAt": "2027-01-01T05:46:24+09:00",
+  "overview": "年明けは、AIを誰がどう守り、管理するかをめぐる話題が中心です。Anthropicは開発が遅れてもセキュリティを最優先にすると表明し、中国はAIを含むスパイ対策の新規定を公表しました。米国では、スペースXと国防総省の非公募の大型AI契約も明らかになっています。",
+  "items": [
+    {
+      "id": "anthropic-security-first",
+      "importance": 3,
+      "category": "安全性",
+      "title": "Anthropic、開発が遅れても「セキュリティ最優先」を表明",
+      "summary": "AnthropicのアモデイCEOは、モデル開発が遅くなっても安全対策への投資を大幅に増やすべきだと投稿した。研究開発に使える計算資源の量を、セキュリティの達成度に応じて決める法整備にもおおむね賛成する姿勢を示した。具体的な法案や基準は挙げていない。",
+      "point": "モデル盗難などの攻撃が相次ぐなか、AI大手が開発の速さより守りを優先すると明言し、法規制にまで言及しました。",
+      "source": "Dario Amodei（X）",
+      "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "spacex-pentagon-ai-deal",
+      "importance": 3,
+      "category": "ビジネス",
+      "title": "国防総省、スペースXと最大28.4億ドルのAI契約と判明",
+      "summary": "米国防総省のAI担当部局が9月、スペースXと競争入札なしの契約を結んでいたと、監視団体の調査をもとに報じられた。上限は約28.4億ドルだが、締結時点で支出が確定したのは約2000万ドル。何を提供するのかは公表されていない。",
+      "point": "軍のAI調達で、内容が見えないまま特定企業に大型の枠が与えられた形で、透明性が問われそうです。",
+      "source": "Gadget Review（Midas Projectの調査）",
+      "url": "https://www.gadgetreview.com/pentagons-ai-office-handed-spacex-a-no-bid-deal-worth-up-to-2-84-billion",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "china-counter-espionage-ai-rules",
+      "importance": 2,
+      "category": "政策",
+      "title": "中国、AIやドローンの悪用も対象にするスパイ対策規定",
+      "summary": "中国国務院は、反スパイ法の実施規定を改めて公表した。ネットワーク、データ、AI、ドローンを使い国家の安全を害する違法行為を対象に加える内容で、2027年2月1日に施行される。AIの利用そのものを違法とするものではない。",
+      "point": "どのようなAIの使い方が該当するかの線引きは明確でなく、中国で事業をする企業は注意が必要です。",
+      "source": "MLex",
+      "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2571393",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "gennai-foundation-model-call",
+      "importance": 2,
+      "category": "国内",
+      "title": "政府AI「源内」向けの国産基盤モデル、使用権を公募",
+      "summary": "デジタル庁は、政府職員向けのAI基盤「源内」で2027年度に使う国産基盤モデルについて、使用権を購入するための公募を12月28日に始めた。申し込みの締め切りは2027年1月27日17時。",
+      "point": "政府が国産モデルを有償で調達する動きで、国内の開発企業にとって行政分野への入り口になります。",
+      "source": "ビジネス＋IT（Yahoo!ニュース）",
+      "url": "https://news.yahoo.co.jp/articles/c95adf81a0178d354f466c7808bb5e307fcfd10a",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "id": "minimax-ai-attack-defense",
+      "importance": 2,
+      "category": "安全性",
+      "title": "中国MiniMax、AI攻撃の模擬試験を受け社内網を作り直し",
+      "summary": "中国のAI企業MiniMaxは、AIによる自動攻撃を模した社内試験で、想定を大きく上回る速さで侵入されたとして、セキュリティ体制を刷新したと明らかにした。内部への侵入の可能性は大幅に下がったとしているが、外部の検証は確認されていない。",
+      "point": "AIを使う攻撃の速さに、AI開発企業自身の守りも追いつく必要があることを示しています。",
+      "source": "The Star（SCMP配信）",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/31/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "qwen-image-3-5",
+      "importance": 2,
+      "category": "モデル",
+      "title": "Alibaba、100回超の連続編集をうたう「Qwen-Image-3.5」",
+      "summary": "Alibabaは画像の生成と編集を行う新モデル「Qwen-Image-3.5」を公開した。指定した部分だけを直し、ほかを保つ編集を100回以上重ねられるとする。重みは非公開で、同社のクラウドサービス経由で利用する。",
+      "point": "画像を何度も直すうちに全体が崩れる問題への対応は、広告や商品画像の制作で実用性を左右します。",
+      "source": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "guangzhou-ai-regulation",
+      "importance": 2,
+      "category": "政策",
+      "title": "中国・広州市のAI促進条例、元日に施行",
+      "summary": "広州市のAI産業を後押しする全22条の条例が1月1日に施行される。計算サービスやAIの利用量（トークン）の補助券を早期に整える方針や、AIの活用場面をまとめた一覧の作成などを盛り込み、監督に関する規定も置いた。",
+      "point": "国のAI法の審議と並行して、地方が補助と監督を組み合わせた独自ルールを動かし始めます。",
+      "source": "中国新聞網（ECNS）",
+      "url": "https://www.ecns.cn/cns-wire/2026-12-24/detail-ihfpfxpq1888684.shtml",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "zai-domestic-chip-teaser",
+      "importance": 1,
+      "category": "ビジネス",
+      "title": "中国当局系メディア、Z.aiの国産半導体対応を予告",
+      "summary": "中国中央テレビ系の発信アカウントが、Z.aiなどのAI企業はモデルを国産半導体に適応させる取り組みで成果を上げており、近く良い知らせがあると伝えた。具体的な内容や時期は明らかにされていない。",
+      "point": "",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
+      "publishedAt": "2026-12-31"
+    }
+  ]
+}
