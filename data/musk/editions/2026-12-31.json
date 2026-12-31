@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-31",
+  "issuedAt": "2026-12-31T11:16:30+09:00",
+  "overview": "スペースXのエンジニアがAnthropicのAIを使ってGrokを改良し、利用を止められていたとのニューヨーク・タイムズ報道で株価が下落しました。マスク氏は問題は数日で解決したと反論しています。AI事業が売上の半分を超える一方で顧客の偏りも注目され、宇宙軍衛星の打ち上げは天候で1月に延期されました。",
+  "items": [
+    {
+      "id": "nyt-grok-anthropic",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "Grok改良にAnthropicのAI利用と報道、株価下落",
+      "summary": "ニューヨーク・タイムズによると、スペースXのエンジニアは1年以上Anthropicのモデルを使ってGrokを改良しており、11月にこうした作業が打ち切られ一部社員は利用を止められた。報道を受け30日の株価は一時3%近く下げ、150ドル前後となった。",
+      "point": "他社モデルの出力を学習に使うことはAnthropicの規約で禁じられており、最大顧客でもある同社との関係や自社AIの実力に疑問が向けられている。",
+      "source": "Benzinga（ニューヨーク・タイムズ報道を引用）",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64511982/spacex-stock-falls-on-report-engineers-trained-grok-with-anthropics-ai",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "ai-revenue-majority",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "AI部門の売上がロケットとStarlinkの合計を上回る",
+      "summary": "7〜9月期の売上145.8億ドルのうちAI部門は75.6億ドルで52%を占め、Starlink中心の通信部門52.5億ドル、宇宙部門17.7億ドルを上回った。一方でAnthropic1社が売上の34.5%を占め、AlphabetとともにAIの計算契約は2027年以降90日前の通知で解約できるようになる。",
+      "point": "成長の柱がAIに移った半面、少数の顧客への依存が株価の重しになりうる。",
+      "source": "24/7 Wall St.（Yahoo Finance掲載）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-now-makes-more-ai-130757477.html",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "ussf-494-scrub",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "宇宙軍のUSSF-494、天候で延期　1月4日に再設定",
+      "summary": "米宇宙軍のデータ網衛星を載せたファルコン9の打ち上げは、29日（米国時間）に悪天候のため中止された。新たな目標は日本時間1月4日午前10時20分で、カリフォルニア州ヴァンデンバーグ基地から16回目の飛行となるブースターを使う。",
+      "point": "前日号で伝えた打ち上げの続報。国防関連の打ち上げはスペースXの安定収入源となっている。",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "id": "falcon-launch-count",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "ファルコンの打ち上げ、今年は前年を下回る見込み",
+      "summary": "ファルコンの打ち上げは12月26日時点で136回と、2025年通年の165回を下回っている。マスク氏はStarshipへの移行に伴いファルコンを縮小していく方針を示している。",
+      "point": "",
+      "source": "24/7 Wall St.（Yahoo Finance掲載）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-now-makes-more-ai-130757477.html",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "musk-anthropic-resolved",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、Anthropicとの問題は「数日で解決」と反論",
+      "summary": "マスク氏はニューヨーク・タイムズ報道に対しXで、Anthropicとの対立は速やかに合理的な形で解決し、利用は数日で回復したと述べた。テスラが先週Anthropicと長期の利用契約を結び、関係は非常に良好だとも説明した。",
+      "point": "株価を押し下げた報道を本人が否定した形で、市場が両社の関係をどう見るかが焦点となる。",
+      "source": "新浪財経",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfynvn8931818.shtml",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "gallego-starlink-ukraine",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "ガエゴ上院議員、ウクライナのStarlink制限でマスク氏に警告",
+      "summary": "民主党のルーベン・ガエゴ上院議員は、スペースXがウクライナでのStarlink利用を制限したとするCNN報道を引用し、Xでマスク氏に「責任を問う」と投稿した。上院外交委員会に加わったと述べ、証言を求める可能性を示した。スペースXは無許可の端末利用があり契約違反だと説明している。",
+      "point": "ウクライナでの通信制限をめぐり、議会による調査に発展する可能性がある。",
+      "source": "Benzinga",
+      "url": "https://benzinga.com/news/politics/26/12/64496401/senator-warns-elon-musk-answer-spacex-starlink-ukraine-controversy",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "musk-mars-timeline",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "「2026年に火星」予告から年末へ　目標は月面と無人着陸に",
+      "summary": "マスク氏は2020年に約6年で人類が火星に行けると述べていたが、2026年は機体全体の回収という別の節目で終わる。12月には、Starshipの火星着陸は5〜6年以内になるとの見通しを語っている。",
+      "point": "",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/space/26/12/64498962/elon-musk-said-humans-would-be-on-mars-by-2026-spacex-is-ending-the-year-with-a-very-different-milestone",
+      "publishedAt": "2026-12-30"
+    }
+  ]
+}
