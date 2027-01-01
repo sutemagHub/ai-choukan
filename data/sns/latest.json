@@ -1,194 +1,196 @@
 {
-  "date": "2026-12-31",
-  "issuedAt": "2026-12-31T11:22:47+09:00",
-  "overview": "世界では、メタのAI責任者の流出発言と謝罪がAIと雇用をめぐる議論を呼び、NBAウォリアーズの大型トレードが米中で話題に。中国と韓国では年越し特番や年末の授賞式、日本では今夜の紅白歌合戦に関心が集まっています。",
+  "date": "2027-01-01",
+  "issuedAt": "2027-01-01T11:21:30+09:00",
+  "overview": "世界が2027年を迎え、オークランドやシドニーをはじめ各地の年越し映像がSNSを埋めました。日本では紅白歌合戦の白組3連覇、中国では各局の年越し番組、韓国では年末の授賞式が話題の中心に。Xの新規約の適用開始にも関心が集まっています。",
   "items": [
     {
-      "id": "meta-wang-apology",
+      "id": "new-year-2027-world",
       "rank": 1,
       "importance": 3,
-      "category": "テクノロジー",
-      "title": "メタのAI責任者ワン氏、流出音声の発言で謝罪",
-      "summary": "メタでAI部門を率いるアレクサンダー・ワン氏が、昨夏の非公開イベントで人間を見下し差別的な言葉を使った音声をニューヨーク・タイムズが報じた。ワン氏は29日にXで「愚かで間違っていた」と謝罪し、一部は文脈を欠くとも説明。AIと雇用をめぐる議論とともに各国で広く拡散している。",
-      "point": "AI開発を主導する立場の人物が、AIが人の仕事を奪う未来を語っていたことに関心が集まった。",
+      "category": "ニュース・社会",
+      "title": "世界が2027年へ、オークランドとシドニーで花火",
+      "summary": "南太平洋のキリバスから新年が始まり、ニュージーランドのオークランドでは大都市として最初に花火が上がりました。シドニーは9トン超を使う過去最大の12分間の花火で、厳重な警備のもと開催。各地の年越し映像が世界中のSNSで次々と共有されています。",
+      "point": "時差に沿って世界中の年越しがリレーのように中継され、映像投稿が一日中続くため。",
       "countries": [
+        "ニュージーランド",
+        "オーストラリア",
         "米国"
       ],
       "services": [
-        "X"
+        "X",
+        "Instagram",
+        "YouTube"
       ],
-      "source": "MacRumors、AI News digest",
-      "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
-      "publishedAt": "2026-12-30"
+      "source": "ABC7（AP通信）",
+      "url": "https://abc7.com/story/new-years-eve-south-pacific-islands-first-welcome-2027-fireworks-light-auckland/20212444/",
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "warriors-anthony-davis",
+      "id": "kohaku-77-result",
       "rank": 2,
       "importance": 3,
-      "category": "スポーツ",
-      "title": "ウォリアーズがA・デービス獲得へ、グリーンは14年で放出",
-      "summary": "NBAのウォリアーズがウィザーズからアンソニー・デービスを獲得し、ドレイモンド・グリーン、ポルジンギスらを送る大型トレードが複数の報道で伝えられた。グリーンは14年間ウォリアーズ一筋で優勝4回。米国のXだけでなく、中国の抖音でも関連語が上位に並んだ。",
-      "point": "カリー、トンプソンと黄金期を築いた中心選手の移籍で、一時代の区切りと受け止められている。",
+      "category": "エンタメ",
+      "title": "第77回紅白は白組が3連覇、大トリはミセス",
+      "summary": "大みそかの第77回NHK紅白歌合戦は白組が3年連続43回目の優勝。視聴者投票は白組634万票余りに対し紅組360万票余りで、ゲスト審査員・会場票も白組が上回りました。大トリはMrs. GREEN APPLEが務め、実況投稿で盛り上がりました。",
+      "point": "前日から出演者や曲目が話題になっており、放送中の実況と結果への反応がSNSで一気に広がったため。",
       "countries": [
-        "米国",
-        "中国"
+        "日本"
       ],
       "services": [
         "X",
-        "抖音"
+        "YouTube"
       ],
-      "source": "NBA.com、silklinedata（抖音ホット検索）",
-      "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
-      "publishedAt": "2026-12-30"
+      "source": "モデルプレス、とれまが",
+      "url": "https://mdpr.jp/music/detail/4903967",
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "kohaku-2026",
+      "id": "deng-chao-helicopter",
       "rank": 3,
       "importance": 2,
       "category": "エンタメ",
-      "title": "第77回紅白きょう放送、森山良子が21年ぶり出場",
-      "summary": "NHK紅白歌合戦が31日午後7時20分から放送される。リハーサルでは21年ぶり出場の森山良子が『涙そうそう』を歌い、紅組で歴代最年長となることも話題に。坂本冬美の新編成『夜桜お七』、2年連続『天城越え』の石川さゆりなど、見どころを語る投稿がXで増えている。",
-      "point": "大みそか恒例の番組で、久しぶりの出場者や演出の情報が出るたびに反応が広がっている。",
+      "title": "湖南テレビ年越し番組、鄧超の「ヘリ登場」が話題",
+      "summary": "中国・湖南衛視の年越しコンサートで、俳優の鄧超がヘリコプターに乗って登場する演出で歌を披露しました。関連ハッシュタグが同番組で最初の急上昇ワードとなり、各局の年越し番組の出演者の場面も微博で次々と話題に。",
+      "point": "各局の年越し番組が同時に放送され、見どころの場面が微博の検索ランキングを競い合うため。",
       "countries": [
+        "中国"
+      ],
+      "services": [
+        "Weibo"
+      ],
+      "source": "新浪",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908ya3u.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "so-ji-sub-sbs-daesang",
+      "rank": 4,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "SBS演技大賞はソ・ジソブ、『キム部長』8冠",
+      "summary": "韓国SBSの演技大賞で、ソ・ジソブがドラマ『キム部長』で大賞を受賞しました。デビューから約30年で同局初の大賞で、「今日だけは本当に受賞したかった」と率直な思いを語りました。作品は今年のドラマ賞を含む8部門で受賞しています。",
+      "point": "ベテラン俳優の念願の受賞と飾らない受賞コメントに、共感の声が広がったため。",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "X",
+        "Instagram"
+      ],
+      "source": "スターニュース、スターデイリーニュース",
+      "url": "https://www.starnewskorea.com/star/2027/01/01/2027010100384085742",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "x-terms-explicit-content",
+      "rank": 5,
+      "importance": 2,
+      "category": "テクノロジー",
+      "title": "Xの新規約、1月1日から性的コンテンツの同意確認を厳格化",
+      "summary": "Xは利用規約を改定し、1月1日から露骨な性的コンテンツを投稿・生成・共有する人に、写っている全員の同意と18歳以上であることを偽証罪の制裁付きで確認させる条項を適用します。その他の改定は1月17日から有効です。",
+      "point": "生成AIによる画像が問題視される中での規約変更で、利用者への影響をめぐり議論が起きているため。",
+      "countries": [
+        "米国",
         "日本"
       ],
       "services": [
         "X"
       ],
-      "source": "うたびと",
-      "url": "https://www.utabito.jp/news/27188/",
-      "publishedAt": "2026-12-28"
+      "source": "X公式ブログ",
+      "url": "https://blog.x.com/en/company/jan-2027-terms-updates",
+      "publishedAt": "2026-12-21"
     },
     {
-      "id": "china-newyear-galas",
-      "rank": 4,
-      "importance": 2,
-      "category": "エンタメ",
-      "title": "中国の年越し特番、中央テレビの出演者発表に注目",
-      "summary": "中国中央テレビ（CCTV）が年越し番組の出演者を公式発表し、微博や快手、抖音のホット検索で上位に入った。湖南テレビなど各地の衛星テレビも31日夜に特番を組み、誰がどの局に出るかを比べる投稿が相次いでいる。台湾の芸能人の出演も台湾で報じられた。",
-      "point": "大みそか夜の視聴先を選ぶ材料として、毎年出演者情報が大きな関心を集める。",
-      "countries": [
-        "中国",
-        "台湾"
-      ],
-      "services": [
-        "微博",
-        "抖音",
-        "快手"
-      ],
-      "source": "xtikapi（微博ホット検索）、silklinedata、三立新聞網",
-      "url": "https://www.setn.com/news/1960178",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "xiaomi-robot-laundry",
-      "rank": 5,
-      "importance": 2,
-      "category": "テクノロジー",
-      "title": "シャオミのロボット、洗濯から畳むまで25分間自律で",
-      "summary": "シャオミが公開した映像で、ロボットがソファの衣類を洗濯機に入れ、洗い終えた服を畳んだり掛けたりする作業を人の手を借りず25分以上続けた。工場では人型ロボット2台が20時間連続で箱を畳む様子も示され、基盤モデルの公開予定も伝えられた。微博で「遅いが任せられるなら十分」などの声が出ている。",
-      "point": "家事ロボットの実用性を示す長時間の映像として、速さと自律性の評価が分かれている。",
-      "countries": [
-        "中国"
-      ],
-      "services": [
-        "微博"
-      ],
-      "source": "新浪、silklinedata（微博ホット検索）",
-      "url": "https://www.sina.cn/news/detail/5381919164598912.html",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "sbs-yoo-jaesuk",
+      "id": "liverpool-villa-5-2",
       "rank": 6,
       "importance": 2,
-      "category": "エンタメ",
-      "title": "SBS芸能大賞はユ・ジェソク、同局で9度目の大賞",
-      "summary": "30日に生放送された韓国SBSの芸能大賞で、『ランニングマン』などに出演するユ・ジェソクが大賞を受けた。SBSで9度目、地上波3局で通算20度目となる。新人賞のムン・グニョン、最優秀賞のチャ・テヒョンの涙も話題になっている。",
-      "point": "長年トップを走る司会者の記録更新に、祝福の声が集まった。",
+      "category": "スポーツ",
+      "title": "リバプール、2点差から逆転しヴィラに5-2",
+      "summary": "プレミアリーグ2026年最後の節で、リバプールがアストン・ヴィラのホームで2点を先行されながら5-2で逆転勝ちしました。集計では、2点差を追う展開からアウェーで3点差勝利したのはリーグ初とされます。首位はアーセナル。",
+      "point": "記録的な逆転劇に加え、年末最後の試合でハイライト動画が多く共有されたため。",
       "countries": [
-        "韓国"
+        "英国"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "LiveScore、NEWS.am Sport",
+      "url": "https://www.livescore.com/en/news/football/premier-league/10-stats-you-may-have-missed-from-premier-league-matchweek-18/",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "john-mayer-tiktok-audio",
+      "rank": 7,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "TikTokでジョン・メイヤーの曲が年末の振り返り定番に",
+      "summary": "TikTokの流行音源集計で、ジョン・メイヤーの「The Heart of Life」などが1日60万本以上の新規動画に使われ、前日から大きく伸びました。1年を振り返るスライド動画の背景曲として使われる例が目立ちます。",
+      "point": "穏やかな曲調が1年のまとめ投稿と相性がよく、年末にかけて利用が急増したため。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "TikTok"
+      ],
+      "source": "Tokchart",
+      "url": "https://tokchart.com/",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "instagram-2027-transition-reel",
+      "rank": 8,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "写真1枚から「2026→2027」AI動画、インドで流行",
+      "summary": "写真1枚を生成AIに読み込ませ、人物が光を投げると「2026」の数字が「2027」に変わる縦型動画を作るリール投稿が、インドを中心にインスタグラムで広まっています。作り方を紹介する記事も相次いでいます。",
+      "point": "",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "Instagram"
+      ],
+      "source": "The Daily Jagran",
+      "url": "https://www.thedailyjagran.com/technology/news/new-year-2027-instagram-transition-reels-going-viral-heres-how-you-can-create-yours-10340428",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "iss-new-year-india",
+      "rank": 9,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "ISSの宇宙飛行士、インド上空から新年のあいさつ",
+      "summary": "国際宇宙ステーションに滞在中の宇宙飛行士アニル・メノン氏が、北インド上空を通過しながら新年を祝う投稿をXに載せました。インド各地の年越しの様子とともに紹介され、反響を呼んでいます。",
+      "point": "",
+      "countries": [
+        "インド"
       ],
       "services": [
         "X"
       ],
-      "source": "スターニュース",
-      "url": "https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123101394818359",
+      "source": "Archyde",
+      "url": "https://www.archyde.com/india-rings-2027-global-celebrations-heavy-security-cancelled-events/",
       "publishedAt": "2026-12-31"
     },
     {
-      "id": "china-trade-in-2027",
-      "rank": 7,
-      "importance": 2,
-      "category": "経済",
-      "title": "中国の買い替え補助「国補」、2027年も継続",
-      "summary": "中国で家電やスマートフォンの買い替えを支える補助金「国補」が2027年も続くことになり、第1弾として890億元が配分された。「明年国補継続」が抖音のホット検索で上位に入り、駆け込み購入や対象品目の変化をめぐる投稿が広がっている。",
-      "point": "消費者の買い物の時期に直結する制度で、年末の購入判断に影響すると関心を集めた。",
-      "countries": [
-        "中国"
-      ],
-      "services": [
-        "抖音"
-      ],
-      "source": "科技日報、silklinedata（抖音ホット検索）",
-      "url": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638448.html",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "argentina-quake",
-      "rank": 8,
-      "importance": 1,
-      "category": "ニュース・社会",
-      "title": "アルゼンチン北西部でM6.0の深発地震",
-      "summary": "30日午前（現地時間）、アルゼンチン北西部のアンデス山中、深さ約190キロでマグニチュード6.0の地震があった。サルタ州やフフイ州などで揺れを感じたが、大きな被害は伝えられていない。中国の快手でも話題の上位に入った。",
-      "point": "",
-      "countries": [
-        "アルゼンチン",
-        "チリ"
-      ],
-      "services": [
-        "X",
-        "快手"
-      ],
-      "source": "The Watchers（USGS）、silklinedata",
-      "url": "https://watchers.news/2026/12/30/strong-m6-0-earthquake-northwestern-argentina/",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "feliz-navi-dollars",
-      "rank": 9,
-      "importance": 1,
-      "category": "ネット文化",
-      "title": "「Feliz Navi Dollars」の音源でほしい物を答える動画",
-      "summary": "クリスマスソングを替え歌にした「Feliz Navi Dollars」の音源を使い、本当にほしいのは現金だと答える動画がTikTokで今週広がった。集計サイトでは1週間で170人超のクリエイターが使用している。",
-      "point": "",
-      "countries": [
-        "米国"
-      ],
-      "services": [
-        "TikTok"
-      ],
-      "source": "Virlo",
-      "url": "https://virlo.ai/trends",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "chili-pot-video",
+      "id": "kpop-cnn-nye",
       "rank": 10,
       "importance": 1,
-      "category": "ネット文化",
-      "title": "鍋を火にかけたまま外出、急いで帰宅した男性の動画",
-      "summary": "コンロにチリの鍋をかけたまま何時間も外出したと気づいた男性が、急いで帰宅して扉を開けるまでを撮ったTikTok動画が注目された。部屋も鍋も無事で、本人は運が良かったと話している。",
+      "category": "エンタメ",
+      "title": "CNNの年越し特番にStray Kidsらが出演",
+      "summary": "米CNNの大みそか特番に、Stray Kids、i-dle、TREASUREが出演すると発表されていました。米国の年越し番組にK-POPグループがそろって登場する形となり、海外ファンの間で注目されています。",
       "point": "",
       "countries": [
+        "韓国",
         "米国"
       ],
       "services": [
-        "TikTok"
+        "X"
       ],
-      "source": "TAG24",
-      "url": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-december-30-2026-man-returns-home-to-find-he-left-pot-simmering-unattended-for-hours-3544122",
-      "publishedAt": "2026-12-30"
+      "source": "京郷新聞、Kursiv",
+      "url": "https://uz.kursiv.media/en/2026-12-24/stray-kids-cnn-new-year/",
+      "publishedAt": "2026-12-24"
     }
   ]
 }
