@@ -1,0 +1,106 @@
+{
+  "date": "2027-01-02",
+  "issuedAt": "2027-01-02T05:46:53+09:00",
+  "overview": "AIをめぐる「守り」の話題が目立つ年明けです。中国がAI法草案の全文を公開し、ニューヨーク州では安全法が施行されました。米NSAは弱まった暗号方式を名指しし、AnthropicとOpenAIでは利用者データの意図しない送信が相次いで判明しました。",
+  "items": [
+    {
+      "id": "china-ai-law-draft-text",
+      "importance": 3,
+      "category": "政策",
+      "title": "中国、AI法草案の全文を公開　危険なモデルの停止権限も",
+      "summary": "中国の立法機関が12月31日、全81条のAI法草案を公開し、1月29日まで意見を募っている。AIの制御不能や生物・核兵器への悪用、高度な自動サイバー攻撃を「極端なリスク」とし、開発企業に防止を求める。重大事故時に当局がシステムを止める権限や罰金も盛り込んだ。",
+      "point": "中国でサービスを提供する外国企業も対象になると報じられている。まだ草案で、成立までに修正される可能性がある。",
+      "source": "AP通信（ワシントン・タイムズ掲載）",
+      "url": "https://www.washingtontimes.com/news/2027/jan/1/china-calling-strict-controls-ai-curb-extreme-risks-new-draft-law/",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "nsa-names-weak-crypto",
+      "importance": 3,
+      "category": "安全性",
+      "title": "米NSA、AIの発見で弱まった暗号方式を名指し　移行促す",
+      "summary": "米国家安全保障局（NSA）が12月30日、AIを使った数学上の発見で危うくなった暗号方式を公表した。DSA、非推奨のディフィー・ヘルマン鍵共有の一部、ペアリング型の楕円曲線暗号は急ぎの対応が必要とされた。弱点の具体的な中身は明かしていない。",
+      "point": "12月初めの警告では対象の方式が伏せられていた。名前が出たことで、企業は自社システムの点検と移行に着手しやすくなる。",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "anthropic-sift-chat-titles",
+      "importance": 2,
+      "category": "安全性",
+      "title": "Anthropic、Claudeの会話タイトルを外部企業に誤送信と謝罪",
+      "summary": "Anthropicは、Claudeの会話やプロジェクトなどのタイトルを、不正検知を委託するSiftに誤って送っていたと認め、謝罪した。期間は2024年6月から2026年12月まで。一部では携帯端末の位置情報も渡っていた。会話の全文は送られておらず、Siftが削除を進めているという。",
+      "point": "タイトルは自動で付く要約が多いが、入力した文がそのまま入る場合もある。健康や仕事の相談内容が推測されるおそれがある。",
+      "source": "Anthropic（Claudeサポート）",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "openai-codex-diff-analytics",
+      "importance": 2,
+      "category": "開発者",
+      "title": "OpenAIのCodexアプリ、分析オフでも手元のコードを送信",
+      "summary": "OpenAIは、デスクトップ版アプリが利用状況の分析を切った状態でも、編集中のコードの差分や新規ファイルの中身を自社サーバーへ送っていたと認めた。6月の版で入った不具合が原因という。機能はすでに止め、データの削除を進めている。学習には使っていないと説明している。",
+      "point": "検証では、認証情報に似せたダミーの文字列も伏せられずに送られた。Codexを使っていた人は、手元の鍵やパスワードの更新を検討したい。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "ny-raise-act-effective",
+      "importance": 2,
+      "category": "政策",
+      "title": "NY州のAI安全法が施行　重大事故は72時間以内に報告",
+      "summary": "ニューヨーク州で1月1日、最先端AIの開発企業に安全対策を求める「RAISE法」が施行された。重大な事故は72時間以内に州へ報告する義務がある。Anthropic、Google、Meta、Microsoft、OpenAI、スペースXの6社が州に登録した。罰金は初回で最大100万ドル、再違反で最大300万ドル。",
+      "point": "報告期限は、15日以内とするカリフォルニア州より大幅に短い。連邦のAI法がない中、州の規則が事実上の基準になりつつある。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "dutch-belgian-banks-restrict",
+      "importance": 2,
+      "category": "安全性",
+      "title": "オランダなどの銀行がネット取引を制限　AI攻撃を警戒",
+      "summary": "オランダのNIBCやAyvens Bankなどが12月28日以降、サイバー攻撃への警戒からオンラインサービスの一部を止めた。ベルギーの銀行にも制限の動きがある。オランダ中央銀行は、AIの助けを借りたとみられる攻撃関連の事案が大きく増えたとしている。預金の流出は確認されていない。",
+      "point": "被害が出る前に銀行が自らサービスを止める異例の対応で、AIによる攻撃への備えが利用者の日常にも影響し始めた。",
+      "source": "International Finance",
+      "url": "https://internationalfinance.com/banking/dutch-belgian-banks-restrict-online-services-amid-ai-powered-cyber-threats/",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "docomo-2027-ai-agent",
+      "importance": 2,
+      "category": "国内",
+      "title": "ドコモ、個人向けAIエージェントを展開へ　社長が年頭所感",
+      "summary": "NTTドコモの前田義晃社長が年頭所感で、暮らしを幅広く支える個人向けAIエージェントを展開し、各分野のサービスとつなげる方針を示した。プライバシー保護を前提に、グループ会社や提携先が使える基盤にもするという。NTTの島田明社長も、自社AI「tsuzumi」の開発強化を掲げた。",
+      "point": "通信大手が、AIを研究段階から日常のサービスへ移す年と位置づけている。提供の時期や料金が次の焦点になる。",
+      "source": "ケータイ Watch",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168279.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "white-house-accord-auditors",
+      "importance": 1,
+      "category": "安全性",
+      "title": "米AI大手、外部の安全監査役を期限までに起用",
+      "summary": "OpenAI、Anthropic、Metaなどが、ホワイトハウスとの自主的な合意に沿い、安全対策を見張る外部企業を12月31日の期限までに起用した。クレイトン国家情報長官の話としてSemaforが報じた。監査役の名前や監査結果を公表する義務はない。",
+      "point": "",
+      "source": "Semafor（Yahoo掲載）",
+      "url": "https://www.yahoo.com/news/politics/articles/ai-labs-hire-outside-safety-221949903.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "river-1-base-open-weights",
+      "importance": 1,
+      "category": "モデル",
+      "title": "River AI、2.66兆パラメータの公開モデルを発表",
+      "summary": "River AIが12月31日、重みを公開した大型言語モデル「River-1-Base」を出した。総パラメータは約2.66兆で、一度に使うのは約528億。最大100万トークンを扱える。対話用の調整前の土台モデルで、独自ライセンスを採用する。学習の計算費は約750万ドルと同社は説明している。",
+      "point": "",
+      "source": "River AI（Hugging Face）",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "publishedAt": "2026-12-31"
+    }
+  ]
+}
