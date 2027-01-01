@@ -1,0 +1,73 @@
+{
+  "date": "2027-01-01",
+  "issuedAt": "2027-01-01T11:17:05+09:00",
+  "overview": "スペースXが2026年の打ち上げ実績を公表し、ファルコンからStarshipへの移行が進んだ一年を締めくくりました。マスク氏はAnthropicのAI利用をめぐる報道に対し、遮断は「汚染データ」の問題だったと説明しています。年明けにはアマゾンの衛星をファルコン9で打ち上げる予定です。",
+  "items": [
+    {
+      "id": "spacex-2026-launch-tally",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "2026年はファルコン136回、Starship5回で締めくくり",
+      "summary": "スペースXは12月31日、2026年の実績としてファルコン136回（ファルコン9が133回、ファルコンヘビーが3回）とStarship5回の飛行を公表した。1機のブースターが37回目の打ち上げと着陸を果たし、年最後のStarship飛行では上段と第1段の両方を発射塔で回収した。",
+      "point": "ファルコンの回数は前年より減った一方、Starshipが衛星投入と機体全体の回収まで進み、主力がStarshipへ移りつつあることを示す一年の総括です。",
+      "source": "Drive Tesla（スペースXのX投稿を基に）",
+      "url": "https://driveteslacanada.ca/news/spacex-2026-launches/",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "amazon-leo-falcon9-jan7",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "アマゾンの衛星網Leo、1月7日にもファルコン9で24基打ち上げ",
+      "summary": "アマゾンは、自社の衛星通信網Leoの衛星24基を早ければ1月7日にファルコン9で打ち上げると明らかにした。契約した13回のうち5回目となる。Leoの軌道上の衛星は450基余りで、1万1000基を超えるStarlinkとの差は大きく、サービス開始時期もまだ示されていない。",
+      "point": "Starlinkの競合がスペースXのロケットに頼って整備を進めるという構図で、打ち上げ事業の収入源にもなっています。",
+      "source": "Investing.com",
+      "url": "https://au.investing.com/news/stock-market-news/amazons-starlink-rival-is-running-late-its-next-ride-is-a-spacex-rocket-4859575",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "starmind-fcc-revised-order",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "軌道上データセンター「Starmind」、FCCが許可条件を改定",
+      "summary": "米連邦通信委員会（FCC）の宇宙局は12月28日、スペースXの軌道上データセンター計画Starmindについて、11月の許可に代わる改定命令を出した。最高高度を2000キロとし、配備の期限に遅れた場合は許可全体ではなく一部だけが失効する形に改めた。",
+      "point": "",
+      "source": "NewSpace Economy（FCC命令を基に）",
+      "url": "https://newspaceeconomy.ca/2026/12/31/space-company-news-2026-12-31/",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "musk-anthropic-tainted-data",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、Anthropic遮断は「汚染データ」をめぐる対立と説明",
+      "summary": "マスク氏はXで、スペースXとテスラでAnthropicのAIの利用を一時止めたのは自ら判断したもので、両社のデータがAIの処理を通じて他社の財産になってはならないという「汚染データ」の問題が理由だったと述べた。Grokは約130兆トークンで学習しており、Anthropicのコード例はごく一部で無関係だとも主張し、報道したニューヨーク・タイムズを強く批判した。",
+      "point": "AnthropicはスペースXの計算能力の大口顧客でもあり、両社の関係の行方は株価や売上に直結します。Anthropic側はコメントしていません。",
+      "source": "ロイター（Claims Journal掲載）",
+      "url": "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "musk-giga-berlin",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「ベルリン工場はこの先数年が大きな時期に」",
+      "summary": "マスク氏は12月30日、テスラのドイツ・ベルリン工場の1年を振り返る投稿に対し、今後数年はこの工場にとって大きな時期になるとXで返信した。具体的な数字や計画は示していない。同工場は12月初めに週7500台の生産に達し、現行の年37万5000台の上限に届いている。",
+      "point": "欧州でテスラの登録台数が持ち直すなかでの発言で、工場が現行の生産上限に達していることから今後の拡張計画に関心が集まります。",
+      "source": "Yahoo Finance（TIKR）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-next-few-years-big-164207141.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "musk-solid-state-transformers",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「固体変圧器が未来」、テスラのPowercoreに言及",
+      "summary": "マスク氏は12月30日、テスラが11月に発表したデータセンター向け電力機器Powercoreを紹介する投稿に、固体変圧器こそ未来だとXで返信した。Powercoreは変圧器などを一体化した装置で、価格や顧客は未発表、稼働は2027年の予定。",
+      "point": "",
+      "source": "Yahoo Finance（TIKR）",
+      "url": "https://finance.yahoo.com/technology/articles/musk-solid-state-transformers-future-135130051.html",
+      "publishedAt": "2026-12-31"
+    }
+  ]
+}

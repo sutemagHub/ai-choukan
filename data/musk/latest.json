@@ -1,84 +1,73 @@
 {
-  "date": "2026-12-31",
-  "issuedAt": "2026-12-31T11:16:30+09:00",
-  "overview": "スペースXのエンジニアがAnthropicのAIを使ってGrokを改良し、利用を止められていたとのニューヨーク・タイムズ報道で株価が下落しました。マスク氏は問題は数日で解決したと反論しています。AI事業が売上の半分を超える一方で顧客の偏りも注目され、宇宙軍衛星の打ち上げは天候で1月に延期されました。",
+  "date": "2027-01-01",
+  "issuedAt": "2027-01-01T11:17:05+09:00",
+  "overview": "スペースXが2026年の打ち上げ実績を公表し、ファルコンからStarshipへの移行が進んだ一年を締めくくりました。マスク氏はAnthropicのAI利用をめぐる報道に対し、遮断は「汚染データ」の問題だったと説明しています。年明けにはアマゾンの衛星をファルコン9で打ち上げる予定です。",
   "items": [
     {
-      "id": "nyt-grok-anthropic",
+      "id": "spacex-2026-launch-tally",
       "importance": 3,
       "category": "スペースX",
-      "title": "Grok改良にAnthropicのAI利用と報道、株価下落",
-      "summary": "ニューヨーク・タイムズによると、スペースXのエンジニアは1年以上Anthropicのモデルを使ってGrokを改良しており、11月にこうした作業が打ち切られ一部社員は利用を止められた。報道を受け30日の株価は一時3%近く下げ、150ドル前後となった。",
-      "point": "他社モデルの出力を学習に使うことはAnthropicの規約で禁じられており、最大顧客でもある同社との関係や自社AIの実力に疑問が向けられている。",
-      "source": "Benzinga（ニューヨーク・タイムズ報道を引用）",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64511982/spacex-stock-falls-on-report-engineers-trained-grok-with-anthropics-ai",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "ai-revenue-majority",
-      "importance": 2,
-      "category": "スペースX",
-      "title": "AI部門の売上がロケットとStarlinkの合計を上回る",
-      "summary": "7〜9月期の売上145.8億ドルのうちAI部門は75.6億ドルで52%を占め、Starlink中心の通信部門52.5億ドル、宇宙部門17.7億ドルを上回った。一方でAnthropic1社が売上の34.5%を占め、AlphabetとともにAIの計算契約は2027年以降90日前の通知で解約できるようになる。",
-      "point": "成長の柱がAIに移った半面、少数の顧客への依存が株価の重しになりうる。",
-      "source": "24/7 Wall St.（Yahoo Finance掲載）",
-      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-now-makes-more-ai-130757477.html",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "ussf-494-scrub",
-      "importance": 2,
-      "category": "スペースX",
-      "title": "宇宙軍のUSSF-494、天候で延期　1月4日に再設定",
-      "summary": "米宇宙軍のデータ網衛星を載せたファルコン9の打ち上げは、29日（米国時間）に悪天候のため中止された。新たな目標は日本時間1月4日午前10時20分で、カリフォルニア州ヴァンデンバーグ基地から16回目の飛行となるブースターを使う。",
-      "point": "前日号で伝えた打ち上げの続報。国防関連の打ち上げはスペースXの安定収入源となっている。",
-      "source": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
-      "publishedAt": "2026-12-29"
-    },
-    {
-      "id": "falcon-launch-count",
-      "importance": 1,
-      "category": "スペースX",
-      "title": "ファルコンの打ち上げ、今年は前年を下回る見込み",
-      "summary": "ファルコンの打ち上げは12月26日時点で136回と、2025年通年の165回を下回っている。マスク氏はStarshipへの移行に伴いファルコンを縮小していく方針を示している。",
-      "point": "",
-      "source": "24/7 Wall St.（Yahoo Finance掲載）",
-      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-now-makes-more-ai-130757477.html",
-      "publishedAt": "2026-12-30"
-    },
-    {
-      "id": "musk-anthropic-resolved",
-      "importance": 3,
-      "category": "イーロン・マスク",
-      "title": "マスク氏、Anthropicとの問題は「数日で解決」と反論",
-      "summary": "マスク氏はニューヨーク・タイムズ報道に対しXで、Anthropicとの対立は速やかに合理的な形で解決し、利用は数日で回復したと述べた。テスラが先週Anthropicと長期の利用契約を結び、関係は非常に良好だとも説明した。",
-      "point": "株価を押し下げた報道を本人が否定した形で、市場が両社の関係をどう見るかが焦点となる。",
-      "source": "新浪財経",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfynvn8931818.shtml",
+      "title": "2026年はファルコン136回、Starship5回で締めくくり",
+      "summary": "スペースXは12月31日、2026年の実績としてファルコン136回（ファルコン9が133回、ファルコンヘビーが3回）とStarship5回の飛行を公表した。1機のブースターが37回目の打ち上げと着陸を果たし、年最後のStarship飛行では上段と第1段の両方を発射塔で回収した。",
+      "point": "ファルコンの回数は前年より減った一方、Starshipが衛星投入と機体全体の回収まで進み、主力がStarshipへ移りつつあることを示す一年の総括です。",
+      "source": "Drive Tesla（スペースXのX投稿を基に）",
+      "url": "https://driveteslacanada.ca/news/spacex-2026-launches/",
       "publishedAt": "2026-12-31"
     },
     {
-      "id": "gallego-starlink-ukraine",
+      "id": "amazon-leo-falcon9-jan7",
       "importance": 2,
-      "category": "イーロン・マスク",
-      "title": "ガエゴ上院議員、ウクライナのStarlink制限でマスク氏に警告",
-      "summary": "民主党のルーベン・ガエゴ上院議員は、スペースXがウクライナでのStarlink利用を制限したとするCNN報道を引用し、Xでマスク氏に「責任を問う」と投稿した。上院外交委員会に加わったと述べ、証言を求める可能性を示した。スペースXは無許可の端末利用があり契約違反だと説明している。",
-      "point": "ウクライナでの通信制限をめぐり、議会による調査に発展する可能性がある。",
-      "source": "Benzinga",
-      "url": "https://benzinga.com/news/politics/26/12/64496401/senator-warns-elon-musk-answer-spacex-starlink-ukraine-controversy",
-      "publishedAt": "2026-12-30"
+      "category": "スペースX",
+      "title": "アマゾンの衛星網Leo、1月7日にもファルコン9で24基打ち上げ",
+      "summary": "アマゾンは、自社の衛星通信網Leoの衛星24基を早ければ1月7日にファルコン9で打ち上げると明らかにした。契約した13回のうち5回目となる。Leoの軌道上の衛星は450基余りで、1万1000基を超えるStarlinkとの差は大きく、サービス開始時期もまだ示されていない。",
+      "point": "Starlinkの競合がスペースXのロケットに頼って整備を進めるという構図で、打ち上げ事業の収入源にもなっています。",
+      "source": "Investing.com",
+      "url": "https://au.investing.com/news/stock-market-news/amazons-starlink-rival-is-running-late-its-next-ride-is-a-spacex-rocket-4859575",
+      "publishedAt": "2026-12-31"
     },
     {
-      "id": "musk-mars-timeline",
+      "id": "starmind-fcc-revised-order",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "軌道上データセンター「Starmind」、FCCが許可条件を改定",
+      "summary": "米連邦通信委員会（FCC）の宇宙局は12月28日、スペースXの軌道上データセンター計画Starmindについて、11月の許可に代わる改定命令を出した。最高高度を2000キロとし、配備の期限に遅れた場合は許可全体ではなく一部だけが失効する形に改めた。",
+      "point": "",
+      "source": "NewSpace Economy（FCC命令を基に）",
+      "url": "https://newspaceeconomy.ca/2026/12/31/space-company-news-2026-12-31/",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "musk-anthropic-tainted-data",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、Anthropic遮断は「汚染データ」をめぐる対立と説明",
+      "summary": "マスク氏はXで、スペースXとテスラでAnthropicのAIの利用を一時止めたのは自ら判断したもので、両社のデータがAIの処理を通じて他社の財産になってはならないという「汚染データ」の問題が理由だったと述べた。Grokは約130兆トークンで学習しており、Anthropicのコード例はごく一部で無関係だとも主張し、報道したニューヨーク・タイムズを強く批判した。",
+      "point": "AnthropicはスペースXの計算能力の大口顧客でもあり、両社の関係の行方は株価や売上に直結します。Anthropic側はコメントしていません。",
+      "source": "ロイター（Claims Journal掲載）",
+      "url": "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "musk-giga-berlin",
+      "importance": 2,
+      "category": "イーロン・マスク",
+      "title": "マスク氏「ベルリン工場はこの先数年が大きな時期に」",
+      "summary": "マスク氏は12月30日、テスラのドイツ・ベルリン工場の1年を振り返る投稿に対し、今後数年はこの工場にとって大きな時期になるとXで返信した。具体的な数字や計画は示していない。同工場は12月初めに週7500台の生産に達し、現行の年37万5000台の上限に届いている。",
+      "point": "欧州でテスラの登録台数が持ち直すなかでの発言で、工場が現行の生産上限に達していることから今後の拡張計画に関心が集まります。",
+      "source": "Yahoo Finance（TIKR）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-next-few-years-big-164207141.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "musk-solid-state-transformers",
       "importance": 1,
       "category": "イーロン・マスク",
-      "title": "「2026年に火星」予告から年末へ　目標は月面と無人着陸に",
-      "summary": "マスク氏は2020年に約6年で人類が火星に行けると述べていたが、2026年は機体全体の回収という別の節目で終わる。12月には、Starshipの火星着陸は5〜6年以内になるとの見通しを語っている。",
+      "title": "マスク氏「固体変圧器が未来」、テスラのPowercoreに言及",
+      "summary": "マスク氏は12月30日、テスラが11月に発表したデータセンター向け電力機器Powercoreを紹介する投稿に、固体変圧器こそ未来だとXで返信した。Powercoreは変圧器などを一体化した装置で、価格や顧客は未発表、稼働は2027年の予定。",
       "point": "",
-      "source": "Benzinga",
-      "url": "https://www.benzinga.com/news/space/26/12/64498962/elon-musk-said-humans-would-be-on-mars-by-2026-spacex-is-ending-the-year-with-a-very-different-milestone",
-      "publishedAt": "2026-12-30"
+      "source": "Yahoo Finance（TIKR）",
+      "url": "https://finance.yahoo.com/technology/articles/musk-solid-state-transformers-future-135130051.html",
+      "publishedAt": "2026-12-31"
     }
   ]
 }
