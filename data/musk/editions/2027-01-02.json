@@ -1,0 +1,73 @@
+{
+  "date": "2027-01-02",
+  "issuedAt": "2027-01-02T11:16:52+09:00",
+  "overview": "スペースXのAI部門が次期モデル「Grok 5」の限定ベータを始め、外部評価で4位に入りました。国防総省AI部門がスペースXと最大28.4億ドルの随意契約を結んでいたことも報じられています。テスラは第3世代のOptimusを初公開し、マスク氏は新年のあいさつで「今年はすごい年になる」と投稿しました。",
+  "items": [
+    {
+      "id": "grok-5-beta",
+      "importance": 3,
+      "category": "スペースX",
+      "title": "Grok 5が限定ベータ開始、外部評価で4位",
+      "summary": "スペースXのAI部門は12月31日、次期モデル「Grok 5」の限定ベータを始めた。利用は申請して承認された人と一部企業に限られる。独立評価機関Artificial Analysisの総合スコアは60で、前モデルの34から大きく伸び、AnthropicやOpenAIのモデルに次ぐ4位だった。",
+      "point": "AI部門は売上の半分を超える柱で、Grokの競争力はスペースXの評価に直結する。一方、一般利用はまだ始まっていない。",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "pentagon-no-bid-deal",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "国防総省AI部門、スペースXと最大28.4億ドルの随意契約",
+      "summary": "フォーチュン誌によると、国防総省のAI部門は9月22日、競争入札なしでスペースXと最大28.4億ドルの契約を結んだ。8日後、マスク氏は将来の戦争を検討する「Project Meridian」の共同リーダーに指名された。確定額は約2000万ドルで、国防総省は公開競争は法律上必要ないと説明している。",
+      "point": "契約と諮問役の時期の近さに監視団体が注目しており、検討結果は1月28日に出る予定。",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "grok-3-6t-training",
+      "importance": 2,
+      "category": "スペースX",
+      "title": "次の3.6Tモデル、学習は35%まで進む",
+      "summary": "マスク氏は12月31日、1.8兆パラメータの基盤を拡張した3.6兆パラメータのモデルが学習の35%まで進んだと投稿した。当初は「あらゆる点で1.8Tを上回る」としたが、翌日には指標の一部はまだ及ばないものの近づいていると補足した。学習期間は全体で18日ほどの見込みという。",
+      "point": "順調なら1月中旬に学習が終わる計算で、Grok 5に続く次の性能向上の材料になる。",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2027/01/01/spacex-grok-3-6t-training-progress/",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "anthropic-compute-termination",
+      "importance": 1,
+      "category": "スペースX",
+      "title": "Anthropicとの計算契約、年明けから解約権が発生",
+      "summary": "スペースXがAnthropicに計算資源を提供する契約は2029年まで最大1205億ドル規模だが、初期の約束期間が1月と3月に終わった後は、90日前の通知で解約できる。第3四半期にはAnthropic向けが売上の約3分の1を占めた。31日の株価は149.96ドルで、前日比0.69%安だった。",
+      "point": "",
+      "source": "Blockonomi",
+      "url": "https://blockonomi.com/spacex-spcx-stock-falls-as-120-5-billion-anthropic-deal-faces-2027-uncertainty/",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "optimus-gen3-video",
+      "importance": 3,
+      "category": "イーロン・マスク",
+      "title": "テスラ、第3世代Optimusを初公開　外部納入は今年末",
+      "summary": "テスラは12月31日、第3世代の人型ロボットOptimusが遠隔操作なしでサッカーをしたり、ソファを運んだりする動画を公開した。当初予定の2026年第1四半期から約9か月遅れた。マスク氏は、外部企業への納入は2027年末ごろになるとの見通しを示している。価格や発売日は示されていない。",
+      "point": "マスク氏はOptimusをテスラの将来の中心に据えており、量産と外販の時期が今後の焦点になる。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "id": "musk-new-year-post",
+      "importance": 1,
+      "category": "イーロン・マスク",
+      "title": "マスク氏、新年に「今年はすごい年になる」と投稿",
+      "summary": "マスク氏は元日、Xに「Happy 2027」と書き、今年は大きな年になると投稿した。具体的な事業には触れていないが、各国の利用者から多くの返信が寄せられた。年末には「2027年はとても奇妙な年になる」とも書いていた。",
+      "point": "",
+      "source": "TVBS",
+      "url": "https://news.tvbs.com.tw/world/4073937",
+      "publishedAt": "2027-01-01"
+    }
+  ]
+}
