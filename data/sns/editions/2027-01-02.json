@@ -1,0 +1,191 @@
+{
+  "date": "2027-01-02",
+  "issuedAt": "2027-01-02T11:23:09+09:00",
+  "overview": "年明け最初の週末、世界のSNSは新年行事の話題が中心です。米国では嵐によるローズパレードとローズボウルの延期が注目を集め、日本ではニューイヤー駅伝のGMO連覇や正月特番、未年にちなんだ投稿が盛り上がりました。",
+  "items": [
+    {
+      "id": "rose-parade-storm-postponed",
+      "rank": 1,
+      "importance": 3,
+      "category": "ニュース・社会",
+      "title": "嵐でローズパレードとローズボウルが異例の延期",
+      "summary": "米カリフォルニア州南部を襲った大雨と強風の予報を受け、元日恒例のローズパレードが2日に延期され、大学フットボールのプレーオフ準々決勝ローズボウル（テキサス対ウェイクフォレスト）も2日に順延された。「パレードは延期か」という検索が米国で急増し、SNSでも天候を心配する投稿が相次いだ。",
+      "point": "130年を超える歴史で天候による延期は前例がないとされ、新年の定番行事の変更に注目が集まった。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X",
+        "Google検索"
+      ],
+      "source": "CBS News Los Angeles、TMZ、Yahoo Sports",
+      "url": "https://www.tmz.com/2026/12/30/rose-parade-postponed/",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "new-year-ekiden-gmo",
+      "rank": 2,
+      "importance": 3,
+      "category": "スポーツ",
+      "title": "ニューイヤー駅伝、GMOが1区23位から逆転で連覇",
+      "summary": "元日に群馬県で行われた全日本実業団対抗駅伝で、GMOインターネットグループが4時間47分24秒で2年連続の優勝を果たした。1区は23位と出遅れたが、5〜7区で区間賞を重ねて逆転。3区と4区では区間新記録も生まれ、元日の中継とともにXで大きく話題になった。",
+      "point": "序盤の大きな出遅れからの逆転劇と、史上8チーム目となる連覇が反響を呼んだ。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "月陸Online、駅伝ファンサイト",
+      "url": "https://seikarelay.com/jikkyo/new-year-ekiden-2027/",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "cfp-quarterfinals-new-years-day",
+      "rank": 3,
+      "importance": 2,
+      "category": "スポーツ",
+      "title": "米大学フットボールPO、ノートルダムとジョージアが4強",
+      "summary": "米大学フットボールのプレーオフ準々決勝が元日に行われ、コットンボウルではノートルダムがアイオワを34-21で、ピーチボウルではジョージアがBYUを31-15で下した。前日のフィエスタボウルを制したユタとともに準決勝へ進み、試合中継や得点場面の動画が米国のSNSで広く共有された。",
+      "point": "元日の大学フットボールは米国の年始の定番で、検索ランキングにも関連語が並んだ。",
+      "countries": [
+        "米国"
+      ],
+      "services": [
+        "X",
+        "YouTube"
+      ],
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/college-football/live/georgia-beats-byu-notre-dame-tops-iowa-follow-college-football-playoff-quarterfinals-002530116.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "calendar-2027-same-as-2021",
+      "rank": 4,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "「2027年のカレンダーは2021年と同じ」に反応続々",
+      "summary": "2027年と2021年は元日と大みそかがともに金曜日で、曜日の並びが一致するという指摘が台湾のThreadsで広まり、投稿の閲覧は90万回を超えた。2021年のコロナ禍を思い出すという声や、古いカレンダーを使い回せるという冗談が年明けにかけて相次いでいる。",
+      "point": "新年のカレンダーを見比べる身近な発見が、過去の記憶と結びついて共感を集めた。",
+      "countries": [
+        "台湾"
+      ],
+      "services": [
+        "Threads"
+      ],
+      "source": "TVBS、三立新聞網",
+      "url": "https://news.tvbs.com.tw/life/4070240",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "kakuzuke-check-2027",
+      "rank": 5,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "元日の『芸能人格付けチェック』、北川景子の場面に反響",
+      "summary": "元日夕方に放送された『芸能人格付けチェック！2027お正月スペシャル』は、個人87連勝中で臨んだGACKTの記録や、ワイン・ダンスなど6つのチェックに注目が集まった。放送中はXで実況が盛り上がり、北川景子さんの場面に感動したという声が多く寄せられた。",
+      "point": "正月の定番番組として毎年リアルタイムの実況投稿が集中する。",
+      "countries": [
+        "日本"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "ORICON NEWS、Yahoo!リアルタイム検索",
+      "url": "https://www.oricon.co.jp/news/2503213/full/",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "china-stars-new-year-weibo",
+      "rank": 6,
+      "importance": 2,
+      "category": "エンタメ",
+      "title": "中国スターの元日投稿、微博で新年の話題に",
+      "summary": "元日、王俊凱さんや張柏芝さんら中国の人気スターが微博に新年のあいさつを投稿し、関連ハッシュタグにファンの祝福が集まった。王俊凱さんの「2027年も会おう」という趣旨の言葉には、次のツアーを期待する声も出ているが、所属側から公演の発表はない。",
+      "point": "年明け直後のスターの投稿は、中国のSNSで毎年ランキング上位に入る恒例の話題。",
+      "countries": [
+        "中国"
+      ],
+      "services": [
+        "Weibo"
+      ],
+      "source": "新浪新聞",
+      "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802mm3m.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "year-of-sheep-posts",
+      "rank": 7,
+      "importance": 2,
+      "category": "ネット文化",
+      "title": "2027年は未年、ひつじの新年投稿が人気",
+      "summary": "2027年の干支が未（ひつじ）であることから、年明けには羊のキャラクターや羊をあしらったイラスト・写真の投稿が日本や中国で相次いだ。日本では『ひつじのショーン』の公式アカウントによる新年投稿に反応が集まり、中国でも羊をテーマにした新年の投稿が共有されている。",
+      "point": "干支にちなんだ投稿は年始の定番で、かわいらしいキャラクターが拡散を後押しした。",
+      "countries": [
+        "日本",
+        "中国"
+      ],
+      "services": [
+        "X",
+        "Weibo"
+      ],
+      "source": "Yahoo!リアルタイム検索、新浪新聞",
+      "url": "https://www.sina.cn/weibo/detail/5382386570235360.html",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "india-new-year-memes",
+      "rank": 8,
+      "importance": 1,
+      "category": "ネット文化",
+      "title": "インドのXで新年ミーム、2027年の抱負ネタが拡散",
+      "summary": "インドでは大みそかから元日にかけて、新年の抱負や年越しの様子を笑いに変えたミームや動画がXで多数共有された。現地メディアも「見逃せない新年ミーム」としてまとめ記事を出している。",
+      "point": "",
+      "countries": [
+        "インド"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Argus News",
+      "url": "https://argusenglish.in/entertainment/happy-new-year-2027-videos-internets-funniest-memes-videos-you-shouldnt-miss-today",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "korea-president-new-year-address",
+      "rank": 9,
+      "importance": 1,
+      "category": "ニュース・社会",
+      "title": "韓国大統領が新年の辞、格差の解消を掲げる",
+      "summary": "韓国の李在明大統領が2027年の新年の辞を発表し、社会の二極化の克服に力を尽くす考えを示した。発表内容は韓国のニュースサイトやポータルで広く読まれている。",
+      "point": "",
+      "countries": [
+        "韓国"
+      ],
+      "services": [
+        "ニュース・ポータル"
+      ],
+      "source": "ジャーナルニュース（韓国）",
+      "url": "https://news.jkn.co.kr/post/1218847",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "leeds-everton-new-years-day",
+      "rank": 10,
+      "importance": 1,
+      "category": "スポーツ",
+      "title": "プレミアリーグ元日の一戦、リーズがエバートンに3-1",
+      "summary": "イングランド・プレミアリーグの元日の試合で、リーズ・ユナイテッドが本拠地でエバートンを3-1で破った。年始の試合とあって、英国のサッカーファンの間で得点場面の動画が共有された。",
+      "point": "",
+      "countries": [
+        "英国"
+      ],
+      "services": [
+        "X"
+      ],
+      "source": "Football Web Pages",
+      "url": "https://www.footballwebpages.co.uk/premier-league/20270101",
+      "publishedAt": "2027-01-01"
+    }
+  ]
+}
